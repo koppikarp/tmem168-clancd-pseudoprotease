@@ -1,0 +1,7451 @@
+[
+  {
+    "entryType": "UniProtKB reviewed (Swiss-Prot)",
+    "primaryAccession": "Q1LVN1",
+    "secondaryAccessions": [
+      "A7MD72"
+    ],
+    "uniProtkbId": "F174B_DANRE",
+    "entryAudit": {
+      "firstPublicDate": "2008-03-18",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2008-03-18",
+      "entryVersion": 93,
+      "sequenceVersion": 2
+    },
+    "annotationScore": 3.0,
+    "organism": {
+      "scientificName": "Danio rerio",
+      "commonName": "Zebrafish",
+      "synonyms": [
+        "Brachydanio rerio"
+      ],
+      "taxonId": 7955,
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Actinopterygii",
+        "Neopterygii",
+        "Teleostei",
+        "Ostariophysi",
+        "Cypriniformes",
+        "Danionidae",
+        "Danioninae",
+        "Danio"
+      ]
+    },
+    "proteinExistence": "2: Evidence at transcript level",
+    "proteinDescription": {
+      "recommendedName": {
+        "fullName": {
+          "value": "Membrane protein FAM174B"
+        }
+      },
+      "flag": "Precursor"
+    },
+    "genes": [
+      {
+        "geneName": {
+          "value": "Fam174b"
+        },
+        "orfNames": [
+          {
+            "value": "si:ch211-196l7.3"
+          }
+        ]
+      }
+    ],
+    "comments": [
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q3ZCQ3"
+              }
+            ],
+            "value": "Essential for Golgi structural integrity"
+          }
+        ],
+        "commentType": "FUNCTION"
+      },
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "Q3ZCQ3"
+                }
+              ],
+              "value": "Cell membrane",
+              "id": "SL-0039"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000255"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          },
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "Q3ZCQ3"
+                }
+              ],
+              "value": "Golgi apparatus",
+              "id": "SL-0132"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      },
+      {
+        "commentType": "SEQUENCE CAUTION",
+        "sequenceCautionType": "Erroneous gene model prediction",
+        "sequence": "CAK04333.1",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000305"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 19,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 20,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 133,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Membrane protein FAM174B",
+        "featureId": "PRO_0000326116"
+      },
+      {
+        "type": "Topological domain",
+        "location": {
+          "start": {
+            "value": 20,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 67,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Extracellular",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ]
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 68,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 88,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ]
+      },
+      {
+        "type": "Topological domain",
+        "location": {
+          "start": {
+            "value": 89,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 133,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Cytoplasmic",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 22,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 47,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 113,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 133,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      },
+      {
+        "type": "Compositional bias",
+        "location": {
+          "start": {
+            "value": 117,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 126,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Acidic residues",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      },
+      {
+        "type": "Glycosylation",
+        "location": {
+          "start": {
+            "value": 32,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 32,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "N-linked (GlcNAc...) asparagine",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ],
+        "featureId": ""
+      },
+      {
+        "type": "Glycosylation",
+        "location": {
+          "start": {
+            "value": 45,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 45,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "N-linked (GlcNAc...) asparagine",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ],
+        "featureId": ""
+      },
+      {
+        "type": "Glycosylation",
+        "location": {
+          "start": {
+            "value": 67,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 67,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "N-linked (GlcNAc...) asparagine",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ],
+        "featureId": ""
+      }
+    ],
+    "keywords": [
+      {
+        "id": "KW-1003",
+        "category": "Cellular component",
+        "name": "Cell membrane"
+      },
+      {
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "id": "KW-0333",
+        "category": "Cellular component",
+        "name": "Golgi apparatus"
+      },
+      {
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "23594743",
+          "citationType": "journal article",
+          "authors": [
+            "Howe K.",
+            "Clark M.D.",
+            "Torroja C.F.",
+            "Torrance J.",
+            "Berthelot C.",
+            "Muffato M.",
+            "Collins J.E.",
+            "Humphray S.",
+            "McLaren K.",
+            "Matthews L.",
+            "McLaren S.",
+            "Sealy I.",
+            "Caccamo M.",
+            "Churcher C.",
+            "Scott C.",
+            "Barrett J.C.",
+            "Koch R.",
+            "Rauch G.J.",
+            "White S.",
+            "Chow W.",
+            "Kilian B.",
+            "Quintais L.T.",
+            "Guerra-Assuncao J.A.",
+            "Zhou Y.",
+            "Gu Y.",
+            "Yen J.",
+            "Vogel J.H.",
+            "Eyre T.",
+            "Redmond S.",
+            "Banerjee R.",
+            "Chi J.",
+            "Fu B.",
+            "Langley E.",
+            "Maguire S.F.",
+            "Laird G.K.",
+            "Lloyd D.",
+            "Kenyon E.",
+            "Donaldson S.",
+            "Sehra H.",
+            "Almeida-King J.",
+            "Loveland J.",
+            "Trevanion S.",
+            "Jones M.",
+            "Quail M.",
+            "Willey D.",
+            "Hunt A.",
+            "Burton J.",
+            "Sims S.",
+            "McLay K.",
+            "Plumb B.",
+            "Davis J.",
+            "Clee C.",
+            "Oliver K.",
+            "Clark R.",
+            "Riddle C.",
+            "Elliot D.",
+            "Threadgold G.",
+            "Harden G.",
+            "Ware D.",
+            "Begum S.",
+            "Mortimore B.",
+            "Kerry G.",
+            "Heath P.",
+            "Phillimore B.",
+            "Tracey A.",
+            "Corby N.",
+            "Dunn M.",
+            "Johnson C.",
+            "Wood J.",
+            "Clark S.",
+            "Pelan S.",
+            "Griffiths G.",
+            "Smith M.",
+            "Glithero R.",
+            "Howden P.",
+            "Barker N.",
+            "Lloyd C.",
+            "Stevens C.",
+            "Harley J.",
+            "Holt K.",
+            "Panagiotidis G.",
+            "Lovell J.",
+            "Beasley H.",
+            "Henderson C.",
+            "Gordon D.",
+            "Auger K.",
+            "Wright D.",
+            "Collins J.",
+            "Raisen C.",
+            "Dyer L.",
+            "Leung K.",
+            "Robertson L.",
+            "Ambridge K.",
+            "Leongamornlert D.",
+            "McGuire S.",
+            "Gilderthorp R.",
+            "Griffiths C.",
+            "Manthravadi D.",
+            "Nichol S.",
+            "Barker G.",
+            "Whitehead S.",
+            "Kay M.",
+            "Brown J.",
+            "Murnane C.",
+            "Gray E.",
+            "Humphries M.",
+            "Sycamore N.",
+            "Barker D.",
+            "Saunders D.",
+            "Wallis J.",
+            "Babbage A.",
+            "Hammond S.",
+            "Mashreghi-Mohammadi M.",
+            "Barr L.",
+            "Martin S.",
+            "Wray P.",
+            "Ellington A.",
+            "Matthews N.",
+            "Ellwood M.",
+            "Woodmansey R.",
+            "Clark G.",
+            "Cooper J.",
+            "Tromans A.",
+            "Grafham D.",
+            "Skuce C.",
+            "Pandian R.",
+            "Andrews R.",
+            "Harrison E.",
+            "Kimberley A.",
+            "Garnett J.",
+            "Fosker N.",
+            "Hall R.",
+            "Garner P.",
+            "Kelly D.",
+            "Bird C.",
+            "Palmer S.",
+            "Gehring I.",
+            "Berger A.",
+            "Dooley C.M.",
+            "Ersan-Urun Z.",
+            "Eser C.",
+            "Geiger H.",
+            "Geisler M.",
+            "Karotki L.",
+            "Kirn A.",
+            "Konantz J.",
+            "Konantz M.",
+            "Oberlander M.",
+            "Rudolph-Geiger S.",
+            "Teucke M.",
+            "Lanz C.",
+            "Raddatz G.",
+            "Osoegawa K.",
+            "Zhu B.",
+            "Rapp A.",
+            "Widaa S.",
+            "Langford C.",
+            "Yang F.",
+            "Schuster S.C.",
+            "Carter N.P.",
+            "Harrow J.",
+            "Ning Z.",
+            "Herrero J.",
+            "Searle S.M.",
+            "Enright A.",
+            "Geisler R.",
+            "Plasterk R.H.",
+            "Lee C.",
+            "Westerfield M.",
+            "de Jong P.J.",
+            "Zon L.I.",
+            "Postlethwait J.H.",
+            "Nusslein-Volhard C.",
+            "Hubbard T.J.",
+            "Roest Crollius H.",
+            "Rogers J.",
+            "Stemple D.L."
+          ],
+          "citationCrossReferences": [
+            {
+              "database": "PubMed",
+              "id": "23594743"
+            },
+            {
+              "database": "DOI",
+              "id": "10.1038/nature12111"
+            }
+          ],
+          "title": "The zebrafish reference genome sequence and its relationship to the human genome.",
+          "publicationDate": "2013",
+          "journal": "Nature",
+          "firstPage": "498",
+          "lastPage": "503",
+          "volume": "496"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+        ],
+        "referenceComments": [
+          {
+            "value": "Tuebingen",
+            "type": "STRAIN"
+          }
+        ]
+      },
+      {
+        "referenceNumber": 2,
+        "citation": {
+          "id": "CI-9VS8UMIS82BKN",
+          "citationType": "submission",
+          "authoringGroup": [
+            "NIH - Zebrafish Gene Collection (ZGC) project"
+          ],
+          "publicationDate": "AUG-2007",
+          "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+        ],
+        "referenceComments": [
+          {
+            "value": "Olfactory epithelium",
+            "type": "TISSUE"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "EMBL",
+        "id": "BX649578",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "CAK04333.1"
+          },
+          {
+            "key": "Status",
+            "value": "ALT_SEQ"
+          },
+          {
+            "key": "MoleculeType",
+            "value": "Genomic_DNA"
+          }
+        ]
+      },
+      {
+        "database": "EMBL",
+        "id": "BC152510",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "AAI52511.1"
+          },
+          {
+            "key": "Status",
+            "value": "-"
+          },
+          {
+            "key": "MoleculeType",
+            "value": "mRNA"
+          }
+        ]
+      },
+      {
+        "database": "RefSeq",
+        "id": "NP_001096605.1",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "NM_001103135.1"
+          }
+        ]
+      },
+      {
+        "database": "AlphaFoldDB",
+        "id": "Q1LVN1",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "SMR",
+        "id": "Q1LVN1",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "FunCoup",
+        "id": "Q1LVN1",
+        "properties": [
+          {
+            "key": "Number of interactors",
+            "value": "1663"
+          }
+        ]
+      },
+      {
+        "database": "STRING",
+        "id": "7955.ENSDARP00000123345",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "GlyCosmos",
+        "id": "Q1LVN1",
+        "properties": [
+          {
+            "key": "glycosylation",
+            "value": "3 sites, No reported glycans"
+          }
+        ]
+      },
+      {
+        "database": "GlyGen",
+        "id": "Q1LVN1",
+        "properties": [
+          {
+            "key": "glycosylation",
+            "value": "3 sites"
+          }
+        ]
+      },
+      {
+        "database": "PaxDb",
+        "id": "7955-ENSDARP00000123345",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "PeptideAtlas",
+        "id": "Q1LVN1",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Ensembl",
+        "id": "ENSDART00000099476",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "ENSDARP00000090250"
+          },
+          {
+            "key": "GeneId",
+            "value": "ENSDARG00000068709"
+          }
+        ]
+      },
+      {
+        "database": "GeneID",
+        "id": "798908",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "KEGG",
+        "id": "dre:798908",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "AGR",
+        "id": "ZFIN:ZDB-GENE-050419-78",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "CTD",
+        "id": "400451",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "ZFIN",
+        "id": "ZDB-GENE-050419-78",
+        "properties": [
+          {
+            "key": "GeneName",
+            "value": "fam174b"
+          }
+        ]
+      },
+      {
+        "database": "eggNOG",
+        "id": "ENOG502S4RE",
+        "properties": [
+          {
+            "key": "ToxonomicScope",
+            "value": "Eukaryota"
+          }
+        ]
+      },
+      {
+        "database": "GeneTree",
+        "id": "ENSGT00730000111392",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "InParanoid",
+        "id": "Q1LVN1",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OrthoDB",
+        "id": "9950075at2759",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "PhylomeDB",
+        "id": "Q1LVN1",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "PRO",
+        "id": "PR:Q1LVN1",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000000437",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome 18"
+          }
+        ]
+      },
+      {
+        "database": "Bgee",
+        "id": "ENSDARG00000068709",
+        "properties": [
+          {
+            "key": "ExpressionPatterns",
+            "value": "Expressed in heart and 20 other cell types or tissues"
+          }
+        ]
+      },
+      {
+        "database": "ExpressionAtlas",
+        "id": "Q1LVN1",
+        "properties": [
+          {
+            "key": "ExpressionPatterns",
+            "value": "baseline and differential"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0005794",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:Golgi apparatus"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "ISS:UniProtKB"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0005886",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:plasma membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "ISS:UniProtKB"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0007030",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "P:Golgi organization"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "ISS:UniProtKB"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF3",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "MEMBRANE PROTEIN FAM174B"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MWLYTFAVALIVIAQEINGEPHTRPSSATPLNATLPPQEEGSAQNTTDAAVGSRLSTILRDLPTIKNISIFICVLTTLLITCLVIKICRSARKIRKTRKYDIITTPAERVEMAPLNEENDEEDDSTLFDVKYR",
+      "length": 133,
+      "molWeight": 14877,
+      "crc64": "0BB44DEE4B2A5026",
+      "md5": "3FD61FFE2D87FA47F67EA17224FB3751"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "FUNCTION": 1,
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1,
+        "SEQUENCE CAUTION": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Topological domain": 2,
+        "Transmembrane": 1,
+        "Region": 2,
+        "Compositional bias": 1,
+        "Glycosylation": 3
+      },
+      "uniParcId": "UPI0000F206A5"
+    }
+  },
+  {
+    "entryType": "UniProtKB reviewed (Swiss-Prot)",
+    "primaryAccession": "A0JPB5",
+    "secondaryAccessions": [
+      "Q28H02"
+    ],
+    "uniProtkbId": "F174_XENTR",
+    "entryAudit": {
+      "firstPublicDate": "2009-04-14",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2006-12-12",
+      "entryVersion": 68,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 2.0,
+    "organism": {
+      "scientificName": "Xenopus tropicalis",
+      "commonName": "Western clawed frog",
+      "synonyms": [
+        "Silurana tropicalis"
+      ],
+      "taxonId": 8364,
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Amphibia",
+        "Batrachia",
+        "Anura",
+        "Pipoidea",
+        "Pipidae",
+        "Xenopodinae",
+        "Xenopus",
+        "Silurana"
+      ]
+    },
+    "proteinExistence": "2: Evidence at transcript level",
+    "proteinDescription": {
+      "recommendedName": {
+        "fullName": {
+          "value": "Membrane protein FAM174"
+        }
+      },
+      "alternativeNames": [
+        {
+          "fullName": {
+            "value": "Transmembrane protein 157"
+          }
+        }
+      ],
+      "flag": "Precursor"
+    },
+    "genes": [
+      {
+        "geneName": {
+          "value": "fam174"
+        },
+        "orfNames": [
+          {
+            "value": "TEgg068m05.1"
+          }
+        ]
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000305"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000305"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 30,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 31,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 146,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Membrane protein FAM174",
+        "featureId": "PRO_0000370364"
+      },
+      {
+        "type": "Topological domain",
+        "location": {
+          "start": {
+            "value": 31,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 80,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Extracellular",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ]
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 81,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 101,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ]
+      },
+      {
+        "type": "Topological domain",
+        "location": {
+          "start": {
+            "value": 102,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 146,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Cytoplasmic",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 43,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 75,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 125,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 146,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      },
+      {
+        "type": "Compositional bias",
+        "location": {
+          "start": {
+            "value": 129,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 138,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Acidic residues",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      },
+      {
+        "type": "Glycosylation",
+        "location": {
+          "start": {
+            "value": 55,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 55,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "N-linked (GlcNAc...) asparagine",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255"
+          }
+        ],
+        "featureId": ""
+      }
+    ],
+    "keywords": [
+      {
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "CI-ACE7H8B93ASP8",
+          "citationType": "submission",
+          "authoringGroup": [
+            "Sanger Xenopus tropicalis EST/cDNA project"
+          ],
+          "publicationDate": "OCT-2006",
+          "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+        ],
+        "referenceComments": [
+          {
+            "value": "Egg",
+            "type": "TISSUE"
+          }
+        ]
+      },
+      {
+        "referenceNumber": 2,
+        "citation": {
+          "id": "CI-2IMPSC70KSOVK",
+          "citationType": "submission",
+          "authoringGroup": [
+            "NIH - Xenopus Gene Collection (XGC) project"
+          ],
+          "publicationDate": "NOV-2006",
+          "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+        ],
+        "referenceComments": [
+          {
+            "value": "N6",
+            "type": "STRAIN"
+          },
+          {
+            "value": "Skin",
+            "type": "TISSUE"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "EMBL",
+        "id": "CR761132",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "CAJ82108.1"
+          },
+          {
+            "key": "Status",
+            "value": "-"
+          },
+          {
+            "key": "MoleculeType",
+            "value": "mRNA"
+          }
+        ]
+      },
+      {
+        "database": "EMBL",
+        "id": "BC127343",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "AAI27344.1"
+          },
+          {
+            "key": "Status",
+            "value": "-"
+          },
+          {
+            "key": "MoleculeType",
+            "value": "mRNA"
+          }
+        ]
+      },
+      {
+        "database": "RefSeq",
+        "id": "NP_001017124.1",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "NM_001017124.2"
+          }
+        ]
+      },
+      {
+        "database": "AlphaFoldDB",
+        "id": "A0JPB5",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "SMR",
+        "id": "A0JPB5",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "FunCoup",
+        "id": "A0JPB5",
+        "properties": [
+          {
+            "key": "Number of interactors",
+            "value": "171"
+          }
+        ]
+      },
+      {
+        "database": "STRING",
+        "id": "8364.ENSXETP00000043775",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "GlyCosmos",
+        "id": "A0JPB5",
+        "properties": [
+          {
+            "key": "glycosylation",
+            "value": "1 site, No reported glycans"
+          }
+        ]
+      },
+      {
+        "database": "PaxDb",
+        "id": "8364-ENSXETP00000043775",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "DNASU",
+        "id": "549878",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Ensembl",
+        "id": "ENSXETT00000062498",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "ENSXETP00000061472"
+          },
+          {
+            "key": "GeneId",
+            "value": "ENSXETG00000026245"
+          }
+        ]
+      },
+      {
+        "database": "GeneID",
+        "id": "549878",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "KEGG",
+        "id": "xtr:549878",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "AGR",
+        "id": "Xenbase:XB-GENE-6538612",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "CTD",
+        "id": "345757",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Xenbase",
+        "id": "XB-GENE-6538612",
+        "properties": [
+          {
+            "key": "GeneName",
+            "value": "fam174a"
+          }
+        ]
+      },
+      {
+        "database": "eggNOG",
+        "id": "ENOG502S4HB",
+        "properties": [
+          {
+            "key": "ToxonomicScope",
+            "value": "Eukaryota"
+          }
+        ]
+      },
+      {
+        "database": "GeneTree",
+        "id": "ENSGT00730000111385",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "InParanoid",
+        "id": "A0JPB5",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OMA",
+        "id": "CCVPDVR",
+        "properties": [
+          {
+            "key": "Fingerprint",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000008143",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome 1"
+          }
+        ]
+      },
+      {
+        "database": "Bgee",
+        "id": "ENSXETG00000026245",
+        "properties": [
+          {
+            "key": "ExpressionPatterns",
+            "value": "Expressed in testis and 13 other cell types or tissues"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF1",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "MEMBRANE PROTEIN FAM174A"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MGCNSYMPQGSAGGMLLLLLAFCLLGDAGCALSPPAASPALPTAHLPLSPRKGSNSSTAAGAPLATVPSATSPNKPRTQRALVVLVLVSAAVIIYFVIRTMRTRRKNKKTRKYGVLDTNLGNMELTPLEQDDEDDDTLFDANQSRR",
+      "length": 146,
+      "molWeight": 15499,
+      "crc64": "E6E1548543F9E919",
+      "md5": "DDDFEFA5ABDCB4D7933543A3764A784A"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Topological domain": 2,
+        "Transmembrane": 1,
+        "Region": 2,
+        "Compositional bias": 1,
+        "Glycosylation": 1
+      },
+      "uniParcId": "UPI000069E6A9"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "A0A0R4ICP9",
+    "secondaryAccessions": [
+      "A0A8M1P7H7"
+    ],
+    "uniProtkbId": "A0A0R4ICP9_DANRE",
+    "entryAudit": {
+      "firstPublicDate": "2016-01-20",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2016-01-20",
+      "entryVersion": 50,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 2.0,
+    "organism": {
+      "scientificName": "Danio rerio",
+      "commonName": "Zebrafish",
+      "synonyms": [
+        "Brachydanio rerio"
+      ],
+      "taxonId": 7955,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000000437"
+        },
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "RefSeq",
+          "id": "NP_001295480.1"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Actinopterygii",
+        "Neopterygii",
+        "Teleostei",
+        "Ostariophysi",
+        "Cypriniformes",
+        "Danionidae",
+        "Danioninae",
+        "Danio"
+      ]
+    },
+    "proteinExistence": "3: Inferred from homology",
+    "proteinDescription": {
+      "submissionNames": [
+        {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001295480.1"
+              }
+            ],
+            "value": "Protein FAM174C precursor"
+          }
+        }
+      ],
+      "flag": "Precursor"
+    },
+    "genes": [
+      {
+        "geneName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "RefSeq",
+              "id": "NP_001295480.1"
+            },
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "ZFIN",
+              "id": "ZDB-GENE-030131-6242"
+            }
+          ],
+          "value": "fam174c"
+        },
+        "synonyms": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001295480.1"
+              }
+            ],
+            "value": "fi40b06"
+          },
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001295480.1"
+              }
+            ],
+            "value": "si:ch211-262i1.6"
+          },
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001295480.1"
+              }
+            ],
+            "value": "wu:fd58f02"
+          },
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001295480.1"
+              }
+            ],
+            "value": "wu:fi40b06"
+          }
+        ]
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 19,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          },
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001295480.1"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 20,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 120,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          },
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001295480.1"
+          }
+        ],
+        "featureId": "PRO_5035035588"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 57,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 77,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 22,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 42,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      },
+      {
+        "type": "Compositional bias",
+        "location": {
+          "start": {
+            "value": 28,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 42,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Polar residues",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Proteomes",
+            "id": "UP000000437"
+          }
+        ],
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "27189481",
+          "citationType": "journal article",
+          "authors": [
+            "Pasquier J.",
+            "Cabau C.",
+            "Nguyen T.",
+            "Jouanno E.",
+            "Severac D.",
+            "Braasch I.",
+            "Journot L.",
+            "Pontarotti P.",
+            "Klopp C.",
+            "Postlethwait J.H.",
+            "Guiguen Y.",
+            "Bobe J."
+          ],
+          "citationCrossReferences": [
+            {
+              "database": "PubMed",
+              "id": "27189481"
+            }
+          ],
+          "title": "Gene evolution and gene expression after whole genome duplication in fish: the PhyloFish database.",
+          "publicationDate": "2016",
+          "journal": "BMC Genomics",
+          "firstPage": "368",
+          "lastPage": "368",
+          "volume": "17"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001295480.1"
+              }
+            ],
+            "value": "Tuebingen",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001295480.1"
+          }
+        ]
+      },
+      {
+        "referenceNumber": 2,
+        "citation": {
+          "id": "CI-FT6AV21EHNJSG",
+          "citationType": "submission",
+          "authoringGroup": [
+            "RefSeq"
+          ],
+          "publicationDate": "JUL-2026",
+          "submissionDatabase": "UniProtKB"
+        },
+        "referencePositions": [
+          "IDENTIFICATION"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001295480.1"
+              }
+            ],
+            "value": "Tuebingen",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001295480.1"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "RefSeq",
+        "id": "NP_001295480.1",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "NM_001308551.1"
+          }
+        ]
+      },
+      {
+        "database": "AlphaFoldDB",
+        "id": "A0A0R4ICP9",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "SMR",
+        "id": "A0A0R4ICP9",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "STRING",
+        "id": "7955.ENSDARP00000131093",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "PaxDb",
+        "id": "7955-ENSDARP00000131093",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "PeptideAtlas",
+        "id": "A0A0R4ICP9",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "GeneID",
+        "id": "334310",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "KEGG",
+        "id": "dre:334310",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "AGR",
+        "id": "ZFIN:ZDB-GENE-030131-6242",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "CTD",
+        "id": "55009",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "ZFIN",
+        "id": "ZDB-GENE-030131-6242",
+        "properties": [
+          {
+            "key": "GeneName",
+            "value": "fam174c"
+          }
+        ]
+      },
+      {
+        "database": "GeneTree",
+        "id": "ENSGT00530000064649",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OMA",
+        "id": "ANMQMVQ",
+        "properties": [
+          {
+            "key": "Fingerprint",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OrthoDB",
+        "id": "5917722at2759",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000000437",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome 11"
+          }
+        ]
+      },
+      {
+        "database": "Bgee",
+        "id": "ENSDARG00000101341",
+        "properties": [
+          {
+            "key": "ExpressionPatterns",
+            "value": "Expressed in swim bladder and 27 other cell types or tissues"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0005576",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:extracellular region"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IBA:GO_Central"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF2",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "PROTEIN FAM174C"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MTLLRFIPLLLTFWAVSFADDNEHKSGSTKPPTSTISNSTEKYNSNNASDVAMINRALYVLIGITAIGVLYFLVRAVRLKKTGVQKKYGLLSNYDDTMEMAHLESDEDDTTVYEAKSLRR",
+      "length": 120,
+      "molWeight": 13498,
+      "crc64": "64D14EE737B3303D",
+      "md5": "0E5282F5893958B3B8456A2A4952C381"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1,
+        "Region": 1,
+        "Compositional bias": 1
+      },
+      "uniParcId": "UPI0001A2C2DD"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "R4GDM5",
+    "secondaryAccessions": [
+      "A0A8M1NCI3"
+    ],
+    "uniProtkbId": "R4GDM5_DANRE",
+    "entryAudit": {
+      "firstPublicDate": "2013-06-26",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2013-06-26",
+      "entryVersion": 58,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 2.0,
+    "organism": {
+      "scientificName": "Danio rerio",
+      "commonName": "Zebrafish",
+      "synonyms": [
+        "Brachydanio rerio"
+      ],
+      "taxonId": 7955,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000000437"
+        },
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "RefSeq",
+          "id": "NP_001076565.1"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Actinopterygii",
+        "Neopterygii",
+        "Teleostei",
+        "Ostariophysi",
+        "Cypriniformes",
+        "Danionidae",
+        "Danioninae",
+        "Danio"
+      ]
+    },
+    "proteinExistence": "3: Inferred from homology",
+    "proteinDescription": {
+      "submissionNames": [
+        {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001076565.1"
+              }
+            ],
+            "value": "Membrane protein FAM174B isoform 1 precursor"
+          }
+        }
+      ],
+      "flag": "Precursor"
+    },
+    "genes": [
+      {
+        "geneName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "RefSeq",
+              "id": "NP_001076565.1"
+            },
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "ZFIN",
+              "id": "ZDB-GENE-050419-78"
+            }
+          ],
+          "value": "fam174b"
+        },
+        "synonyms": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001076565.1"
+              }
+            ],
+            "value": "si:ch211-196l7.3"
+          }
+        ]
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 19,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          },
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001076565.1"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 20,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 143,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          },
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001076565.1"
+          }
+        ],
+        "featureId": "PRO_5035034650"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 68,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 88,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 22,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 48,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Proteomes",
+            "id": "UP000000437"
+          }
+        ],
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "19478994",
+          "citationType": "journal article",
+          "authors": [
+            "Canestro C.",
+            "Catchen J.M.",
+            "Rodriguez-Mari A.",
+            "Yokoi H.",
+            "Postlethwait J.H."
+          ],
+          "citationCrossReferences": [
+            {
+              "database": "PubMed",
+              "id": "19478994"
+            },
+            {
+              "database": "DOI",
+              "id": "10.1371/journal.pgen.1000496"
+            }
+          ],
+          "title": "Consequences of lineage-specific gene loss on functional evolution of surviving paralogs: ALDH1A and retinoic acid signaling in vertebrate genomes.",
+          "publicationDate": "2009",
+          "journal": "PLoS Genet.",
+          "firstPage": "e1000496",
+          "lastPage": "e1000496",
+          "volume": "5"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001076565.1"
+              }
+            ],
+            "value": "Tuebingen",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001076565.1"
+          }
+        ]
+      },
+      {
+        "referenceNumber": 2,
+        "citation": {
+          "id": "26469318",
+          "citationType": "journal article",
+          "authors": [
+            "Elkon R.",
+            "Milon B.",
+            "Morrison L.",
+            "Shah M.",
+            "Vijayakumar S.",
+            "Racherla M.",
+            "Leitch C.C.",
+            "Silipino L.",
+            "Hadi S.",
+            "Weiss-Gayet M.",
+            "Barras E.",
+            "Schmid C.D.",
+            "Ait-Lounis A.",
+            "Barnes A.",
+            "Song Y.",
+            "Eisenman D.J.",
+            "Eliyahu E.",
+            "Frolenkov G.I.",
+            "Strome S.E.",
+            "Durand B.",
+            "Zaghloul N.A.",
+            "Jones S.M.",
+            "Reith W.",
+            "Hertzano R."
+          ],
+          "citationCrossReferences": [
+            {
+              "database": "PubMed",
+              "id": "26469318"
+            }
+          ],
+          "title": "RFX transcription factors are essential for hearing in mice.",
+          "publicationDate": "2015",
+          "journal": "Nat. Commun.",
+          "firstPage": "8549",
+          "lastPage": "8549",
+          "volume": "6"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001076565.1"
+              }
+            ],
+            "value": "Tuebingen",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001076565.1"
+          }
+        ]
+      },
+      {
+        "referenceNumber": 3,
+        "citation": {
+          "id": "CI-FT6AV21EHNJSG",
+          "citationType": "submission",
+          "authoringGroup": [
+            "RefSeq"
+          ],
+          "publicationDate": "JUL-2026",
+          "submissionDatabase": "UniProtKB"
+        },
+        "referencePositions": [
+          "IDENTIFICATION"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001076565.1"
+              }
+            ],
+            "value": "Tuebingen",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001076565.1"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "RefSeq",
+        "id": "NP_001076565.1",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "NM_001083096.1"
+          }
+        ]
+      },
+      {
+        "database": "AlphaFoldDB",
+        "id": "R4GDM5",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "GeneID",
+        "id": "798908",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "AGR",
+        "id": "ZFIN:ZDB-GENE-050419-78",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "CTD",
+        "id": "400451",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "ZFIN",
+        "id": "ZDB-GENE-050419-78",
+        "properties": [
+          {
+            "key": "GeneName",
+            "value": "fam174b"
+          }
+        ]
+      },
+      {
+        "database": "GeneTree",
+        "id": "ENSGT00730000111392",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OMA",
+        "id": "AAAWKVI",
+        "properties": [
+          {
+            "key": "Fingerprint",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OrthoDB",
+        "id": "9950075at2759",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000000437",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome 18"
+          }
+        ]
+      },
+      {
+        "database": "Bgee",
+        "id": "ENSDARG00000068709",
+        "properties": [
+          {
+            "key": "ExpressionPatterns",
+            "value": "Expressed in heart and 20 other cell types or tissues"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF3",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "MEMBRANE PROTEIN FAM174B"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MWLYTFAVALIVIAQEINGEPHTRPSSATPLNATLPPQEEGSAQNTTDAAVGSRLSTILRDLPTIKNISIFICVLTTLLITCLVIKICRSARKIRKTRKYDIITTPAERVEMAPLNEENDEEDDSTLFDVKYRCITTTRFMCK",
+      "length": 143,
+      "molWeight": 16063,
+      "crc64": "4A7E083A726BF2D9",
+      "md5": "05BB211B2270414E4C68522BE5E7E97C"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1,
+        "Region": 1
+      },
+      "uniParcId": "UPI000059E4BD"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "A0A8V0YEW3",
+    "uniProtkbId": "A0A8V0YEW3_CHICK",
+    "entryAudit": {
+      "firstPublicDate": "2022-12-14",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2022-12-14",
+      "entryVersion": 19,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 2.0,
+    "organism": {
+      "scientificName": "Gallus gallus",
+      "commonName": "Chicken",
+      "taxonId": 9031,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Ensembl",
+          "id": "ENSGALP00010017456.1"
+        },
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000000539"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Archelosauria",
+        "Archosauria",
+        "Dinosauria",
+        "Saurischia",
+        "Theropoda",
+        "Coelurosauria",
+        "Aves",
+        "Neognathae",
+        "Galloanserae",
+        "Galliformes",
+        "Phasianidae",
+        "Phasianinae",
+        "Gallus"
+      ]
+    },
+    "proteinExistence": "3: Inferred from homology",
+    "proteinDescription": {
+      "recommendedName": {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000256",
+              "source": "ARBA",
+              "id": "ARBA00041422"
+            }
+          ],
+          "value": "Transmembrane protein 157"
+        }
+      }
+    },
+    "genes": [
+      {
+        "geneName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "Ensembl",
+              "id": "ENSGALP00010017456.1"
+            }
+          ],
+          "value": "FAM174A"
+        }
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 21,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 22,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 138,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Transmembrane protein 157",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "featureId": "PRO_5036470097"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 67,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 87,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 33,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 60,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      },
+      {
+        "type": "Compositional bias",
+        "location": {
+          "start": {
+            "value": 33,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 48,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Polar residues",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Proteomes",
+            "id": "UP000000539"
+          }
+        ],
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "CI-5F9D4Q25EO8U6",
+          "citationType": "submission",
+          "authors": [
+            "Warren W.",
+            "Formenti G.",
+            "Fedrigo O.",
+            "Haase B.",
+            "Mountcastle J.",
+            "Balacco J.",
+            "Tracey A.",
+            "Schneider V.",
+            "Okimoto R.",
+            "Cheng H.",
+            "Hawken R.",
+            "Howe K.",
+            "Jarvis E.D."
+          ],
+          "title": "Gallus gallus (Chicken) genome, bGalGal1, GRCg7b, maternal haplotype autosomes + Z & W.",
+          "publicationDate": "NOV-2020",
+          "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "Ensembl",
+                "id": "ENSGALP00010017456.1"
+              }
+            ],
+            "value": "Broiler",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Ensembl",
+            "id": "ENSGALP00010017456.1"
+          }
+        ]
+      },
+      {
+        "referenceNumber": 2,
+        "citation": {
+          "id": "CI-20IM2DDAQPFF7",
+          "citationType": "submission",
+          "authoringGroup": [
+            "Ensembl"
+          ],
+          "publicationDate": "JUL-2026",
+          "submissionDatabase": "UniProtKB"
+        },
+        "referencePositions": [
+          "IDENTIFICATION"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "Ensembl",
+                "id": "ENSGALP00010017456.1"
+              }
+            ],
+            "value": "broiler",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Ensembl",
+            "id": "ENSGALP00010017456.1"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "AlphaFoldDB",
+        "id": "A0A8V0YEW3",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "FunCoup",
+        "id": "A0A8V0YEW3",
+        "properties": [
+          {
+            "key": "Number of interactors",
+            "value": "62"
+          }
+        ]
+      },
+      {
+        "database": "Ensembl",
+        "id": "ENSGALT00010030038.1",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "ENSGALP00010017456.1"
+          },
+          {
+            "key": "GeneId",
+            "value": "ENSGALG00010012532.1"
+          }
+        ]
+      },
+      {
+        "database": "GeneTree",
+        "id": "ENSGT00730000111385",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OrthoDB",
+        "id": "5917722at2759",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000000539",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome Z"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF1",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "MEMBRANE PROTEIN FAM174A"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MWPPPPWLLAWLVLAARCGEAAVALVGSPFVSPQPTETAGGATRSSSGRLAEVSVPPEQGQPMTQRALSVLVLASAALIVYFVIRTVRLRRLNRKTRRYGVLDTNVENLELTPLEQDDDDDDTTLFDANHPRRFVCRS",
+      "length": 138,
+      "molWeight": 15226,
+      "crc64": "DBF8230DD844F6C0",
+      "md5": "82B75AC8965C4FFA920BBBC92682CE0D"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1,
+        "Region": 1,
+        "Compositional bias": 1
+      },
+      "uniParcId": "UPI0020B0B8C8"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "A0A8V1AIW5",
+    "uniProtkbId": "A0A8V1AIW5_CHICK",
+    "entryAudit": {
+      "firstPublicDate": "2022-12-14",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2022-12-14",
+      "entryVersion": 19,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 2.0,
+    "organism": {
+      "scientificName": "Gallus gallus",
+      "commonName": "Chicken",
+      "taxonId": 9031,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Ensembl",
+          "id": "ENSGALP00010041670.1"
+        },
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000000539"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Archelosauria",
+        "Archosauria",
+        "Dinosauria",
+        "Saurischia",
+        "Theropoda",
+        "Coelurosauria",
+        "Aves",
+        "Neognathae",
+        "Galloanserae",
+        "Galliformes",
+        "Phasianidae",
+        "Phasianinae",
+        "Gallus"
+      ]
+    },
+    "proteinExistence": "3: Inferred from homology",
+    "proteinDescription": {
+      "submissionNames": [
+        {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "Ensembl",
+                "id": "ENSGALP00010041670.1"
+              }
+            ],
+            "value": "Family with sequence similarity 174 member C"
+          }
+        }
+      ]
+    },
+    "genes": [
+      {
+        "geneName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "Ensembl",
+              "id": "ENSGALP00010041670.1"
+            }
+          ],
+          "value": "C19orf24"
+        }
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 19,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 20,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 130,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "featureId": "PRO_5036486066"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 55,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 75,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 21,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 40,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Proteomes",
+            "id": "UP000000539"
+          }
+        ],
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "CI-5F9D4Q25EO8U6",
+          "citationType": "submission",
+          "authors": [
+            "Warren W.",
+            "Formenti G.",
+            "Fedrigo O.",
+            "Haase B.",
+            "Mountcastle J.",
+            "Balacco J.",
+            "Tracey A.",
+            "Schneider V.",
+            "Okimoto R.",
+            "Cheng H.",
+            "Hawken R.",
+            "Howe K.",
+            "Jarvis E.D."
+          ],
+          "title": "Gallus gallus (Chicken) genome, bGalGal1, GRCg7b, maternal haplotype autosomes + Z & W.",
+          "publicationDate": "NOV-2020",
+          "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "Ensembl",
+                "id": "ENSGALP00010041670.1"
+              }
+            ],
+            "value": "Broiler",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Ensembl",
+            "id": "ENSGALP00010041670.1"
+          }
+        ]
+      },
+      {
+        "referenceNumber": 2,
+        "citation": {
+          "id": "CI-20IM2DDAQPFF7",
+          "citationType": "submission",
+          "authoringGroup": [
+            "Ensembl"
+          ],
+          "publicationDate": "JUL-2026",
+          "submissionDatabase": "UniProtKB"
+        },
+        "referencePositions": [
+          "IDENTIFICATION"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "Ensembl",
+                "id": "ENSGALP00010041670.1"
+              }
+            ],
+            "value": "broiler",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Ensembl",
+            "id": "ENSGALP00010041670.1"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "AlphaFoldDB",
+        "id": "A0A8V1AIW5",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "FunCoup",
+        "id": "A0A8V1AIW5",
+        "properties": [
+          {
+            "key": "Number of interactors",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "database": "Ensembl",
+        "id": "ENSGALT00010067927.1",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "ENSGALP00010041670.1"
+          },
+          {
+            "key": "GeneId",
+            "value": "ENSGALG00010028028.1"
+          }
+        ]
+      },
+      {
+        "database": "GeneTree",
+        "id": "ENSGT00530000064649",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OrthoDB",
+        "id": "5917722at2759",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000000539",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome 28"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0005737",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:cytoplasm"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:Ensembl"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0005576",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:extracellular region"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IBA:GO_Central"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF2",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "PROTEIN FAM174C"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MLRPQPLCVLLLLLHGGRAASPNNGTETPRAAEGNGTRTGAGLLPASGLPVLRRAVFVVSALSALAALYFVLRTFRSRPDGRRREPSAAFRWKKPQRKKYGLLSSSDERVEMASLDSDEDTVFETQNLRR",
+      "length": 130,
+      "molWeight": 14305,
+      "crc64": "D20492043B5FA676",
+      "md5": "5589335DC1E559B61F31784356CD37FB"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1,
+        "Region": 1
+      },
+      "uniParcId": "UPI000D2D05D2"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "Q5ZHR0",
+    "uniProtkbId": "Q5ZHR0_CHICK",
+    "entryAudit": {
+      "firstPublicDate": "2004-11-23",
+      "lastAnnotationUpdateDate": "2025-10-08",
+      "lastSequenceUpdateDate": "2004-11-23",
+      "entryVersion": 48,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 2.0,
+    "organism": {
+      "scientificName": "Gallus gallus",
+      "commonName": "Chicken",
+      "taxonId": 9031,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "EMBL",
+          "id": "CAG32733.1"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Archelosauria",
+        "Archosauria",
+        "Dinosauria",
+        "Saurischia",
+        "Theropoda",
+        "Coelurosauria",
+        "Aves",
+        "Neognathae",
+        "Galloanserae",
+        "Galliformes",
+        "Phasianidae",
+        "Phasianinae",
+        "Gallus"
+      ]
+    },
+    "proteinExistence": "2: Evidence at transcript level",
+    "proteinDescription": {
+      "recommendedName": {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0008006",
+              "source": "Google",
+              "id": "ProtNLM"
+            }
+          ],
+          "value": "Family with sequence similarity 174 member C"
+        }
+      }
+    },
+    "genes": [
+      {
+        "orfNames": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "EMBL",
+                "id": "CAG32733.1"
+              }
+            ],
+            "value": "RCJMB04_34d21"
+          }
+        ]
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 19,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 20,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 130,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Family with sequence similarity 174 member C",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "featureId": "PRO_5004265855"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 55,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 75,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 20,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 45,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "15642098",
+          "citationType": "journal article",
+          "authors": [
+            "Caldwell R.B.",
+            "Kierzek A.M.",
+            "Arakawa H.",
+            "Bezzubov Y.",
+            "Zaim J.",
+            "Fiedler P.",
+            "Kutter S.",
+            "Blagodatski A.",
+            "Kostovska D.",
+            "Koter M.",
+            "Plachy J.",
+            "Carninci P.",
+            "Hayashizaki Y.",
+            "Buerstedde J.M."
+          ],
+          "citationCrossReferences": [
+            {
+              "database": "PubMed",
+              "id": "15642098"
+            },
+            {
+              "database": "DOI",
+              "id": "10.1186/gb-2004-6-1-r6"
+            }
+          ],
+          "title": "Full-length cDNAs from chicken bursal lymphocytes to facilitate gene function analysis.",
+          "publicationDate": "2005",
+          "journal": "Genome Biol.",
+          "firstPage": "R6.1",
+          "lastPage": "R6.9",
+          "volume": "6"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "EMBL",
+                "id": "CAG32733.1"
+              }
+            ],
+            "value": "CB",
+            "type": "STRAIN"
+          },
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "EMBL",
+                "id": "CAG32733.1"
+              }
+            ],
+            "value": "Bursa",
+            "type": "TISSUE"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "EMBL",
+            "id": "CAG32733.1"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "EMBL",
+        "id": "AJ721074",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "CAG32733.1"
+          },
+          {
+            "key": "Status",
+            "value": "-"
+          },
+          {
+            "key": "MoleculeType",
+            "value": "mRNA"
+          }
+        ]
+      },
+      {
+        "database": "AlphaFoldDB",
+        "id": "Q5ZHR0",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "VEuPathDB",
+        "id": "HostDB:geneid_101748529",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF2",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "PROTEIN FAM174C"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MLRPQPLCVLLLLLHGGRAASPNNGTETPRAAEGNGTRTGAGPLPASGLPVLRRAVFVVSALSALAALYFVLRTFRSRPDGRRREPSAAFRWKKPQRKKYGLLSSSDERVEMASLDSDEDTVFETQNLRR",
+      "length": 130,
+      "molWeight": 14289,
+      "crc64": "CE1953D82683A662",
+      "md5": "6C5A4E3D05654188F6797F9DFD5DBA40"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1,
+        "Region": 1
+      },
+      "uniParcId": "UPI00004439B4"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "A0A8J0R203",
+    "uniProtkbId": "A0A8J0R203_XENTR",
+    "entryAudit": {
+      "firstPublicDate": "2022-05-25",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2022-05-25",
+      "entryVersion": 21,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 1.0,
+    "organism": {
+      "scientificName": "Xenopus tropicalis",
+      "commonName": "Western clawed frog",
+      "synonyms": [
+        "Silurana tropicalis"
+      ],
+      "taxonId": 8364,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000008143"
+        },
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "RefSeq",
+          "id": "XP_004912715.2"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Amphibia",
+        "Batrachia",
+        "Anura",
+        "Pipoidea",
+        "Pipidae",
+        "Xenopodinae",
+        "Xenopus",
+        "Silurana"
+      ]
+    },
+    "proteinExistence": "3: Inferred from homology",
+    "proteinDescription": {
+      "submissionNames": [
+        {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_004912715.2"
+              }
+            ],
+            "value": "Membrane protein FAM174B isoform X2"
+          }
+        }
+      ]
+    },
+    "genes": [
+      {
+        "geneName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "RefSeq",
+              "id": "XP_004912715.2"
+            },
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "Xenbase",
+              "id": "XB-GENE-5950250"
+            }
+          ],
+          "value": "fam174b"
+        }
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 20,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 21,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 138,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "featureId": "PRO_5035245862"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 71,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 91,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Proteomes",
+            "id": "UP000008143"
+          }
+        ],
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "CI-FT6AV21EHNJSG",
+          "citationType": "submission",
+          "authoringGroup": [
+            "RefSeq"
+          ],
+          "publicationDate": "JUL-2026",
+          "submissionDatabase": "UniProtKB"
+        },
+        "referencePositions": [
+          "IDENTIFICATION"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_004912715.2"
+              }
+            ],
+            "value": "Nigerian",
+            "type": "STRAIN"
+          },
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_004912715.2"
+              }
+            ],
+            "value": "Liver and blood",
+            "type": "TISSUE"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "XP_004912715.2"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "RefSeq",
+        "id": "XP_004912715.2",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "XM_004912658.4"
+          }
+        ]
+      },
+      {
+        "database": "AlphaFoldDB",
+        "id": "A0A8J0R203",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "GeneID",
+        "id": "100379876",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "AGR",
+        "id": "Xenbase:XB-GENE-5950250",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "CTD",
+        "id": "400451",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Xenbase",
+        "id": "XB-GENE-5950250",
+        "properties": [
+          {
+            "key": "GeneName",
+            "value": "fam174b"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000008143",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome 3"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF3",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "MEMBRANE PROTEIN FAM174B"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MKVLLLSVLACLLLYNPALGIPVEKREMEHSTAATNVRNSTAEIPAPRDNSTAKVSRFNVIERYMPTIKNVFIFVCGLSTFLIVCLVIKIFRSGKRIRKTRKYDIITTPAERVEMAPLNDDNYEDEDATVFDIKYRYR",
+      "length": 138,
+      "molWeight": 15848,
+      "crc64": "1EC67C7433184A99",
+      "md5": "EC15E3827D5806796C95AD496063FBE9"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1
+      },
+      "uniParcId": "UPI0012F644C6"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "Q28HB7",
+    "secondaryAccessions": [
+      "A0A6I8QBY8"
+    ],
+    "uniProtkbId": "Q28HB7_XENTR",
+    "entryAudit": {
+      "firstPublicDate": "2006-04-04",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2006-04-04",
+      "entryVersion": 82,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 1.0,
+    "organism": {
+      "scientificName": "Xenopus tropicalis",
+      "commonName": "Western clawed frog",
+      "synonyms": [
+        "Silurana tropicalis"
+      ],
+      "taxonId": 8364,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "EMBL",
+          "id": "CAJ82048.1"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Amphibia",
+        "Batrachia",
+        "Anura",
+        "Pipoidea",
+        "Pipidae",
+        "Xenopodinae",
+        "Xenopus",
+        "Silurana"
+      ]
+    },
+    "proteinExistence": "2: Evidence at transcript level",
+    "proteinDescription": {
+      "submissionNames": [
+        {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "EMBL",
+                "id": "CAJ82048.1"
+              }
+            ],
+            "value": "Novel protein"
+          }
+        }
+      ]
+    },
+    "genes": [
+      {
+        "geneName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "Xenbase",
+              "id": "XB-GENE-5728968"
+            }
+          ],
+          "value": "fam174c"
+        },
+        "orfNames": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "EMBL",
+                "id": "CAJ82048.1"
+              }
+            ],
+            "value": "TEgg026g04.1-001"
+          }
+        ]
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 19,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 20,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 124,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "featureId": "PRO_5048129173"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 63,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 83,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "CI-2MASK8RBLNKHL",
+          "citationType": "submission",
+          "authors": [
+            "Amaya E.",
+            "Ashurst J.L.",
+            "Bonfield J.K.",
+            "Croning M.D.R.",
+            "Chen C-K.",
+            "Davies R.M.",
+            "Francis M.D.",
+            "Garrett N.",
+            "Gilchrist M.J.",
+            "Grafham D.V.",
+            "McLaren S.R.",
+            "Papalopulu N.",
+            "Rogers J.",
+            "Smith J.C.",
+            "Taylor R.G.",
+            "Voigt J.",
+            "Zorn A.M."
+          ],
+          "publicationDate": "OCT-2006",
+          "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE"
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "EMBL",
+            "id": "CAJ82048.1"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "EMBL",
+        "id": "CR760950",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "CAJ82048.1"
+          },
+          {
+            "key": "Status",
+            "value": "-"
+          },
+          {
+            "key": "MoleculeType",
+            "value": "mRNA"
+          }
+        ]
+      },
+      {
+        "database": "RefSeq",
+        "id": "NP_001037915.1",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "NM_001044450.1"
+          }
+        ]
+      },
+      {
+        "database": "RefSeq",
+        "id": "XP_012819506.2",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "XM_012964052.3"
+          }
+        ]
+      },
+      {
+        "database": "AlphaFoldDB",
+        "id": "Q28HB7",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "GeneID",
+        "id": "733527",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "KEGG",
+        "id": "xtr:733527",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "AGR",
+        "id": "Xenbase:XB-GENE-5728968",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "CTD",
+        "id": "55009",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Xenbase",
+        "id": "XB-GENE-5728968",
+        "properties": [
+          {
+            "key": "GeneName",
+            "value": "fam174c"
+          }
+        ]
+      },
+      {
+        "database": "GeneTree",
+        "id": "ENSGT00530000064649",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OMA",
+        "id": "ANMQMVQ",
+        "properties": [
+          {
+            "key": "Fingerprint",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OrthoDB",
+        "id": "5917722at2759",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF2",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "PROTEIN FAM174C"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MWFFASILVLLVAGKLVDSAGQNSTAPPQAADVTTKYNSQNTTTKHNVQETFFGANVQMVQRAFYVLIGISLLAVLYFIIRTLRLKKKPIKKKYGLLSDYDENMEMGSLDSDEEKIFEARSLRR",
+      "length": 124,
+      "molWeight": 14055,
+      "crc64": "EC44931DDBD99D86",
+      "md5": "6A952C68E0C8D1239B0C0E01CE457FD0"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1
+      },
+      "uniParcId": "UPI00006C8E50"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "A0A8V0Z734",
+    "uniProtkbId": "A0A8V0Z734_CHICK",
+    "entryAudit": {
+      "firstPublicDate": "2022-12-14",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2022-12-14",
+      "entryVersion": 19,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 1.0,
+    "organism": {
+      "scientificName": "Gallus gallus",
+      "commonName": "Chicken",
+      "taxonId": 9031,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Ensembl",
+          "id": "ENSGALP00010026763.1"
+        },
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000000539"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Archelosauria",
+        "Archosauria",
+        "Dinosauria",
+        "Saurischia",
+        "Theropoda",
+        "Coelurosauria",
+        "Aves",
+        "Neognathae",
+        "Galloanserae",
+        "Galliformes",
+        "Phasianidae",
+        "Phasianinae",
+        "Gallus"
+      ]
+    },
+    "proteinExistence": "3: Inferred from homology",
+    "proteinDescription": {
+      "submissionNames": [
+        {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "Ensembl",
+                "id": "ENSGALP00010026763.1"
+              }
+            ],
+            "value": "Family with sequence similarity 174 member B"
+          }
+        }
+      ]
+    },
+    "genes": [
+      {
+        "geneName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "Ensembl",
+              "id": "ENSGALP00010026763.1"
+            }
+          ],
+          "value": "FAM174B"
+        }
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 23,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 24,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 207,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "featureId": "PRO_5036501734"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 71,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 92,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 24,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 53,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Disordered",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "MobiDB-lite"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Proteomes",
+            "id": "UP000000539"
+          }
+        ],
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "CI-5F9D4Q25EO8U6",
+          "citationType": "submission",
+          "authors": [
+            "Warren W.",
+            "Formenti G.",
+            "Fedrigo O.",
+            "Haase B.",
+            "Mountcastle J.",
+            "Balacco J.",
+            "Tracey A.",
+            "Schneider V.",
+            "Okimoto R.",
+            "Cheng H.",
+            "Hawken R.",
+            "Howe K.",
+            "Jarvis E.D."
+          ],
+          "title": "Gallus gallus (Chicken) genome, bGalGal1, GRCg7b, maternal haplotype autosomes + Z & W.",
+          "publicationDate": "NOV-2020",
+          "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+        },
+        "referencePositions": [
+          "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "Ensembl",
+                "id": "ENSGALP00010026763.1"
+              }
+            ],
+            "value": "Broiler",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Ensembl",
+            "id": "ENSGALP00010026763.1"
+          }
+        ]
+      },
+      {
+        "referenceNumber": 2,
+        "citation": {
+          "id": "CI-20IM2DDAQPFF7",
+          "citationType": "submission",
+          "authoringGroup": [
+            "Ensembl"
+          ],
+          "publicationDate": "JUL-2026",
+          "submissionDatabase": "UniProtKB"
+        },
+        "referencePositions": [
+          "IDENTIFICATION"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "Ensembl",
+                "id": "ENSGALP00010026763.1"
+              }
+            ],
+            "value": "broiler",
+            "type": "STRAIN"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Ensembl",
+            "id": "ENSGALP00010026763.1"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "AlphaFoldDB",
+        "id": "A0A8V0Z734",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Ensembl",
+        "id": "ENSGALT00010044841.1",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "ENSGALP00010026763.1"
+          },
+          {
+            "key": "GeneId",
+            "value": "ENSGALG00010018535.1"
+          }
+        ]
+      },
+      {
+        "database": "GeneTree",
+        "id": "ENSGT00730000111392",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OrthoDB",
+        "id": "9950075at2759",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000000539",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome 10"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF3",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "MEMBRANE PROTEIN FAM174B"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MRSPGPLLLVAACLLLSLPEARGSREPPAVAVSPVNGSRLPAEPHGAAGNHSRAQLNPVPALLRDLSALKAAVIGACALTAALIACLLLRVFRSGKRIKKTRKYDIITTPAERVEMAPLNEEDDEDEDSTVFDVKYSSVEHWCPARWHSAVEGPAEATTVKGEAFISAALQPNQASSPRGAVCMAGYKSSDQNVTIQFPDFQTTMLE",
+      "length": 207,
+      "molWeight": 22115,
+      "crc64": "ABDC3EE74FA30B0A",
+      "md5": "589ECA26A9DEFBCFE74AC8EFBDE23815"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1,
+        "Region": 1
+      },
+      "uniParcId": "UPI0020B0B33D"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "A0A803JI40",
+    "uniProtkbId": "A0A803JI40_XENTR",
+    "entryAudit": {
+      "firstPublicDate": "2021-06-02",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2021-06-02",
+      "entryVersion": 26,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 1.0,
+    "organism": {
+      "scientificName": "Xenopus tropicalis",
+      "commonName": "Western clawed frog",
+      "synonyms": [
+        "Silurana tropicalis"
+      ],
+      "taxonId": 8364,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000008143"
+        },
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "RefSeq",
+          "id": "XP_002933354.3"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Amphibia",
+        "Batrachia",
+        "Anura",
+        "Pipoidea",
+        "Pipidae",
+        "Xenopodinae",
+        "Xenopus",
+        "Silurana"
+      ]
+    },
+    "proteinExistence": "3: Inferred from homology",
+    "proteinDescription": {
+      "submissionNames": [
+        {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_002933354.3"
+              }
+            ],
+            "value": "Membrane protein FAM174B isoform X1"
+          }
+        }
+      ]
+    },
+    "genes": [
+      {
+        "geneName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "RefSeq",
+              "id": "XP_002933354.3"
+            },
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "Xenbase",
+              "id": "XB-GENE-5950250"
+            }
+          ],
+          "value": "fam174b"
+        }
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 20,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 21,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 139,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "featureId": "PRO_5047929037"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 71,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 91,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Proteomes",
+            "id": "UP000008143"
+          }
+        ],
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "CI-FT6AV21EHNJSG",
+          "citationType": "submission",
+          "authoringGroup": [
+            "RefSeq"
+          ],
+          "publicationDate": "JUL-2026",
+          "submissionDatabase": "UniProtKB"
+        },
+        "referencePositions": [
+          "IDENTIFICATION"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_002933354.3"
+              }
+            ],
+            "value": "Nigerian",
+            "type": "STRAIN"
+          },
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_002933354.3"
+              }
+            ],
+            "value": "Liver and blood",
+            "type": "TISSUE"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "XP_002933354.3"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "RefSeq",
+        "id": "XP_002933354.3",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "XM_002933308.5"
+          }
+        ]
+      },
+      {
+        "database": "AlphaFoldDB",
+        "id": "A0A803JI40",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "GeneID",
+        "id": "100379876",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "KEGG",
+        "id": "xtr:100379876",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "AGR",
+        "id": "Xenbase:XB-GENE-5950250",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "CTD",
+        "id": "400451",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Xenbase",
+        "id": "XB-GENE-5950250",
+        "properties": [
+          {
+            "key": "GeneName",
+            "value": "fam174b"
+          }
+        ]
+      },
+      {
+        "database": "GeneTree",
+        "id": "ENSGT00730000111392",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OMA",
+        "id": "ACLIVKI",
+        "properties": [
+          {
+            "key": "Fingerprint",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OrthoDB",
+        "id": "9950075at2759",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000008143",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome 3"
+          }
+        ]
+      },
+      {
+        "database": "Bgee",
+        "id": "ENSXETG00000038704",
+        "properties": [
+          {
+            "key": "ExpressionPatterns",
+            "value": "Expressed in 4-cell stage embryo and 12 other cell types or tissues"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF3",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "MEMBRANE PROTEIN FAM174B"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MKVLLLSVLACLLLYNPALGIPVEKREMEHSTAATNVRNSTAEIPAPRDNSTAKVSRFNVIERYMPTIKNVFIFVCGLSTFLIVCLVIKIFRSGKRIRKTRKYDIITTPAERVEMAPLNDDNYEDEDATVFDIKYRYSR",
+      "length": 139,
+      "molWeight": 15935,
+      "crc64": "BB4F767C7433184A",
+      "md5": "641A53C034BDA4BD9816130F882B624D"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1
+      },
+      "uniParcId": "UPI0012F707F9"
+    }
+  },
+  {
+    "entryType": "UniProtKB unreviewed (TrEMBL)",
+    "primaryAccession": "A0A8J0PKR5",
+    "uniProtkbId": "A0A8J0PKR5_XENTR",
+    "entryAudit": {
+      "firstPublicDate": "2026-06-10",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2026-06-10",
+      "entryVersion": 3,
+      "sequenceVersion": 1
+    },
+    "annotationScore": 1.0,
+    "organism": {
+      "scientificName": "Xenopus tropicalis",
+      "commonName": "Western clawed frog",
+      "synonyms": [
+        "Silurana tropicalis"
+      ],
+      "taxonId": 8364,
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "Proteomes",
+          "id": "UP000008143"
+        },
+        {
+          "evidenceCode": "ECO:0000313",
+          "source": "RefSeq",
+          "id": "NP_001037915.1"
+        }
+      ],
+      "lineage": [
+        "Eukaryota",
+        "Metazoa",
+        "Chordata",
+        "Craniata",
+        "Vertebrata",
+        "Euteleostomi",
+        "Amphibia",
+        "Batrachia",
+        "Anura",
+        "Pipoidea",
+        "Pipidae",
+        "Xenopodinae",
+        "Xenopus",
+        "Silurana"
+      ]
+    },
+    "proteinExistence": "3: Inferred from homology",
+    "proteinDescription": {
+      "submissionNames": [
+        {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_012819506.2"
+              }
+            ],
+            "value": "Protein FAM174C isoform X1"
+          }
+        },
+        {
+          "fullName": {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001037915.1"
+              }
+            ],
+            "value": "Uncharacterized membrane protein C19orf24 homolog precursor"
+          }
+        }
+      ],
+      "flag": "Precursor"
+    },
+    "genes": [
+      {
+        "geneName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "RefSeq",
+              "id": "NP_001037915.1"
+            },
+            {
+              "evidenceCode": "ECO:0000313",
+              "source": "RefSeq",
+              "id": "XP_012819506.2"
+            }
+          ],
+          "value": "fam174c"
+        },
+        "synonyms": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "NP_001037915.1"
+              },
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_012819506.2"
+              }
+            ],
+            "value": "c19orf24"
+          }
+        ]
+      }
+    ],
+    "comments": [
+      {
+        "commentType": "SUBCELLULAR LOCATION",
+        "subcellularLocations": [
+          {
+            "location": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Membrane",
+              "id": "SL-0162"
+            },
+            "topology": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000256",
+                  "source": "ARBA",
+                  "id": "ARBA00004479"
+                }
+              ],
+              "value": "Single-pass type I membrane protein",
+              "id": "SL-9905"
+            }
+          }
+        ]
+      },
+      {
+        "texts": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "ARBA",
+                "id": "ARBA00006986"
+              }
+            ],
+            "value": "Belongs to the FAM174 family"
+          }
+        ],
+        "commentType": "SIMILARITY"
+      }
+    ],
+    "features": [
+      {
+        "type": "Signal",
+        "location": {
+          "start": {
+            "value": 1,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 19,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          },
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001037915.1"
+          }
+        ]
+      },
+      {
+        "type": "Chain",
+        "location": {
+          "start": {
+            "value": 20,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 124,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          },
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001037915.1"
+          }
+        ],
+        "featureId": "PRO_5033206301"
+      },
+      {
+        "type": "Transmembrane",
+        "location": {
+          "start": {
+            "value": 63,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 83,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "Helical",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023180"
+          }
+        ],
+        "id": "KW-0325",
+        "category": "PTM",
+        "name": "Glycoprotein"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00023136"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0472",
+        "category": "Cellular component",
+        "name": "Membrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "Proteomes",
+            "id": "UP000008143"
+          }
+        ],
+        "id": "KW-1185",
+        "category": "Technical term",
+        "name": "Reference proteome"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022729"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "SignalP"
+          }
+        ],
+        "id": "KW-0732",
+        "category": "Domain",
+        "name": "Signal"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022692"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-0812",
+        "category": "Domain",
+        "name": "Transmembrane"
+      },
+      {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "ARBA",
+            "id": "ARBA00022989"
+          },
+          {
+            "evidenceCode": "ECO:0000256",
+            "source": "SAM",
+            "id": "Phobius"
+          }
+        ],
+        "id": "KW-1133",
+        "category": "Domain",
+        "name": "Transmembrane helix"
+      }
+    ],
+    "references": [
+      {
+        "referenceNumber": 1,
+        "citation": {
+          "id": "CI-FT6ASB9QRK3SG",
+          "citationType": "submission",
+          "authoringGroup": [
+            "RefSeq"
+          ],
+          "publicationDate": "JAN-2026",
+          "submissionDatabase": "UniProtKB"
+        },
+        "referencePositions": [
+          "IDENTIFICATION"
+        ],
+        "referenceComments": [
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_012819506.2"
+              }
+            ],
+            "value": "Nigerian",
+            "type": "STRAIN"
+          },
+          {
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000313",
+                "source": "RefSeq",
+                "id": "XP_012819506.2"
+              }
+            ],
+            "value": "Liver and blood",
+            "type": "TISSUE"
+          }
+        ],
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "NP_001037915.1"
+          },
+          {
+            "evidenceCode": "ECO:0000313",
+            "source": "RefSeq",
+            "id": "XP_012819506.2"
+          }
+        ]
+      }
+    ],
+    "uniProtKBCrossReferences": [
+      {
+        "database": "RefSeq",
+        "id": "NP_001037915.1",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "NM_001044450.1"
+          }
+        ]
+      },
+      {
+        "database": "RefSeq",
+        "id": "XP_012819506.2",
+        "properties": [
+          {
+            "key": "NucleotideSequenceId",
+            "value": "XM_012964052.3"
+          }
+        ]
+      },
+      {
+        "database": "GeneID",
+        "id": "733527",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "CTD",
+        "id": "55009",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "OrthoDB",
+        "id": "5917722at2759",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "Proteomes",
+        "id": "UP000008143",
+        "properties": [
+          {
+            "key": "Component",
+            "value": "Chromosome 1"
+          }
+        ]
+      },
+      {
+        "database": "GO",
+        "id": "GO:0016020",
+        "properties": [
+          {
+            "key": "GoTerm",
+            "value": "C:membrane"
+          },
+          {
+            "key": "GoEvidenceType",
+            "value": "IEA:UniProtKB-SubCell"
+          }
+        ]
+      },
+      {
+        "database": "InterPro",
+        "id": "IPR009565",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "FAM174-like"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "EXPRESSED PROTEIN"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "PANTHER",
+        "id": "PTHR28607:SF2",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "PROTEIN FAM174C"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "database": "Pfam",
+        "id": "PF06679",
+        "properties": [
+          {
+            "key": "EntryName",
+            "value": "DUF1180"
+          },
+          {
+            "key": "MatchStatus",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "sequence": {
+      "value": "MWFFASILVLLVAGKLVDSAGQNSTAPPQAADVTTKYNSQNTTTKHNVQETFFGANVQMVQRAFYVLIGISLLAVLYFIIRTLRLKKKPIKKKYGLLSDYDENMEMGSLDSDEEKIFEARSLRR",
+      "length": 124,
+      "molWeight": 14055,
+      "crc64": "EC44931DDBD99D86",
+      "md5": "6A952C68E0C8D1239B0C0E01CE457FD0"
+    },
+    "extraAttributes": {
+      "countByCommentType": {
+        "SUBCELLULAR LOCATION": 1,
+        "SIMILARITY": 1
+      },
+      "countByFeatureType": {
+        "Signal": 1,
+        "Chain": 1,
+        "Transmembrane": 1
+      },
+      "uniParcId": "UPI00006C8E50"
+    }
+  }
+]

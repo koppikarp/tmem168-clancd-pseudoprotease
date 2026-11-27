@@ -1,0 +1,146 @@
+=========================================================================================================
+CHECK 1: UNIFIED 754-SPECIES MSA QC & EXACT RESIDUE COUNTS (RAW, FULL-LENGTH QC, & BY CLADE)
+=========================================================================================================
+Total unique-species orthologs: 754 | Full-length QC (>=85% cov on BOTH 12-TM & ClanCD+clasp): 732
+QC clade counts: {'Sauropsida': 341, 'Fish': 165, 'Mammalia': 138, 'Protostomia': 38, 'Other': 13, 'Amphibia': 12, 'InvertDeut': 11, 'NonBilateria': 10, 'BasalVert': 4}
+
+Site     Role                   | All754 top         | QC full top        | C547/other detail (QC)
+---------------------------------------------------------------------------------------------------------
+S93      TM3 FAM174A            | S:629/740 ( 85.0%) | S:621/722 ( 86.0%) | S:621, A:22, G:20, F:15
+W98      TM3 FAM174A W98        | W:724/750 ( 96.5%) | W:708/732 ( 96.7%) | W:708, C:9, L:9, F:4
+F101     TM3 FAM174A            | F:673/751 ( 89.6%) | F:664/732 ( 90.7%) | F:664, C:32, M:9, V:8
+T170     TM5 FAM174A            | T:655/698 ( 93.8%) | T:645/681 ( 94.7%) | T:645, F:8, L:8, M:6
+E274     TM9 polar              | E:692/738 ( 93.8%) | E:680/720 ( 94.4%) | E:680, Q:19, N:10, D:5
+W305     TM10 triad             | W:748/751 ( 99.6%) | W:731/731 (100.0%) | W:731
+H309     TM10 triad             | H:742/751 ( 98.8%) | H:725/731 ( 99.2%) | H:725, R:4, K:1, Q:1
+T367     TM11 triad             | T:730/750 ( 97.3%) | T:713/731 ( 97.5%) | T:713, S:17, A:1
+E393     TM12 triad E393        | E:741/748 ( 99.1%) | E:724/729 ( 99.3%) | E:724, Q:2, D:2, L:1
+P419     Gate anchor            | P:729/735 ( 99.2%) | P:710/715 ( 99.3%) | P:710, Q:3, T:1, K:1
+C423     Gate Cys423            | C:659/735 ( 89.7%) | C:649/715 ( 90.8%) | C:649, Y:14, L:13, S:13
+G464     Patch1 dimer           | G:717/752 ( 95.3%) | G:702/732 ( 95.9%) | G:702, S:18, R:9, D:2
+C465     Patch1 dimer           | C:722/752 ( 96.0%) | C:707/732 ( 96.6%) | C:707, T:8, P:6, S:6
+D466     Patch1 dimer D466      | D:727/752 ( 96.7%) | D:712/732 ( 97.3%) | D:712, V:8, E:7, R:4
+Y467     Patch1 dimer Y467      | Y:710/752 ( 94.4%) | Y:696/732 ( 95.1%) | Y:696, F:19, N:7, L:4
+S468     Patch1 dimer S468      | S:722/752 ( 96.0%) | S:707/732 ( 96.6%) | S:707, L:12, C:3, A:3
+T469     Patch1 dimer           | T:686/752 ( 91.2%) | T:674/732 ( 92.1%) | T:674, S:40, V:8, F:4
+S470     Patch1 dimer           | S:708/752 ( 94.1%) | S:695/732 ( 94.9%) | S:695, G:16, R:9, A:6
+K480     Patch1 dimer K480      | K:727/751 ( 96.8%) | K:712/731 ( 97.4%) | K:712, E:9, N:4, S:3
+D496     beta3 linchpin         | D:750/752 ( 99.7%) | D:731/732 ( 99.9%) | D:731, B:1
+T497     beta3 linchpin T497    | T:733/752 ( 97.5%) | T:715/732 ( 97.7%) | T:715, S:17
+Y498     beta3 linchpin         | Y:748/752 ( 99.5%) | Y:729/732 ( 99.6%) | Y:729, F:3
+S503     beta3 S503             | S:725/752 ( 96.4%) | S:710/732 ( 97.0%) | S:710, N:10, C:7, T:3
+G504     beta3 G504             | G:751/752 ( 99.9%) | G:731/732 ( 99.9%) | G:731, R:1
+H505     Pseudo-cat His505      | H:684/752 ( 91.0%) | H:673/732 ( 91.9%) | H:673, P:28, D:22, E:2
+R539     Brugada R539           | R:746/748 ( 99.7%) | R:732/732 (100.0%) | R:732
+D545     Pseudo-cat D545        | D:746/747 ( 99.9%) | D:732/732 (100.0%) | D:732
+S546     Pos546 (-1)            | S:150/747 ( 20.1%) | S:143/732 ( 19.5%) | C:417, T:150, S:143, A:11 | {C,S,T}=710/732 (97.0%)
+E547     Pos547 (cat Cys slot!) | E:615/747 ( 82.3%) | E:610/732 ( 83.3%) | E:610, D:61, L:14, A:13 | Cys count=0/732 (ALL754 Cys=1)
+D576     Surface D576           | D:705/736 ( 95.8%) | D:695/725 ( 95.9%) | D:695, E:12, N:9, G:2
+E578     Surface E578           | E:714/737 ( 96.9%) | E:704/724 ( 97.2%) | E:704, R:4, V:4, D:3
+T589     D545 partner T589      | T:743/746 ( 99.6%) | T:729/732 ( 99.6%) | T:729, S:1, L:1, I:1
+W680     C-clasp W680           | W:701/735 ( 95.4%) | W:694/725 ( 95.7%) | W:694, V:9, C:9, L:6
+P683     C-clasp P683           | P:741/744 ( 99.6%) | P:729/732 ( 99.6%) | P:729, E:1, S:1, D:1
+T688     C-clasp T688           | T:733/745 ( 98.4%) | T:723/732 ( 98.8%) | T:723, I:4, S:2, E:1
+Q690     C-clasp Q690           | Q:650/745 ( 87.2%) | Q:643/731 ( 88.0%) | Q:643, H:73, L:8, A:4
+
+Clade-by-clade residue distributions (QC full-length orthologs):
+  W 98: NonBil:W10 | Protos:W38 | Invert:W11 | BasalV:W3/V1 | Fish:W152/C6 | Amphib:W12 | Saurop:W341 | Mammal:W138
+  E393: NonBil:E10 | Protos:E36/Q1 | Invert:E11 | BasalV:E4 | Fish:E162/Q1 | Amphib:E12 | Saurop:E341 | Mammal:E137/L1
+  C423: NonBil:Y9/C1 | Protos:L13/H4 | Invert:C5/Y3 | BasalV:C4 | Fish:C148/S11 | Amphib:C12 | Saurop:C341 | Mammal:C138
+  D466: NonBil:D9/E1 | Protos:D28/E6 | Invert:D11 | BasalV:D4 | Fish:D165 | Amphib:D12 | Saurop:D341 | Mammal:D138
+  H505: NonBil:H8/P2 | Protos:D21/P11 | Invert:H8/L2 | BasalV:H4 | Fish:H159/P2 | Amphib:H12 | Saurop:H341 | Mammal:H138
+  R539: NonBil:R10 | Protos:R38 | Invert:R11 | BasalV:R4 | Fish:R165 | Amphib:R12 | Saurop:R341 | Mammal:R138
+  D545: NonBil:D10 | Protos:D38 | Invert:D11 | BasalV:D4 | Fish:D165 | Amphib:D12 | Saurop:D341 | Mammal:D138
+  S546: NonBil:T10 | Protos:T22/A11 | Invert:T7/V3 | BasalV:C4 | Fish:T90/C62 | Amphib:T10/S1 | Saurop:C339/S1 | Mammal:S125/C8
+  E547: NonBil:A7/S2 | Protos:E15/L5 | Invert:N3/D2 | BasalV:E2/D2 | Fish:E102/D54 | Amphib:E11/D1 | Saurop:E341 | Mammal:E138
+
+=========================================================================================================
+CHECK 2: EXACT AF2-DB vs AF3-WT RMSD & EXACT ALL-ATOM H-BONDS AT Arg539 / Gln539
+=========================================================================================================
+  AF2-DB vs AF3-WT(m0) C-alpha RMSD [Full (21-694)                   ]: 10.96 A
+  AF2-DB vs AF3-WT(m0) C-alpha RMSD [12-TM (36-400)                  ]: 0.53 A
+  AF2-DB vs AF3-WT(m0) C-alpha RMSD [ClanCD (430-635)                ]: 1.74 A
+  AF2-DB vs AF3-WT(m0) C-alpha RMSD [ClanCD+Cclasp (430-635,682-694) ]: 1.70 A
+
+  EXACT ALL-ATOM H-BOND NETWORK AROUND POS 539 (min over all polar side-chain atoms):
+  -- AF2-DB WT --
+     539 -- Asp496 (beta3)     (NE-O    ): mean=4.42 A  range=[4.42..4.42] A
+     539 -- Thr497 (beta3)     (NE-OG1  ): mean=2.66 A  range=[2.66..2.66] A
+     539 -- Tyr498 (beta3)     (NE-N    ): mean=5.95 A  range=[5.95..5.95] A
+     539 -- Thr688 (C-clasp)   (NH1-O   ): mean=2.67 A  range=[2.67..2.67] A
+     539 -- Gln690 (C-clasp)   (NH2-OE1 ): mean=3.02 A  range=[3.02..3.02] A
+  -- AF3 WT (m0..4) --
+     539 -- Asp496 (beta3)     (NE-O    ): mean=4.42 A  range=[4.36..4.48] A
+     539 -- Thr497 (beta3)     (NE-OG1  ): mean=2.79 A  range=[2.77..2.81] A
+     539 -- Tyr498 (beta3)     (NE-N    ): mean=6.24 A  range=[6.18..6.29] A
+     539 -- Thr688 (C-clasp)   (NH2-O   ): mean=2.68 A  range=[2.66..2.69] A
+     539 -- Gln690 (C-clasp)   (NH2-NE2 ): mean=3.68 A  range=[3.58..3.79] A
+  -- AF3 R539Q (m0..4) --
+     539 -- Asp496 (beta3)     (NE2-O   ): mean=4.57 A  range=[4.54..4.65] A
+     539 -- Thr497 (beta3)     (NE2-OG1 ): mean=2.70 A  range=[2.67..2.74] A
+     539 -- Tyr498 (beta3)     (NE2-N   ): mean=6.30 A  range=[6.26..6.33] A
+     539 -- Thr688 (C-clasp)   (NE2-O   ): mean=3.69 A  range=[3.55..3.80] A
+     539 -- Gln690 (C-clasp)   (NE2-NE2 ): mean=3.74 A  range=[3.59..3.85] A
+
+  EXACT ALL-ATOM H-BONDS AROUND INTRAMEMBRANE Glu393/Lys393:
+     AF2-DB WT         : 393-H309=2.86A | 393-T367=2.63A | 393-H397=9.80A
+     AF3 WT (m0..4)    : 393-H309=2.69A | 393-T367=3.05A | 393-H397=10.03A
+     AF3 E393K (m0..4) : 393-H309=3.17A | 393-T367=3.24A | 393-H397=11.79A
+
+=========================================================================================================
+CHECK 3: SUB-ANGSTROM CATALYTIC SUPERPOSITION (TMEM168 AF2 & AF3 vs PIGK & LEGUMAIN 4AWB)
+=========================================================================================================
+  TMEM168 b3(497-505)=TYILYYSGH | b4(539-547)=RLIIVLDSE
+  PIGK    b3(156-164)=NILIYMTGH | b4(198-206)=ELLFIIDTC
+  4AWB_A  b3(140-148)=HVFIYFTDH | b4(181-189)=KMVFYIEAC
+  TMEM168 AF2-DB     vs Human PIGK (Q92643)     : 17-res b3+b4 C-alpha RMSD=0.61A | H505=1.64A, D545=0.52A, S546=0.50A, E547=0.49A
+  TMEM168 AF2-DB     vs Human Legumain (4AWB_A) : 17-res b3+b4 C-alpha RMSD=0.83A | H505=1.98A, D545=0.98A, S546=0.86A, E547=1.09A
+  TMEM168 AF3-WT(m0) vs Human PIGK (Q92643)     : 17-res b3+b4 C-alpha RMSD=0.67A | H505=1.71A, D545=0.62A, S546=0.46A, E547=0.41A
+  TMEM168 AF3-WT(m0) vs Human Legumain (4AWB_A) : 17-res b3+b4 C-alpha RMSD=0.87A | H505=2.05A, D545=1.08A, S546=0.86A, E547=0.98A
+
+=========================================================================================================
+CHECK 4: HUMAN (Job 28) vs XENOPUS (Job 29) TMEM168-FAM174A INTERFACE C-ALPHA RMSD
+=========================================================================================================
+  Human vs Xenopus 12-TM bundle C-alpha RMSD (364 res):                1.26 A
+  FAM174A TM ligand RMSD (27-res TM helix) AFTER superposing ONLY on 12-TM: 1.34 A
+  Joint TM2/TM3/TM5 + FAM174A-TM interface RMSD (93 res):             0.39 A
+
+=========================================================================================================
+CHECK 5: POSITIVE-INSIDE RULE ACROSS ALL 700+ METAZOAN ORTHOLOGS (NOT JUST HUMAN!)
+=========================================================================================================
+  Across 732 full-length metazoan orthologs:
+    -Z (lumenal) loops net charge (KR-DE):          mean = -0.96 (median=-1)
+    +Z (cytosolic 12-TM loops only) net charge:     mean = +7.51 (median=+7)
+    +Z (cytosolic 12-TM + anchor 636-679) net:      mean = +14.05 (median=+14)
+    Orthologs with (+Z net > -Z net):               732/732 (100.0%)
+
+=========================================================================================================
+CHECK 6: gnomAD v4 STATISTICAL TESTS (FISHER'S EXACT ON Mis/Syn & ZERO-MIS RATES)
+=========================================================================================================
+  Mis vs Syn counts: Invariant(>=95%)=64 mis / 35 syn (ratio=1.83) vs Low-cons(<60%)=397 mis / 118 syn (ratio=3.36) -> Fisher two-sided p = 0.01108
+  Missense AC>=10:   Invariant(>=95%)=12/64 (18.8%) vs Low-cons(<60%)=57/397 (14.4%) -> Fisher two-sided p = 0.3491
+
+=========================================================================================================
+CHECK 7: FOLDSEEK EXACT NUMBERS FROM SAVED JSON (430-635 & 1-415)
+=========================================================================================================
+  DB: afdb-swissprot (top hits excluding TMEM168):
+    AF-Q9GPM2-F1-model_v6 Paracaspase                                    | prob=0.998 | E=8.09e-04 | seqid=15.1% | alnlen=191 | q=19-175
+    AF-Q9USP5-F1-model_v6 GPI-anchor transamidase                        | prob=0.996 | E=1.76e-03 | seqid=15.8% | alnlen=196 | q=34-198
+    AF-Q92643-2-F1-model_v6 GPI-anchor transamidase                      | prob=0.995 | E=1.54e-03 | seqid=11.5% | alnlen=191 | q=6-179
+    AF-Q29IM7-F1-model_v6 Caspase-8                                      | prob=0.993 | E=3.58e-03 | seqid=10.3% | alnlen=212 | q=16-190
+    AF-Q3MHZ7-F1-model_v6 GPI-anchor transamidase                        | prob=0.961 | E=1.39e-02 | seqid=16.8% | alnlen=196 | q=34-201
+    AF-G5EBM1-F1-model_v6 Caspase A                                      | prob=0.956 | E=2.83e-02 | seqid=11.1% | alnlen=224 | q=16-189
+  DB: cath50 (top hits excluding TMEM168):
+    af_Q7KHI6_30_252_3.40.50.1460                                        | prob=1.000 | E=7.32e-04 | seqid=11.5% | alnlen=156 | q=15-166
+    af_Q9GPM2_175_391_3.40.50.1460                                       | prob=1.000 | E=1.45e-04 | seqid=17.3% | alnlen=184 | q=19-175
+    af_Q8IDF3_247_584_3.40.50.12660                                      | prob=0.971 | E=1.11e-02 | seqid=12.3% | alnlen=234 | q=20-189
+    af_P49018_33_315_3.40.50.1460                                        | prob=0.956 | E=7.03e-03 | seqid=12.9% | alnlen=193 | q=34-201
+    3h11B00                                                              | prob=0.900 | E=1.06e-01 | seqid=12.9% | alnlen=147 | q=15-147
+    af_Q8IRY7_222_493_3.40.50.1460                                       | prob=0.900 | E=2.40e-02 | seqid=6.8% | alnlen=205 | q=21-191
+  DB: pdb100 (top hits excluding TMEM168):
+    4awb-assembly1.cif.gz_A Crystal structure of active legumain in comp | prob=0.984 | E=1.49e-02 | seqid=12.9% | alnlen=185 | q=37-194
+    6u62-assembly1.cif.gz_A Raptor-Rag-Ragulator complex                 | prob=0.984 | E=8.90e-03 | seqid=13.9% | alnlen=151 | q=11-137
+    5nij-assembly2.cif.gz_D Crystal structure of arabidopsis thaliana le | prob=0.971 | E=1.49e-02 | seqid=18.5% | alnlen=156 | q=37-168
+    8imy-assembly1.cif.gz_K Cryo-EM structure of GPI-T (inactive mutant) | prob=0.961 | E=6.45e-03 | seqid=15.2% | alnlen=216 | q=31-202
+    6dhi-assembly2.cif.gz_B Butelase 1: Auto-Catalytic Cleavage as an Ev | prob=0.941 | E=2.50e-02 | seqid=17.3% | alnlen=161 | q=31-168
+    4ps1-assembly2.cif.gz_B Caspase-8 specific unnatural amino acid pept | prob=0.933 | E=1.59e-02 | seqid=8.8% | alnlen=214 | q=18-191

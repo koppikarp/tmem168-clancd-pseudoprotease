@@ -1,0 +1,371 @@
+\documentclass[10pt,letterpaper]{article}
+
+% ============================================================================
+% Nature / bioRxiv Preprint Layout (XeLaTeX / Tectonic)
+% Single unified Arial font matching all 5 Fignimble vector figures
+% Strictly black typography: color appears exclusively in figures
+% Zero gray text boxes; zero inline bold emphasis in body prose
+% ============================================================================
+\usepackage[letterpaper,left=0.82in,right=0.82in,top=0.74in,bottom=0.74in,headheight=19pt]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+
+% Single cohesive font family (Arial) across text and figures (Nature convention)
+\setmainfont{Arial}[
+  Scale=0.95,
+  BoldFont={Arial Bold},
+  ItalicFont={Arial Italic},
+  BoldItalicFont={Arial Bold Italic}
+]
+\setsansfont{Arial}[Scale=0.95]
+\setmonofont{Arial}[Scale=0.95]
+
+% Clean journal reading rhythm and tight float-text co-placement
+\linespread{1.11}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.4pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.80}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.80}
+
+% Monochrome black text throughout; subtle neutral gray only for hairlines
+\definecolor{RuleGray}{HTML}{BDBDBD}
+\color{black}
+
+% Section and subsection headings: pure black, declarative, clean hierarchy
+\titleformat{\section}
+  {\fontsize{12.2}{15}\selectfont\bfseries\color{black}}
+  {\thesection.}{0.5em}{}
+  [\vspace{-3pt}\textcolor{RuleGray}{\rule{\textwidth}{0.5pt}}]
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+
+\titleformat{\subsection}
+  {\fontsize{10.8}{13.5}\selectfont\bfseries\color{black}}
+  {\thesubsection}{0.55em}{}
+\titlespacing*{\subsection}{0pt}{10pt}{3.5pt}
+
+% Nature-style captions (pure black Arial, bold label, ragged right)
+\captionsetup{
+  font={small,sf,color=black},
+  labelfont={bf,color=black},
+  labelsep=period,
+  skip=6pt,
+  justification=raggedright,
+  singlelinecheck=false
+}
+
+% Running headers and footers (pure black)
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{RuleGray}\leaders\hrule height \headrulewidth\hfill}}
+\fancyhead[L]{\footnotesize\color{black}Koppikar (2026) \textbar\ Human \gene{TMEM168} is a 12-TM cytosolic Clan CD pseudoprotease assembling with \gene{FAM174A}}
+\fancyhead[R]{\footnotesize\color{black}Preprint}
+\fancyfoot[C]{\footnotesize\color{black}\thepage\ / \pageref{LastPage}}
+
+\fancypagestyle{firstpage}{
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \fancyfoot[C]{\footnotesize\color{black}\thepage\ / \pageref{LastPage}}
+}
+
+% Semantic helpers
+\newcommand{\spname}[1]{\textit{#1}}
+\newcommand{\gene}[1]{\textit{#1}}
+\newcommand{\refsup}[1]{\textsuperscript{#1}}
+
+\begin{document}
+\thispagestyle{firstpage}
+
+% ============================================================================
+% TITLE BLOCK
+% ============================================================================
+\noindent{\fontsize{14.8}{18.2}\selectfont\bfseries\color{black}\raggedright
+Structure-Guided De-Orphaning Reveals Human \gene{TMEM168} as a 12-TM Cytosolic Clan CD Pseudoprotease Assembling with \gene{FAM174A} and Disrupted at Its C-Terminal Clasp in Brugada Syndrome\par}
+\vspace{5pt}
+
+\noindent{\normalsize\color{black}
+Pratik Koppikar\textsuperscript{1,*}\\[2pt]
+{\small\color{black}
+\textsuperscript{1}University of Cambridge, Cambridge, United Kingdom \;\textbar\; \textsuperscript{*}Correspondence: \href{mailto:psk34@cam.ac.uk}{psk34@cam.ac.uk} \;\textbar\; ORCID: \href{https://orcid.org/0000-0001-5089-5584}{0000-0001-5089-5584}\par
+}}
+\vspace{2pt}
+\noindent{\color{RuleGray}\rule{\textwidth}{0.7pt}}
+\vspace{4pt}
+
+% ============================================================================
+% ABSTRACT (<= 250 words)
+% ============================================================================
+\noindent{\fontsize{11.0}{13.8}\selectfont\bfseries\color{black} Abstract}
+\vspace{2pt}
+
+Many human multi-pass membrane proteins lack recognizable sequence domains, experimental structures, or known functions, even when mutations cause inherited disease. Transmembrane protein 168 (\gene{TMEM168}) is a conserved nuclear-envelope and Golgi membrane protein whose missense variant \texttt{p.Arg539Gln} causes familial Brugada syndrome by recruiting the cytosolic chaperone $\alpha$B-crystallin (\gene{CRYAB}) and accelerating degradation of the cardiac sodium channel \gene{Nav1.5}. Yet the fold, membrane topology, and binding partners of \gene{TMEM168} have remained unknown. Screening AlphaFold models of all 187 unannotated, structure-free human proteins by 3D structural search reveals a hidden Clan CD protease-like fold in \gene{TMEM168} (residues 430--635) matching caspases, legumain, \gene{PIGK}, and Raptor despite 10--19\% sequence identity. Structural alignment places \texttt{Glu547} directly at the canonical catalytic cysteine (\gene{PIGK} \texttt{Cys206}, $0.49$\,{\AA}), and none of 732 animal orthologs spanning $\sim 650$\,Myr retain cysteine there, establishing \gene{TMEM168} as an ancient metazoan pseudoprotease. Membrane-normal profiling and universal positive-inside charge bias (732/732 species) revise \gene{TMEM168} from an annotated 11-transmembrane lumenal layout to a 12-transmembrane cytosolic ($N_{\text{in}}$--$C_{\text{in}}$) topology whose re-entrant anchor returns a conserved C-terminal clasp onto the Clan CD fold, placing \texttt{Arg539} alongside cytosolic \gene{CRYAB}. AlphaFold 3 screening resolves a conserved complex with \gene{FAM174A} (350-Myr interface RMSD $0.39$\,{\AA}) and a symmetric homodimer that co-assemble into a 2:2 heterotetramer. Finally, invariant \texttt{Arg539} staples \texttt{Thr497} to \texttt{Thr688}; \texttt{p.Arg539Gln} selectively breaks this clasp bond ($+1.02$\,{\AA}), while purifying selection in gnomAD v4 ($P = 0.011$) prioritizes six rare conserved ClinVar variants.
+
+\vspace{5pt}
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/rendered/graphical_abstract.pdf}
+  \caption*{\textbf{Graphical Abstract.} Structure-guided de-orphaning of human \gene{TMEM168} resolves a 12-TM $N_{\text{in}}$--$C_{\text{in}}$ membrane protein bearing a cytosolic/nucleoplasmic Clan CD pseudoprotease domain ($0/732$ metazoans retain catalytic Cys at \texttt{Glu547}), an evolutionarily conserved Type-I transmembrane complex with \gene{FAM174A} (350-Myr interface $\text{RMSD} = 0.39$\,{\AA}), a $C_2$-symmetric Patch 1 homodimer compatible with 2:2 \gene{TMEM168}$_2$--\gene{FAM174A}$_2$ assembly, and a cytosolic C-clasp rupture mechanism for Brugada syndrome \texttt{p.Arg539Gln}.}
+\end{figure}
+
+% ============================================================================
+% 1. INTRODUCTION
+% ============================================================================
+\section{Introduction}
+
+Integral membrane proteins of the endoplasmic reticulum (ER), nuclear envelope, and Golgi apparatus control how ion channels and secreted proteins fold, mature, traffic, and turn over. Even after complete human genome annotation and proteome-wide structure prediction\refsup{1--3}, nearly two hundred reviewed multi-pass human membrane proteins remain poorly characterized, carrying no recognized Pfam sequence domains, no experimental structures in the Protein Data Bank (PDB), and no defined molecular mechanisms. When human genetics links one of these unannotated membrane proteins to a severe inherited disorder, the lack of a known structural fold and membrane orientation becomes a direct barrier to understanding how mutations cause disease.
+
+Transmembrane protein 168 (\gene{TMEM168}, UniProt \texttt{Q9H0V1}, 697 amino acids, encoded on chromosome 7q36.1) illustrates this problem clearly. \gene{TMEM168} is broadly expressed across human tissues. It localizes to the nuclear membrane in cardiomyocytes and cultured cells\refsup{4,5} and to the Golgi apparatus in endogenous immunofluorescence profiling from the Human Protein Atlas\refsup{6}. Although mouse studies have also associated \gene{TMEM168} with methamphetamine-responsive signaling via osteopontin (\gene{SPP1}) in the nucleus accumbens\refsup{7,8} and with Wnt/$\beta$-catenin signaling in glioblastoma\refsup{9}, its clearest clinical phenotype in humans is familial Brugada syndrome, an inherited cardiac arrhythmia disorder linked to sudden cardiac death\refsup{4,5}. Whole-exome sequencing of a Brugada syndrome family identified a heterozygous missense mutation, \texttt{c.1616G>A} (\texttt{p.Arg539Gln}), that reproduced ventricular arrhythmia and reduced cardiac sodium current ($I_{\text{Na}}$) in heterozygous knock-in mice and cultured cardiomyocytes\refsup{4}. Follow-up work showed that \gene{TMEM168}-R539Q still reaches the nuclear membrane normally, but binds the cytosolic small heat-shock chaperone $\alpha$B-crystallin (\gene{CRYAB}) far more strongly than wild-type \gene{TMEM168}. This aberrant binding traps \gene{CRYAB} around the nucleus and frees the ubiquitin ligase \gene{Nedd4-2} to ubiquitinate and degrade the primary cardiac voltage-gated sodium channel \gene{Nav1.5} (\gene{SCN5A})\refsup{5}.
+
+Three basic questions about \gene{TMEM168} have remained open. First, what kind of protein is it? Sequence databases assign \gene{TMEM168} only to an uncharacterized family stub (InterPro \texttt{IPR029713}, \texttt{cd21494}), with no Pfam domains and no entry in peptidase databases such as MEROPS\refsup{10}. Second, which way does it sit in the membrane? UniProt annotates 11 transmembrane helices together with three predicted N-linked glycosylation sites (\texttt{Asn111}, \texttt{Asn533}, and \texttt{Asn598}). That legacy layout places residue 539 inside the ER or perinuclear lumen, creating a direct spatial paradox: a lumenal mutation should not be physically accessible to cytosolic \gene{CRYAB}. Third, which physical partners assemble directly with \gene{TMEM168}? Large-scale affinity-purification mass spectrometry studies (BioPlex 2.0 and 3.0)\refsup{11,12} repeatedly pull down the single-pass Golgi/ER membrane protein \gene{FAM174A} (\gene{TMEM157}) as the top experimental interactor of \gene{TMEM168}, alongside \gene{ATP2B2} and \gene{NETO2}, yet no structural model has explained how any of these proteins interact.
+
+In this study, we address all three questions computationally. We combine an unbiased proteome-wide screen for hidden globular folds, 3D structural homology search with Foldseek\refsup{13}, evolutionary analysis across 732 full-length animal orthologs, 3D membrane-orientation profiling, a 30-job AlphaFold 3\refsup{14} interactome and mutagenesis screen, and human population-genetic analysis across gnomAD v4\refsup{15} and ClinVar\refsup{16}.
+
+% ============================================================================
+% 2. RESULTS
+% ============================================================================
+\section{Results}
+
+\subsection{Proteome-wide dark-fold screening identifies a hidden Clan CD pseudoprotease in \gene{TMEM168}}
+
+To search systematically for unrecognized globular domains inside poorly annotated human proteins, we surveyed all 13,577 reviewed human Swiss-Prot proteins between 300 and 2,200 amino acids in length. Filtering for entries that lacked both Pfam domain annotations and experimental PDB structures yielded 187 candidate proteins. We then screened their predicted structures in the AlphaFold Protein Structure Database (AFDB v6)\refsup{2} for compact, well-folded globular regions (per-residue confidence $\text{pLDDT} \ge 80$ and high long-range C$\alpha$ contact density), identifying 25 compact unannotated folds. Searching these cropped domains with Foldseek\refsup{13} (a 3D structure-comparison tool capable of detecting distant evolutionary relatives that share too little sequence identity for standard sequence alignment) against \texttt{pdb100}, \texttt{afdb-swissprot}, and \texttt{cath50} recovered several recently classified enzymes (such as \gene{OSGIN1/2} flavin reductases and \gene{FAM169A} acetyltransferase-like folds) and revealed an unexpected match for the C-terminal globular region of human \gene{TMEM168} (residues 430--635).
+
+Foldseek searches of \gene{TMEM168} residues 430--635 returned high-probability structural matches across every major branch of the Clan CD superfamily, despite sequence identity in the 10--19\% range where sequence-based tools fail (Fig.~\ref{fig:fig1}a). Clan CD encompasses caspase, paracaspase, legumain, and GPI-transamidase cysteine proteases, all built around a central parallel $\beta$-sheet flanked by $\alpha$-helices ($\alpha/\beta/\alpha$ architecture). Top structural matches included paracaspase (\texttt{Q9GPM2}, $\text{prob} = 1.000$, $E = 1.45 \times 10^{-4}$ in \texttt{cath50}; $0.998$ in \texttt{afdb-swissprot}), the human GPI-anchor transamidase subunit \gene{PIGK} (\texttt{Q92643}, $\text{prob} = 0.995$, $E = 1.54 \times 10^{-3}$), caspase-8 (\texttt{Q29IM7}, $\text{prob} = 0.993$, $E = 3.58 \times 10^{-3}$; \texttt{4PS1}, $0.933$), active human legumain (\texttt{4AWB}\refsup{17}, $\text{prob} = 0.984$, $E = 1.49 \times 10^{-2}$), the mTORC1 Clan CD pseudoprotease Raptor (\texttt{6U62}\refsup{18}, $\text{prob} = 0.984$, $E = 8.90 \times 10^{-3}$), the cryo-EM human GPI-transamidase complex bound to its substrate proULBP2 (\texttt{8IMY}\refsup{19}, $\text{prob} = 0.961$, $E = 6.45 \times 10^{-3}$), and the plant peptide ligase butelase-1 (\texttt{6DHI}, $\text{prob} = 0.941$). By contrast, searching the N-terminal transmembrane region of \gene{TMEM168} (residues 1--415) returned no significant structural matches to any other protein family in \texttt{pdb100} or \texttt{afdb-swissprot} (best non-\gene{TMEM168} hit $\text{prob} = 0.382$, $E = 2.11$; Fig.~\ref{fig:fig1}a). \gene{TMEM168} therefore fuses an orphan multi-pass membrane domain directly in \textit{cis} to a Clan CD domain. Checking automated structural portals showed that CATH-TED\refsup{20} (\texttt{AF-Q9H0V1-F1-model\_v4\_TED01}) has computationally labeled residues 410--627 and 682--694 under CATH superfamily \texttt{3.40.50.1460} (caspase-like), but this automated tag has not been propagated to UniProt, Pfam, InterPro, or MEROPS and has not previously been analyzed.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/rendered/fig1.pdf}
+  \caption{\textbf{Proteome-wide dark-fold screening reveals a 650-Myr Clan CD pseudoprotease domain in \gene{TMEM168}.} \textbf{a}, Foldseek structural match probabilities and E-values for \gene{TMEM168} residues 430--635 across Clan CD families (petrol teal; pseudoprotease Raptor in dusty plum) versus the best non-self hit for the N-terminal 12-TM domain (residues 1--415, warm gray). \textbf{b}, Atomic-coordinate superposition of \gene{TMEM168} Clan CD (418--635, petrol teal; Patch 1 464--470, ochre; C-clasp 681--695, terracotta) onto human \gene{PIGK} (soft plum ghost) aligned over the 17-residue $\beta3$--$\beta4$ core (C$\alpha$ $\text{RMSD} = 0.61$\,{\AA}), mapping \texttt{Glu547} directly onto catalytic \gene{PIGK} \texttt{Cys206} ($0.49$\,{\AA}). \textbf{c}, Clade-by-site conservation matrix across 732 full-length metazoan \gene{TMEM168} orthologs ($\sim 650$\,Myr), showing 0\% cysteine retention at the catalytic slot (\texttt{E547}) in every clade, protostome loss of \texttt{H505}, and 100\% invariance of \texttt{D545} and Brugada \texttt{R539}.}
+  \label{fig:fig1}
+\end{figure}
+
+Active Clan CD enzymes cleave or ligate peptide bonds using a conserved catalytic dyad made of a histidine at the tip of strand $\beta3$ and a nucleophilic cysteine at the tip of strand $\beta4$. In contrast, non-catalytic pseudoproteases such as Raptor retain this scaffold for protein recognition after losing the active-site chemistry\refsup{18}. To distinguish between these possibilities in \gene{TMEM168}, we superposed the 17-residue $\beta3$--$\beta4$ core (\gene{TMEM168} $\beta3$ \texttt{Y498–H505} and $\beta4$ \texttt{R539–E547}) from both AF2-DB and matched AF3 wild-type models onto human \gene{PIGK} (\texttt{Q92643}) and active human legumain (\texttt{4AWB\_A}) (Fig.~\ref{fig:fig1}b). The two $\beta$-strands align with a sub-{\AA}ngstr{\"o}m C$\alpha$ RMSD of $0.61$\,{\AA} to \gene{PIGK} ($0.67$\,{\AA} in AF3) and $0.83$\,{\AA} to legumain ($0.87$\,{\AA} in AF3). This precise alignment clarifies an important register detail: \texttt{His505} sits at the catalytic histidine position (\gene{PIGK} \texttt{His164}, $1.64$\,{\AA}; legumain \texttt{His148}, $1.98$\,{\AA}), \texttt{Asp545} aligns with \gene{PIGK} \texttt{Asp204} ($0.52$\,{\AA}), and \texttt{Ser546} aligns with \gene{PIGK} \texttt{Thr205} ($0.50$\,{\AA}, the $-1$ residue preceding the nucleophile). Crucially, it is \texttt{Glu547}, rather than \texttt{Ser546}, that occupies the exact position of the catalytic cysteine (\gene{PIGK} \texttt{Cys206}, $0.49$\,{\AA} in AF2 and $0.41$\,{\AA} in AF3; legumain \texttt{Cys189}, $1.09$\,{\AA} in AF2 and $0.98$\,{\AA} in AF3).
+
+To check whether this catalytic replacement is specific to mammals or ancient across animals, we aligned 754 unique-species \texttt{IPR029713} orthologs with MAFFT\refsup{21} and filtered to 732 full-length metazoan sequences covering at least 85\% of both the transmembrane and Clan CD regions, spanning $\sim 650$\,Myr from cnidarians to mammals (Fig.~\ref{fig:fig1}c). Across all 732 species, zero orthologs ($0/732$, 0.0\%) retain cysteine at position 547, which is instead occupied by glutamate (83.3\%), aspartate (8.3\%), leucine (1.9\%), or alanine (1.8\%). Position 546 (one residue upstream of the catalytic slot) is restricted to cysteine, threonine, or serine in 97.0\% of species ($710/732$: 417 \texttt{Cys} in sharks, reptiles, and birds; 150 \texttt{Thr} in cnidarians, invertebrates, bony fish, and amphibians; 143 \texttt{Ser} in placental mammals). However, inspecting eight divergent AFDB ortholog structures from coral (\spname{Stylophora pistillata}) to human (Supplementary Table~S2) confirms that the position 546 side chain always points away from \texttt{His505} at a distance of $9.7$--$10.7$\,{\AA}, even in species carrying a cysteine there. Similarly, a conserved linker loop (\texttt{420–428}, \texttt{TNFCSPDGQ}) threads across the superposed legumain substrate groove and places \texttt{Cys423} $4.77$\,{\AA} from \texttt{His505} in human, yet \texttt{Cys423} is replaced by tyrosine, leucine, or serine in cnidarians, protostomes, and several fish species, and no intramolecular disulfide bonds occur in any of the eight ortholog structures. Finally, while structural residues \texttt{Asp545} ($732/732$, 100.0\%) and its hydrogen-bond partner \texttt{Thr589} ($729/732$, 99.6\%) are essentially invariant across animals, even \texttt{His505} ($673/732$, 91.9\% overall; 100\% across all 502 tetrapods) is replaced by aspartate ($n=21$) or proline ($n=11$) in protostomes. Together, these findings show that \gene{TMEM168} lost canonical Clan CD catalytic chemistry before the radiation of animals ($>650$\,Myr ago) and functions as an ancient metazoan pseudoprotease.
+
+\subsection{Revising \gene{TMEM168} to a 12-TM cytosolic ($N_{\text{in}}$--$C_{\text{in}}$) membrane architecture}
+
+UniProt currently annotates human \gene{TMEM168} as an 11-transmembrane protein: ten helices across residues 36--400 interrupted by a 62-residue loop (110--171), followed by an eleventh transmembrane helix (\texttt{TM11}) at residues 646--666. Combined with three predicted N-linked glycosylation sites (\texttt{Asn111}, \texttt{Asn533}, and \texttt{Asn598}), this legacy model places the Clan CD domain inside the ER or perinuclear lumen and only the short C-terminus in the cytosol. To test this topology directly in three dimensions, we calculated the membrane-normal $Z$-coordinate along the entire 697-residue chain from both AF2-DB and AF3 wild-type models, which agree closely across the transmembrane bundle ($\text{C}\alpha\;\text{RMSD} = 0.53$\,{\AA}; Fig.~\ref{fig:fig2}a). This structural profile reveals three clear errors in the legacy annotation.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/rendered/fig2.pdf}
+  \caption{\textbf{3D membrane-normal profiling and universal positive-inside asymmetry revise \gene{TMEM168} to a 12-TM $N_{\text{in}}$--$C_{\text{in}}$ cytosolic architecture.} \textbf{a}, Membrane-normal $Z$-coordinate profile across human \gene{TMEM168} (1--697), showing the lipid bilayer ($\pm 12$\,{\AA}, shaded), two high-confidence helices missed by UniProt (\texttt{TM4}: 118--141; \texttt{TM5}: 153--172; $\text{pLDDT} = 90$--$96$), the cytosolic re-entrant anchor (646--666, ochre), and the returning C-terminal clasp (680--697, terracotta). \textbf{b}, Net positive charge ($\text{K}+\text{R} - \text{D}-\text{E}$) across all 732 full-length metazoan orthologs comparing $-Z$ lumenal loops (mean $-0.96$) against $+Z$ 12-TM loops ($+7.51$) and $+Z$ 12-TM loops plus the 636--679 anchor ($+14.05$); $732/732$ species (100\%) satisfy $+Z > -Z$. \textbf{c}, Comparison of legacy UniProt 11-TM annotation against the revised 12-TM $N_{\text{in}}$--$C_{\text{in}}$ topology, reconciling cytosolic \gene{CRYAB} access to \texttt{Arg539} and Type-I \gene{FAM174A} docking.}
+  \label{fig:fig2}
+\end{figure}
+
+First, the putative 62-residue loop (residues 110--171) is not a loop at all. Instead, it folds into two full-length, high-confidence transmembrane helices crossing the lipid bilayer in opposite directions: \texttt{TM4} (residues 118--141, $Z = -19.3 \rightarrow +16.6$\,{\AA}, $\text{pLDDT} = 90$--$94$) and \texttt{TM5} (residues 153--172, $Z = +13.8 \rightarrow -14.5$\,{\AA}, $\text{pLDDT} = 88$--$96$; Fig.~\ref{fig:fig2}a). The N-terminal membrane domain is therefore an even 12-transmembrane bundle (\texttt{TM1–TM12}, residues 36--400), placing both ends of the transmembrane scaffold on the same ($+Z$) side of the membrane. Within the last four transmembrane helices (\texttt{TM9–TM12}), we also identified a buried intramembrane polar network conserved across 650\,Myr: \texttt{His309} (\texttt{TM10}, $725/731 = 99.2\%$), \texttt{Thr367} (\texttt{TM11}, $713/731 = 97.5\%$), and \texttt{Glu393} (\texttt{TM12}, $724/729 = 99.3\%$). These three residues form tight side-chain hydrogen bonds inside the bilayer (\texttt{Glu393–His309} $= 2.69$--$2.86$\,{\AA} and \texttt{Glu393–Thr367} $= 2.63$--$3.05$\,{\AA}) and are flanked by invariant \texttt{Trp305} ($731/731$, 100.0\%) and highly conserved \texttt{Glu274} (94.4\%).
+
+Second, residues 646--666 (annotated by UniProt as \texttt{TM11}) do not span the bilayer. Rather, they form an amphipathic, positively charged re-entrant anchor that dips into the $+Z$ membrane surface ($Z = +10.4$ to $+16.1$\,{\AA}, carrying 7 \texttt{Arg/Lys} and 0 \texttt{Asp/Glu} across residues 636--679) and exits back onto the same side. This loop-back geometry allows the final 18 residues (680--697) to return into the $+Z$ aqueous phase ($Z = +30$ to $+34$\,{\AA}), where residues 682--694 form a closing $\beta$-strand clasp locked onto the Clan CD $\beta$-sheet (predicted aligned error $\text{PAE} = 4.01$\,{\AA} to the $\beta3$--$\beta4$ core in AF3). Supporting an essential structural role, this C-terminal clasp (680--697) is the most conserved segment in the entire 697-residue protein, with a mean clade-balanced conservation score of $0.777$ compared with $0.600$ for the 12-TM bundle and $0.648$ for the rest of the Clan CD domain.
+
+Third, auditing the compartment orientation overturns the lumenal assignment. All three UniProt N-glycosylation sites (\texttt{Asn111}, \texttt{Asn533}, and \texttt{Asn598}) carry evidence code \texttt{ECO:0000255}, meaning they are automated sequence-motif predictions without experimental glycopeptide support. By contrast, four independent structural and evolutionary lines of evidence place the $+Z$ face (the N-terminus, the Clan CD fold, the re-entrant anchor, and the C-terminal clasp) in the cytosol or nucleoplasm ($N_{\text{in}}$--$C_{\text{in}}$), leaving only the short $-Z$ loops inside the ER or Golgi lumen (Fig.~\ref{fig:fig2}b,c). First, \gene{TMEM168} has no N-terminal signal peptide and carries five positively charged residues (\texttt{K3}, \texttt{R6}, \texttt{R19}, \texttt{R25}, and \texttt{R34}) in its 35-residue N-terminal tail. Second, integral membrane proteins generally obey von Heijne's positive-inside rule\refsup{22}, accumulating positively charged lysine and arginine residues on their cytosolic face. Across all 732 full-length metazoan orthologs, net charge ($\text{K}+\text{R}-\text{D}-\text{E}$) is strongly positive on the $+Z$ face (mean $+7.51$ on 12-TM $+Z$ loops alone, rising to $+14.05$ when the 636--679 anchor is included) versus $-0.96$ on the $-Z$ loops, with every single species ($732/732$, 100.0\%) showing $+Z > -Z$ (Fig.~\ref{fig:fig2}b). Third, despite ten conserved cysteines across the Clan CD and anchor regions, zero intramolecular disulfide bonds appear in any of the eight examined ortholog structures, consistent with a reducing cytosolic environment like that of caspases, MALT1, and Raptor rather than the oxidizing ER lumen. Fourth, as shown in the next section, AlphaFold 3 docks the Type-I membrane protein \gene{FAM174A} in its known physiological membrane orientation only when $+Z$ faces the cytosol. Revising \gene{TMEM168} to an $N_{\text{in}}$--$C_{\text{in}}$ cytosolic topology immediately resolves the spatial paradox in Brugada syndrome: \texttt{Arg539} and the Clan CD domain reside in the exact cellular compartment where cytosolic \gene{CRYAB} operates\refsup{5}.
+
+\subsection{AlphaFold 3 identifies a conserved \gene{TMEM168}--\gene{FAM174A} complex and Patch 1 homodimer}
+
+To determine which experimental interactors bind \gene{TMEM168} directly and whether \gene{TMEM168} self-assembles, we compiled every reported candidate partner from STRING v12\refsup{23}, EBI IntAct, BioPlex 2.0/3.0\refsup{11,12}, and all six published \gene{TMEM168} papers (Materials and Methods). We then ran a systematic 30-job AlphaFold 3 screen comprising 150 diffusion models (Supplementary Table~S1). To avoid false positives, every predicted complex was evaluated across four complementary metrics: interface predicted template modeling score (\texttt{ipTM}, measuring global inter-chain confidence), minimum inter-chain predicted aligned error (\texttt{minPAE}, measuring local distance uncertainty across the interface), peak residue-pair contact probability (\texttt{contact\_prob}), and 5-model Jaccard overlap (the fraction of contacting residues reproduced consistently across all five independent diffusion samples). Out of 18 binary complexes tested, exactly two assemblies showed high convergence and separated cleanly from all negative controls (Fig.~\ref{fig:fig3}a).
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/rendered/fig3.pdf}
+  \caption{\textbf{AlphaFold 3 interactome screening identifies a 350-Myr-conserved \gene{TMEM168}--\gene{FAM174A} transmembrane complex and a Patch 1 homodimer.} \textbf{a}, All-5-model AF3 \texttt{ipTM} (bars = mean, dots = 5 diffusion models) and minimum inter-chain PAE across all tested interactome partners, paralog negative controls (\gene{FAM174B/C}), trimmed/ortholog validations, and the Patch 1 interface knockout (\texttt{D466A/S468A}, terracotta). \textbf{b}, Superposition of human (Job 28, sage green) and 350-Myr \spname{Xenopus tropicalis} (Job 29, ochre) \gene{TMEM168}--\gene{FAM174A} complexes (joint 93-residue interface $\text{RMSD} = 0.39$\,{\AA}), showing Type-I \gene{FAM174A} docking into the \texttt{TM2/TM3/TM5} groove via conserved \texttt{Trp98–Ser132}, \texttt{Ser93–Phe139}, \texttt{Phe101–Leu128}, and \texttt{TM5 Thr170–Ala124} contacts. \textbf{c}, Real-coordinate 2:2 \gene{TMEM168}$_2$--\gene{FAM174A}$_2$ heterotetramer (Job 30) demonstrating non-overlapping co-assembly of the Patch 1 $C_2$ homodimer zipper (ochre, $\text{minPAE} = 3.81$\,{\AA}) and both \gene{FAM174A} subunits (sage green, $\text{ipTM} = 0.60$--$0.62$) across a $\sim 12.8$\,nm TM midplane span.}
+  \label{fig:fig3}
+\end{figure}
+
+First, among 17 heterocomplexes tested, only \gene{FAM174A} (\gene{TMEM157}) formed a reproducible complex. \gene{FAM174A} is a single-pass Type-I Golgi/ER membrane protein implicated in cholesterol and vesicular trafficking, and it is \gene{TMEM168}'s top BioPlex partner across three independent co-immunoprecipitation datasets (STRING experimental score $0.813$). Co-folding full-length \gene{TMEM168} with mature \gene{FAM174A} (residues 30--190, after signal-peptide cleavage) yielded strong local convergence (5-model $\text{Jaccard} = 0.84$, peak $\text{contact\_prob} = 0.820$, $\text{minPAE} = 6.84$\,{\AA}), while global \texttt{ipTM} remained modest ($0.44$) simply because 130 of the 161 mature \gene{FAM174A} residues form flexible, disordered tails ($\text{pLDDT} = 35.8$). By contrast, \gene{FAM174A}'s close paralogs \gene{FAM174B} ($\text{ipTM} = 0.14$--$0.17$, $\text{minPAE} = 19.5$\,{\AA}, $\text{Jaccard} = 0.00$) and \gene{FAM174C} ($\text{ipTM} = 0.15$--$0.20$, $\text{minPAE} = 17.0$\,{\AA}, $\text{Jaccard} = 0.09$), together with all 13 other tested proteins (\gene{ATP2B2}, SARS-CoV-2 \gene{ORF7a}, full-length \gene{SCN5A}/\gene{Nav1.5}, \gene{NEDD4L}, \gene{TRIM67}, \gene{CRKL}, \gene{CRYAB}, \gene{NETO2}, \gene{PIGP}, \gene{SPP1}, \gene{TTMP}, and \gene{PIGT}), failed to form a confident interface ($\text{ipTM} = 0.13$--$0.30$, $\text{minPAE} = 14.8$--$24.1$\,{\AA}, mean interface $\text{PAE} > 21$\,{\AA}; Fig.~\ref{fig:fig3}a).
+
+When we trimmed \gene{FAM174A}'s disordered tails down to its transmembrane and juxtamembrane stop-transfer segment (residues 113--158) and paired it with the \gene{TMEM168} 12-TM bundle (residues 1--415), human complex confidence rose substantially ($\text{ranking\_score} = 0.71$, $\text{ipTM} = 0.62$ across all 5 models, $\text{minPAE} = 5.46$\,{\AA}, and $\text{Jaccard} = 0.95$; Fig.~\ref{fig:fig3}a). To test evolutionary conservation independently of mammalian co-evolution, we modeled the orthologous pair from the frog \spname{Xenopus tropicalis} (\gene{TMEM168} \texttt{F7CUB1} and \gene{FAM174A} \texttt{A0JPB5}), separated from humans by $\sim 350$\,Myr (teleost fish lost \gene{FAM174A}). The frog complex scored even higher: $\text{ranking\_score} = 0.76$, $\text{ipTM} = 0.68$ (maximum $0.69$), $\text{minPAE} = 3.76$\,{\AA}, mean interface $\text{PAE} = 5.58$\,{\AA}, peak $\text{contact\_prob} = 0.840$, interface $\text{pLDDT} = 81.3/81.0$, and $\text{Jaccard} = 0.95$. Superposing the human and frog models gives a joint 93-residue interface C$\alpha$ RMSD of just $0.39$\,{\AA} (and $1.34$\,{\AA} ligand RMSD across the 27-residue \gene{FAM174A} transmembrane helix when aligned solely on the 12-TM bundle; Fig.~\ref{fig:fig3}b). In both species, the \gene{FAM174A} transmembrane helix slots into a lateral cradle formed by \texttt{TM2}, \texttt{TM3}, and the newly resolved \texttt{TM5}, preserving atomic contacts within $\sim 0.1$\,{\AA}: an intramembrane hydrogen bond between 96.7\%-conserved \texttt{Trp98} (\texttt{TM3}) and \texttt{Ser132} ($3.19$\,{\AA} in human vs.\ $3.29$\,{\AA} in frog), alongside \texttt{Ser93–Phe139} ($3.16$ vs.\ $3.29$\,{\AA}), \texttt{Phe101–Leu128} ($3.28$ vs.\ $3.25$\,{\AA}), and \texttt{Thr170–Ala124} on \texttt{TM5} ($3.40$ vs.\ $3.27$\,{\AA}). Because \gene{FAM174A} has a cleaved N-terminal signal peptide (residues 1--29) and a canonical cytosolic polybasic stop-transfer sequence (residues 144--156, \texttt{VRTVRMRRRNRKTRR}), its docked polarity (N-terminus on the $-Z$ face and \texttt{RRRNRKTRR} on the $+Z$ Clan CD face) independently confirms \gene{TMEM168}'s $N_{\text{in}}$--$C_{\text{in}}$ orientation.
+
+Second, full-length \gene{TMEM168} self-assembled into a $C_2$-symmetric homodimer across all five diffusion models (Job 01: $\text{Jaccard} = 0.93$, $\text{minPAE} = 3.24$\,{\AA}, peak $\text{contact\_prob} = 0.880$, and zero steric clashes). The two subunits meet via an antiparallel $\beta$-zipper stabilized by 14 symmetric inter-chain hydrogen bonds ($2.36$--$3.09$\,{\AA}) directly on the most conserved exposed surface of the Clan CD domain, which we designate Patch 1 (residues \texttt{G464–C465–D466–Y467–S468–T469–S470–G471} plus \texttt{K480}, each 92--97\% conserved across 732 species; key contacts include \texttt{A:D466–B:S468} $= 2.36$\,{\AA}, \texttt{A:Y467–B:Y467} $= 2.50$\,{\AA}, and \texttt{A:S470–B:K480} $= 2.82$\,{\AA}). Symmetric contacts between \texttt{Loop 10–11} (\texttt{His333}) and \texttt{Leu431–Pro434} ($2.76$--$2.88$\,{\AA}) further reinforce the dimer. Global \texttt{ipTM} is $0.54$ (5-model mean $0.52$) because the two 12-TM bundles flex independently across the \texttt{415–429} hinge (\texttt{12TM}$\leftrightarrow$\texttt{12TM PAE} $= 26.4$\,{\AA}, mirroring the $10.96$\,{\AA} full-length vs.\ $0.53$\,{\AA} 12-TM RMSD observed between AF2 and AF3 monomers). Consistent with this hinge and membrane-anchor dependence, removing the 12-TM domain (residues 1--414) weakened monomer folding of the isolated human Clan CD construct (\texttt{chain\_ptm} $0.77 \rightarrow 0.52$, dimeric \texttt{ipTM} $= 0.38$, $\text{Jaccard} = 0.79$) and left the isolated coral Clan CD construct unfolded (\texttt{chain\_ptm} $= 0.35$). Importantly, however, introducing a targeted double alanine mutation at the Patch 1 interface (\texttt{D466A/S468A}) in the identical 283-residue human Clan CD construct completely abolished dimerization (\texttt{ipTM} $0.38 \rightarrow 0.09$, $\text{minPAE}$ $10.0 \rightarrow 28.7$\,{\AA}, $\text{contact\_prob}$ $0.75 \rightarrow 0.19$) even while improving monomer folding (\texttt{chain\_ptm} $0.52 \rightarrow 0.65$), arguing against non-specific surface packing. Because the \gene{FAM174A} transmembrane cradle and Patch 1 lie $57.2$\,{\AA} apart, co-folding two copies of \gene{TMEM168} with two copies of \gene{FAM174A} TM (Job 30) cleanly produced a 2:2 \gene{TMEM168}$_2$--\gene{FAM174A}$_2$ heterotetramer in all five models (\texttt{A}$\leftrightarrow$\texttt{B} $\text{minPAE} = 3.81$\,{\AA}, $\text{Jaccard} = 0.92$; \texttt{A}$\leftrightarrow$\texttt{C} and \texttt{B}$\leftrightarrow$\texttt{D} $\text{ipTM} = 0.62$ and $0.60$, $\text{Jaccard} = 0.81$--$0.82$; Fig.~\ref{fig:fig3}c), spanning $\sim 12.8$\,nm between the opposing 12-TM midplanes at a $144^\circ$ opening angle.
+
+\subsection{Atomic mechanism of Brugada \texttt{p.Arg539Gln} and human genetic constraint}
+
+Placing the familial Brugada syndrome mutation \texttt{p.Arg539Gln}\refsup{4,5} onto our revised cytosolic Clan CD structure reveals a concrete structural role for residue 539. Across all 732 full-length metazoan orthologs, \texttt{Arg539} is 100.0\% invariant ($732/732$; Fig.~\ref{fig:fig1}c). Sitting at the N-terminal base of strand $\beta4$, its positively charged guanidinium group acts as a tripartite structural staple bridging two conserved elements across the Clan CD sheet (Fig.~\ref{fig:fig4}a). On one side, \texttt{Arg539.NE} forms a hydrogen bond with \texttt{Thr497.OG1} on strand $\beta3$ (97.7\% conserved; $2.66$\,{\AA} in AF2, $2.79$\,{\AA} [range $2.77$--$2.81$] across 5 AF3 wild-type models). On the other side, \texttt{Arg539.NH1/NH2} hydrogen-bonds the backbone carbonyl oxygen of \texttt{Thr688} on the returning cytosolic C-terminal clasp (98.8\% conserved; $2.67$\,{\AA} in AF2, $2.68$\,{\AA} [$2.66$--$2.69$] in 5 AF3 wild-type models, and maintained at $2.67$--$2.81$\,{\AA} across all eight divergent orthologs from coral to human; Supplementary Table~S2).
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/rendered/fig4.pdf}
+  \caption{\textbf{Atomic mechanism of Brugada \texttt{p.Arg539Gln} and human missense variant landscape in \gene{TMEM168}.} \textbf{a}, Atomic close-up of the tripartite $\beta3$--$\beta4$--C-clasp junction (AF3 WT, teal/terracotta; superposed \texttt{p.Arg539Gln}, ochre), illustrating how \texttt{Arg539} simultaneously bridges \texttt{Thr497} ($\beta3$) and \texttt{Thr688.O} (C-clasp) whereas \texttt{Gln539} severs the C-clasp bond ($2.68 \rightarrow 3.69$\,{\AA}). \textbf{b}, Five-model AF3 heavy-atom distances for WT versus \texttt{p.Arg539Gln} (\texttt{539–T688} and \texttt{539–T497}) and \texttt{p.Glu393Lys} (intramembrane \texttt{393–H309}). \textbf{c}, Human gnomAD v4 \texttt{Mis/Syn} ratios across 650-Myr conservation strata (invariant $\ge 95\%$ vs.\ low $<60\%$: $1.83$ vs.\ $3.36$, two-sided Fisher $P = 0.011$) and the \texttt{R539} linchpin ($1.25$) and C-clasp ($1.85$). \textbf{d}, All 88 ClinVar missense variants plotted by gnomAD v4 allele count versus 650-Myr conservation, distinguishing familial Brugada \texttt{p.Arg539Gln} (diamond) and six zero-gnomAD high-conservation structural VUSs (terracotta circles).}
+  \label{fig:fig4}
+\end{figure}
+
+In matched AF3 monomer ensembles (Jobs 13--18, five models each), single-residue substitutions preserve the overall fold as expected for MSA-guided structure predictions ($\text{pTM} = 0.77$; even deleting the entire C-terminal clasp in residues 1--679 retains global $\text{pTM} = 0.84$). Locally, however, \texttt{p.Arg539Gln} selectively severs the C-clasp bridge in all five diffusion models. The shorter glutamine amide side chain (\texttt{Gln539.NE2}) still reaches \texttt{Thr497.OG1} ($2.70$\,{\AA} [$2.67$--$2.74$], a change of $-0.09$\,{\AA}), but pulls away from \texttt{Thr688.O} by $+1.02$\,{\AA}, expanding the distance from $2.68$\,{\AA} to $3.69$\,{\AA} (range $3.55$--$3.80$\,{\AA}) and breaking the hydrogen bond (Fig.~\ref{fig:fig4}b). Consistent with cellular evidence that \gene{TMEM168}-R539Q retains normal membrane localization\refsup{4}, \texttt{p.Arg539Gln} leaves \gene{FAM174A} docking completely intact in AF3 (Job 20: $\text{ipTM} = 0.43$, $\text{Jaccard} = 0.81$, matching wild-type $0.44$). Combined with our revised cytosolic topology, this suggests a parsimonious structural model for \gene{TMEM168}-R539Q pathogenicity: breaking the cytosolic \texttt{Arg539–Thr688} clasp bond locally destabilizes the cytosolic Clan CD junction, exposing a misfolding-prone edge surface that recruits the cytosolic stress chaperone \gene{CRYAB}. This mechanism also explains why \gene{CRYAB} does not dock statically onto well-folded wild-type or R539Q monomers in AF3 ($\text{ipTM} = 0.16$--$0.18$) while accounting for how perinuclear \gene{CRYAB} sequestration accelerates \gene{Nedd4-2}-mediated \gene{Nav1.5} degradation\refsup{5}.
+
+Finally, we examined natural human coding variation in \gene{TMEM168} across 807,162 exomes and genomes in gnomAD v4 (864 missense, 308 synonymous, and 115 predicted loss-of-function variants)\refsup{15} alongside 88 distinct missense variants cataloged in ClinVar\refsup{16} (Fig.~\ref{fig:fig4}c,d). Across the full gene, \gene{TMEM168} exhibits only mild constraint ($\text{pLI} \approx 0$, $\text{oe\_lof} = 0.75$, $\text{oe\_mis} = 0.93$). This pattern fits an adult-onset, incompletely penetrant gain-of-function or chaperone-sequestration mechanism rather than embryonic-lethal haploinsufficiency; indeed, familial Brugada \texttt{p.Arg539Gln} itself appears at an allele count of 20 ($\text{AF} = 1.2 \times 10^{-5}$) in gnomAD v4. Even so, comparing amino-acid-changing (missense) against silent (synonymous) variation reveals clear purifying selection specifically on the structurally conserved sites we identified. Residues that are $\ge 95\%$ conserved across 650\,Myr of animal evolution ($n = 59$) display a significantly lower missense-to-synonymous (\texttt{Mis/Syn}) ratio of $1.83$ ($64/35$) compared with $3.36$ ($397/118$) at weakly conserved sites ($<60\%$, $n = 299$; two-sided Fisher $P = 0.011$), with the strongest depletion at the \texttt{Arg539} linchpin ($1.25$) and C-terminal clasp ($1.85$; Fig.~\ref{fig:fig4}c; the fraction of common alleles at $\text{AC} \ge 10$ did not differ significantly, $P = 0.35$).
+
+Mapping all 88 ClinVar missense variants onto our structure highlights six ultra-rare variants of uncertain significance (VUSs) that are completely absent from gnomAD v4 ($\text{AC} = 0$) and hit highly conserved functional machinery (Table~\ref{tab:variants}; Fig.~\ref{fig:fig4}d). These include \texttt{p.Gly504Arg} (\texttt{CV:4332501}, which lies directly beside \texttt{His505} and was submitted in the same ClinVar batch \texttt{SCV006682959–962} as Brugada \texttt{p.Arg539Gln}), \texttt{p.His505Asn} (\texttt{CV:3178942}, mutating the pseudo-catalytic histidine itself), \texttt{p.Ser503Gly} (\texttt{CV:3457927}, at a $\beta3$ site with zero missense alleles in gnomAD v4), \texttt{p.Glu393Lys} (\texttt{CV:3970221}, reversing the charge of the 99.3\%-conserved intramembrane \texttt{His309–Thr367–Glu393} triad and widening \texttt{393–H309} by $+0.48$\,{\AA} on average across five AF3 models), \texttt{p.Asp576Val} (\texttt{CV:3807999}, a 95.9\%-conserved acidic surface patch on Clan CD), and \texttt{p.His628Tyr} (\texttt{CV:4596351}, at the junction entering the re-entrant anchor). Because these six ClinVar records carry unspecified clinical traits, we present them strictly as structurally prioritized candidates for future family segregation and functional assays rather than established disease alleles.
+
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Prioritized structural hotspots and zero-gnomAD ClinVar variants in \gene{TMEM168}.} Conservation reflects clade-balanced frequency across 732 full-length metazoan orthologs. All six VUSs have unspecified clinical traits in ClinVar and are prioritized solely by structural role, 650-Myr conservation, and absence in gnomAD v4.}
+\label{tab:variants}
+{\scriptsize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llllrll@{}}
+\toprule
+\textbf{Variant} & \textbf{ClinVar ID} & \textbf{Domain} & \textbf{650-Myr Cons.} & \textbf{gnomAD AC} & \textbf{Structural Role} & \textbf{Status} \\
+\midrule
+\texttt{p.Arg539Gln} & \texttt{CV:4332499} & Clan CD ($\beta4$) & 100.0\% ($732/732$) & 20 & Tripartite $\beta3$--$\beta4$--C-clasp staple; severs \texttt{T688} ($+1.02$\,{\AA}) & Familial BrS\refsup{4,5} \\
+\midrule
+\texttt{p.Gly504Arg} & \texttt{CV:4332501} & Clan CD ($\beta3$) & 99.9\% ($731/732$) & 0 & Adjacent to \texttt{His505}; co-submitted with \texttt{p.R539Q} & Candidate VUS \\
+\texttt{p.Glu393Lys} & \texttt{CV:3970221} & 12-TM (\texttt{TM12}) & 99.3\% ($724/729$) & 0 & Charge reversal on buried \texttt{H309–T367–E393} triad & Candidate VUS \\
+\texttt{p.Ser503Gly} & \texttt{CV:3457927} & Clan CD ($\beta3$) & 97.0\% ($710/732$) & 0 & Zero missense at S503 in gnomAD v4; flanks \texttt{G504–H505} & Candidate VUS \\
+\texttt{p.Asp576Val} & \texttt{CV:3807999} & Clan CD surface & 95.9\% ($695/725$) & 0 & Exposed acidic surface patch (\texttt{D576–E578}) & Candidate VUS \\
+\texttt{p.His628Tyr} & \texttt{CV:4596351} & Clan CD / anchor & 84.0\% (clade) & 0 & Junction entering polybasic re-entrant anchor & Candidate VUS \\
+\texttt{p.His505Asn} & \texttt{CV:3178942} & Clan CD ($\beta3$) & 91.9\% ($673/732$) & 0 & Directly mutates pseudo-catalytic \texttt{His505} (100\% tetrapods) & Candidate VUS \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% ============================================================================
+% 3. DISCUSSION
+% ============================================================================
+\section{Discussion}
+
+By combining proteome-wide 3D fold discovery, deep animal phylogenomics, and AlphaFold 3 complex modeling, we move human \gene{TMEM168} out of the unannotated transmembrane proteome and into a concrete, experimentally testable structural framework. Four related conclusions follow from this work.
+
+First, \gene{TMEM168} defines a distinct metazoan branch of the Clan CD superfamily: a 12-TM cytosolic or nucleoplasmic pseudoprotease. Whereas ER-lumenal \gene{PIGK} assembles in \textit{trans} with the 12-TM subunit \gene{PIGU} and accessory subunits to cleave GPI-anchor propeptides\refsup{19}, \gene{TMEM168} fuses an unrelated 12-TM scaffold directly in \textit{cis} to a cytosolic Clan CD domain that lost its catalytic cysteine before animals diverged ($0/732$ species at \texttt{Glu547}) and even shed \texttt{His505} in protostomes. Like the mTORC1 pseudoprotease Raptor\refsup{18}, \gene{TMEM168} preserves the central Clan CD sheet and peptide-binding groove (including invariant \texttt{Asp545–Thr589} and the conserved \texttt{420–428} linker loop), pointing toward non-catalytic client or adaptor recognition rather than proteolysis. Discovering the native cytosolic partner that binds or displaces the \texttt{420–428} groove is an attractive next target.
+
+Second, revising \gene{TMEM168} from an inverted 11-TM model to a 12-TM $N_{\text{in}}$--$C_{\text{in}}$ cytosolic architecture brings previously disconnected findings into alignment. Endogenous localization in the Golgi apparatus\refsup{6} and nuclear membrane\refsup{4,5}, the Type-I membrane orientation of its co-purifying partner \gene{FAM174A}, the absence of intramolecular disulfide bonds, universal metazoan positive-inside polarity ($732/732$ species), and direct recruitment of cytosolic \gene{CRYAB} by \texttt{p.Arg539Gln}\refsup{5} all become mutually consistent once the Clan CD fold and C-terminal clasp face the cytosol or nucleoplasm.
+
+Third, our AlphaFold 3 screen identifies \gene{FAM174A} as a conserved, paralog-specific transmembrane partner of \gene{TMEM168}, matching three independent BioPlex co-immunoprecipitations\refsup{11,12} and conserving atomic contacts to $0.39$\,{\AA} across 350\,Myr of vertebrate evolution (\texttt{Trp98–Ser132} and \texttt{TM5 Thr170–Ala124}). Notably, \gene{FAM174A} has been implicated in Golgi/ER cholesterol homeostasis and vesicular trafficking. In parallel, our homodimer and 2:2 \gene{TMEM168}$_2$--\gene{FAM174A}$_2$ heterotetramer models predict a $C_2$-symmetric Patch 1 zipper (\texttt{G464–S470/K480}, abolished by \texttt{D466A/S468A}) spanning $\sim 12.8$\,nm between opposing 12-TM midplanes, a distance comparable to inter-cisternal Golgi or ER-sheet cytosolic gaps. Whether \gene{TMEM168} dimers bridge two apposed membranes in \textit{trans} or flex across the \texttt{415–429} hinge to assemble in \textit{cis} within a single curved membrane is a direct geometric hypothesis for cryo-EM or cellular imaging.
+
+Fourth, our study draws a clean line between established computational results and mechanistic hypotheses that now invite biochemical validation. Three focused experiments can directly test every major prediction presented here: (i) a protease-protection and EndoH/PNGase F deglycosylation assay on epitope-tagged \gene{TMEM168} to confirm cytosolic exposure of the Clan CD domain ($N_{\text{in}}$--$C_{\text{in}}$); (ii) co-immunoprecipitation comparing wild-type versus \texttt{W98A} \gene{TMEM168} with \gene{FAM174A} (and \texttt{S132A} \gene{FAM174A}), alongside wild-type versus \texttt{D466A/S468A} \gene{TMEM168} self-association, to verify both predicted interfaces; and (iii) thermal-stability and \gene{CRYAB}-pulldown assays of \texttt{p.Arg539Gln}, $\Delta$C-clasp, and the six prioritized zero-gnomAD ClinVar variants (Table~\ref{tab:variants}) to test whether C-clasp destabilization generalizes across Clan CD variants in cardiac sodium-channel regulation.
+
+% ============================================================================
+% 4. MATERIALS AND METHODS
+% ============================================================================
+\section{Materials and Methods}
+
+\subsection{Proteome-wide dark-fold screen and Foldseek structural search}
+All 13,577 reviewed human Swiss-Prot entries between 300 and 2,200 amino acids were retrieved via the UniProt REST API\refsup{24} and filtered for entries lacking both Pfam annotations and PDB cross-references ($n = 187$). AlphaFold DB v6\refsup{2} structures were screened for compact globular domains ($\text{pLDDT} \ge 80$, long-range C$\alpha$ contact density $\ge 1.8$, compactness $\le 4.2$), yielding 25 Pfam-free compact folds. Cropped domains of human \gene{TMEM168} (\texttt{Q9H0V1}: Clan CD residues 430--635 and N-terminal residues 1--415) were queried against \texttt{pdb100}, \texttt{afdb-swissprot}, and \texttt{cath50} via the Foldseek search server\refsup{13}. Automated domain boundaries were cross-checked against CATH-TED\refsup{20}, InterPro\refsup{25}, and MEROPS\refsup{10}. Structural superpositions onto human \gene{PIGK} (\texttt{AF-Q92643}) and active human legumain (\texttt{4AWB\_A}\refsup{17}) were computed by exact Horn quaternion/Kabsch alignment over the 17-residue $\beta3$--$\beta4$ core (\gene{TMEM168} 498--505 and 539--547; \gene{PIGK} 157--164 and 198--206; legumain 141--148 and 181--189).
+
+\subsection{Metazoan ortholog alignment, clade-balanced conservation, and membrane topology}
+All UniProtKB entries annotated with InterPro \texttt{IPR029713} (500--900 amino acids) were retrieved and deduplicated to one representative sequence per NCBI taxon ID ($n = 754$ unique species), aligned with MAFFT v7 (\texttt{--retree 2})\refsup{21}, and quality-filtered to $n = 732$ full-length metazoan orthologs having $\ge 85\%$ non-gap coverage across both \texttt{TM1–TM12} (36--400) and \texttt{Clan CD + clasp} (430--694). Clade-balanced Shannon conservation and residue frequencies were averaged equally across eight major metazoan clades (Non-Bilateria, Protostomia, Invertebrate Deuterostomia, Basal Vertebrata, Fish, Amphibia, Sauropsida, and Mammalia). Eight divergent ortholog AFDB structures (\texttt{A0A2B4RFR8}, \texttt{A0A913ZS78}, \texttt{A0AAN8PBE0}, \texttt{M4A3Q2}, \texttt{A0A4W3HWM3}, \texttt{A0A6P7ZBE2}, \texttt{A0A850ZXR4}, and human \texttt{Q9H0V1}) were analyzed for catalytic-site geometry and intramolecular disulfide bonds ($\text{S}\gamma$--$\text{S}\gamma \le 3.5$\,{\AA}). The membrane-normal $Z$-axis was defined from the mean aligned unit axes of the transmembrane helices oriented with $+Z$ toward the Clan CD domain, and positive-inside net charge ($\text{K}+\text{R} - \text{D}-\text{E}$) was computed across all 732 full-length orthologs on $-Z$ ($Z < -10$\,{\AA}) versus $+Z$ ($Z > +10$\,{\AA}) loops and the 636--679 anchor.
+
+\subsection{AlphaFold 3 interactome screen, mutagenesis controls, and quantitative interface audit}
+Experimental interactors of human \gene{TMEM168} were compiled from STRING v12\refsup{23}, EBI IntAct (PSICQUIC MITAB), BioPlex 2.0/3.0\refsup{11,12}, HPA\refsup{6}, and PubMed (\texttt{TMEM168} query, $n=6$ articles). Thirty prediction jobs (150 diffusion models; Supplementary Table~S1) were generated in the official \texttt{alphafoldserver} JSON dialect (version 1, \texttt{useStructureTemplate = true}, mature sequences with N-terminal signal peptides cleaved on lumenal and Type-I partners) and run via AlphaFold Server (AlphaFold 3)\refsup{14}. Every model was audited programmatically from \texttt{summary\_confidences\_0..4.json}, \texttt{full\_data\_0..4.json} (\texttt{pae}, \texttt{contact\_probs}), and \texttt{model\_0..4.cif} for \texttt{ranking\_score}, \texttt{pTM}, \texttt{ipTM}, \texttt{chain\_pair\_pae\_min}, mean interface PAE across contacting residue pairs ($\le 4.5$\,{\AA} heavy-atom distance), steric clashes ($< 2.2$\,{\AA}), and 5-model interface convergence (mean pairwise Jaccard overlap of contacting \gene{TMEM168} residues between \texttt{model\_0} and \texttt{models 1–4}). Orthologous \spname{Xenopus tropicalis} \gene{TMEM168} (\texttt{F7CUB1}, 1--417) and \gene{FAM174A} (\texttt{A0JPB5}, 70--115) were aligned to human \gene{TMEM168} (1--415) and \gene{FAM174A} (113--158) via Kabsch superposition over the 93-residue \texttt{TM2/TM3/TM5 + FAM174A TM} interface.
+
+\subsection{Human population genetics (gnomAD v4) and ClinVar clinical variant mapping}
+All coding variants and gene-level constraint metrics for \gene{TMEM168} (\texttt{ENSG00000146802}, GRCh38) were retrieved from gnomAD v4\refsup{15} via its GraphQL API ($n = 1,820$ raw variants; 864 missense, 308 synonymous, and 115 pLoF mapped to residues 1--697). Enrichment of \texttt{Mis/Syn} depletion on 650-Myr invariant ($\ge 95\%$) versus low-conservation ($<60\%$) residues was evaluated by two-sided exact Fisher tests. All 123 ClinVar\refsup{16} records for \gene{TMEM168} were retrieved via NCBI E-utilities (\texttt{esearch}/\texttt{esummary}), yielding 88 distinct missense variants mapped onto structural domains, gnomAD v4 allele counts, and clade-balanced conservation. All multi-panel vector figures (Graphical Abstract and Figures 1--4) were constructed programmatically from verified outputs using Matplotlib and Fignimble with custom flat-shaded Richardson/py2Dmol-inspired 3D vector cartoon rendering. The author declares no competing interests.
+
+% ============================================================================
+% REFERENCES (Nature numbered style; 100% verified DOIs)
+% ============================================================================
+\vspace{6pt}
+\section*{References}
+\addcontentsline{toc}{section}{References}
+{\footnotesize\linespread{0.97}\selectfont\sloppy\interlinepenalty=10000
+\begin{enumerate}[leftmargin=1.9em,itemsep=-0.4pt,parsep=0pt,topsep=0.5pt]
+  \item Jumper, J. \textit{et al.} Highly accurate protein structure prediction with AlphaFold. \textit{Nature} \textbf{596}, 583--589 (2021). \url{https://doi.org/10.1038/s41586-021-03819-2}
+  \item Varadi, M. \textit{et al.} AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences. \textit{Nucleic Acids Res.} \textbf{52}, D368--D375 (2024). \url{https://doi.org/10.1093/nar/gkad1011}
+  \item Tunyasuvunakool, K. \textit{et al.} Highly accurate protein structure prediction for the human proteome. \textit{Nature} \textbf{596}, 590--596 (2021). \url{https://doi.org/10.1038/s41586-021-03828-1}
+  \item Shimizu, A. \textit{et al.} Identification of transmembrane protein 168 mutation in familial Brugada syndrome. \textit{FASEB J.} \textbf{34}, 6399--6417 (2020). \url{https://doi.org/10.1096/fj.201902991R}
+  \item Nguyen, L. K. C. \textit{et al.} Transmembrane protein 168 mutation reduces cardiomyocyte cell surface expression of Nav1.5 through $\alpha$B-crystallin intracellular dynamics. \textit{J. Biochem.} \textbf{170}, 395--403 (2021). \url{https://doi.org/10.1093/jb/mvab066}
+  \item Thul, P. J. \textit{et al.} A subcellular map of the human proteome. \textit{Science} \textbf{356}, eaal3321 (2017). \url{https://doi.org/10.1126/science.aal3321}
+  \item Fu, K. \textit{et al.} Involvement of the accumbal osteopontin-interacting transmembrane protein 168 in methamphetamine-induced place preference and hyperlocomotion in mice. \textit{Sci. Rep.} \textbf{7}, 13084 (2017). \url{https://doi.org/10.1038/s41598-017-13289-0}
+  \item Fu, K. \textit{et al.} Overexpression of transmembrane protein 168 in the mouse nucleus accumbens induces anxiety and sensorimotor gating deficit. \textit{PLoS One} \textbf{12}, e0189006 (2017). \url{https://doi.org/10.1371/journal.pone.0189006}
+  \item Xu, J. \textit{et al.} Inhibition of proliferation by knockdown of transmembrane (TMEM) 168 in glioblastoma cells via suppression of Wnt/$\beta$-catenin pathway. \textit{Oncol. Res.} \textbf{27}, 819--826 (2019). \url{https://doi.org/10.3727/096504018X15478559215014}
+  \item Rawlings, N. D. \textit{et al.} The MEROPS database of proteolytic enzymes, their substrates and inhibitors in 2017 and a comparison with peptidases in the PANTHER database. \textit{Nucleic Acids Res.} \textbf{46}, D624--D632 (2018). \url{https://doi.org/10.1093/nar/gkx1134}
+  \item Huttlin, E. L. \textit{et al.} Architecture of the human interactome defines protein communities and disease networks. \textit{Nature} \textbf{545}, 505--509 (2017). \url{https://doi.org/10.1038/nature22366}
+  \item Huttlin, E. L. \textit{et al.} Dual proteome-scale networks reveal cell-specific remodeling of the human interactome. \textit{Cell} \textbf{184}, 3022--3040.e28 (2021). \url{https://doi.org/10.1016/j.cell.2021.04.011}
+  \item van Kempen, M. \textit{et al.} Fast and accurate protein structure search with Foldseek. \textit{Nat. Biotechnol.} \textbf{42}, 243--246 (2024). \url{https://doi.org/10.1038/s41587-023-01773-0}
+  \item Abramson, J. \textit{et al.} Accurate structure prediction of biomolecular interactions with AlphaFold 3. \textit{Nature} \textbf{630}, 493--500 (2024). \url{https://doi.org/10.1038/s41586-024-07487-w}
+  \item Chen, S. \textit{et al.} A genomic mutational constraint map using variation in 76,156 human genomes. \textit{Nature} \textbf{625}, 92--100 (2024). \url{https://doi.org/10.1038/s41586-023-06045-0}
+  \item Landrum, M. J. \textit{et al.} ClinVar: improvements to accessing data. \textit{Nucleic Acids Res.} \textbf{48}, D835--D844 (2020). \url{https://doi.org/10.1093/nar/gkz972}
+  \item Dall, E. \& Brandstetter, H. Mechanistic and structural studies on legumain explain its zymogenicity, distinct activation pathways, and regulation. \textit{Proc. Natl. Acad. Sci. U.S.A.} \textbf{110}, 10940--10945 (2013). \url{https://doi.org/10.1073/pnas.1300686110}
+  \item Rogala, K. B. \textit{et al.} Structural basis for the docking of mTORC1 on the lysosomal surface. \textit{Science} \textbf{366}, 468--475 (2019). \url{https://doi.org/10.1126/science.aay0166}
+  \item Xu, Y. \textit{et al.} Cryo-EM structures of human GPI transamidase complex reveal the substrate recognition and catalytic mechanism. \textit{Nat. Commun.} \textbf{14}, 5495 (2023). \url{https://doi.org/10.1038/s41467-023-41281-y}
+  \item Lau, A. M. \textit{et al.} Exploring structural diversity across the protein universe with The Encyclopedia of Domains. \textit{Science} \textbf{386}, eadq4946 (2024). \url{https://doi.org/10.1126/science.adq4946}
+  \item Katoh, K. \& Standley, D. M. MAFFT multiple sequence alignment software version 7: improvements in performance and usability. \textit{Mol. Biol. Evol.} \textbf{30}, 772--780 (2013). \url{https://doi.org/10.1093/molbev/mst010}
+  \item von Heijne, G. The distribution of positively charged residues in bacterial inner membrane proteins correlates with the trans-membrane topology. \textit{EMBO J.} \textbf{5}, 3021--3027 (1986). \url{https://doi.org/10.1002/j.1460-2075.1986.tb04601.x}
+  \item Szklarczyk, D. \textit{et al.} The STRING database in 2023: protein--protein association networks and functional enrichment analyses for any sequenced genome of interest. \textit{Nucleic Acids Res.} \textbf{51}, D638--D646 (2023). \url{https://doi.org/10.1093/nar/gkac1000}
+  \item UniProt Consortium. UniProt: the Universal Protein Knowledgebase in 2025. \textit{Nucleic Acids Res.} \textbf{53}, D609--D617 (2025). \url{https://doi.org/10.1093/nar/gkae1010}
+  \item Blum, M. \textit{et al.} InterPro: the protein sequence classification resource in 2025. \textit{Nucleic Acids Res.} \textbf{53}, D444--D456 (2025). \url{https://doi.org/10.1093/nar/gkae1082}
+\end{enumerate}
+}
+
+% ============================================================================
+% SUPPLEMENTARY TABLES
+% ============================================================================
+\vspace{8pt}
+\section*{Supplementary Information}
+\addcontentsline{toc}{section}{Supplementary Information}
+
+\begin{table}[!htbp]
+\centering
+\caption*{\textbf{Supplementary Table S1.} Complete 30-job AlphaFold 3 benchmark (5 diffusion models per job; 0 steric clashes across all 150 models).}
+{\scriptsize
+\begin{tabular}{@{}rlrrrrrr@{}}
+\toprule
+\textbf{\#} & \textbf{Job Name} & \textbf{Chains / aa} & \textbf{Rank$_0$} & \textbf{pTM$_0$} & \textbf{ipTM (5-mod avg)} & \textbf{minPAE$_{AB}$ ({\AA})} & \textbf{5-Mod Jaccard} \\
+\midrule
+01 & \texttt{TMEM168\_homodimer} & $2 / 1394$ & 0.58 & 0.62 & 0.54 (0.52) & 3.24 & 0.93 \\
+02 & \texttt{TMEM168\_FAM174A\_mature} & $2 / 858$ & 0.59 & 0.64 & 0.44 (0.44) & 6.84 & 0.84 \\
+03 & \texttt{TMEM168\_FAM174B\_mature} & $2 / 830$ & 0.37 & 0.70 & 0.17 (0.14) & 19.51 & 0.00 \\
+04 & \texttt{TMEM168\_PIGP} & $2 / 855$ & 0.32 & 0.59 & 0.15 (0.13) & 22.66 & 0.23 \\
+05 & \texttt{TMEM168\_NETO2\_mature} & $2 / 1200$ & 0.34 & 0.53 & 0.17 (0.17) & 21.04 & 0.35 \\
+06 & \texttt{TMEM168\_TTMP} & $2 / 914$ & 0.27 & 0.57 & 0.13 (0.12) & 24.13 & 0.02 \\
+07 & \texttt{TMEM168\_SARS2\_ORF7a\_mature} & $2 / 803$ & 0.41 & 0.67 & 0.28 (0.24) & 14.84 & 0.44 \\
+08 & \texttt{TMEM168\_ATP2B2} & $2 / 1940$ & 0.41 & 0.55 & 0.30 (0.30) & 14.92 & 0.37 \\
+09 & \texttt{TMEM168\_SCN5A\_full} & $2 / 2713$ & 0.40 & 0.57 & 0.23 (0.23) & 23.83 & 0.17 \\
+10 & \texttt{TMEM168\_WT\_CRYAB} & $2 / 872$ & 0.31 & 0.60 & 0.18 (0.17) & 20.69 & 0.20 \\
+11 & \texttt{TMEM168\_R539Q\_CRYAB} & $2 / 872$ & 0.31 & 0.57 & 0.16 (0.16) & 22.43 & 0.18 \\
+12 & \texttt{TMEM168\_SPP1\_Osteopontin} & $2 / 995$ & 0.40 & 0.60 & 0.14 (0.13) & 21.21 & 0.09 \\
+13 & \texttt{TMEM168\_WT\_monomer\_AF3} & $1 / 697$ & 0.79 & 0.77 & --- & --- & --- \\
+14 & \texttt{TMEM168\_R539Q\_monomer} & $1 / 697$ & 0.79 & 0.77 & --- & --- & --- \\
+15 & \texttt{TMEM168\_G504R\_monomer} & $1 / 697$ & 0.80 & 0.78 & --- & --- & --- \\
+16 & \texttt{TMEM168\_H505N\_monomer} & $1 / 697$ & 0.79 & 0.77 & --- & --- & --- \\
+17 & \texttt{TMEM168\_E393K\_monomer} & $1 / 697$ & 0.79 & 0.77 & --- & --- & --- \\
+18 & \texttt{TMEM168\_dCclasp\_1\_679} & $1 / 679$ & 0.86 & 0.84 & --- & --- & --- \\
+19 & \texttt{TMEM168\_FAM174C\_mature} & $2 / 803$ & 0.37 & 0.68 & 0.20 (0.15) & 17.02 & 0.09 \\
+20 & \texttt{TMEM168\_R539Q\_FAM174A} & $2 / 858$ & 0.58 & 0.63 & 0.43 (0.43) & 7.09 & 0.81 \\
+21 & \texttt{TMEM168\_TRIM67} & $2 / 1480$ & 0.32 & 0.44 & 0.19 (0.16) & 17.76 & 0.15 \\
+22 & \texttt{TMEM168\_NEDD4L} & $2 / 1672$ & 0.34 & 0.42 & 0.19 (0.19) & 17.57 & 0.35 \\
+23 & \texttt{TMEM168\_CRKL} & $2 / 1000$ & 0.30 & 0.55 & 0.18 (0.16) & 19.60 & 0.31 \\
+24 & \texttt{TMEM168\_PIGT\_mature} & $2 / 1254$ & 0.26 & 0.45 & 0.18 (0.15) & 22.12 & 0.00 \\
+\midrule
+25 & \texttt{TMEM168\_ClanCD\_415\_697\_dimer} & $2 / 566$ & 0.40 & 0.48 & 0.38 (0.34) & 10.00 & 0.79 \\
+26 & \texttt{Cnidaria\_ClanCD\_dimer} (unfolded) & $2 / 586$ & 0.18 & 0.26 & 0.10 (0.10) & 23.98 & 0.22 \\
+27 & \texttt{ClanCD\_D466A\_S468A\_dimer} (KO) & $2 / 566$ & 0.19 & 0.39 & 0.09 (0.09) & 28.70 & 0.42 \\
+28 & \texttt{Human\_12TM\_FAM174A\_TM} & $2 / 461$ & 0.71 & 0.72 & 0.62 (0.62) & 5.46 & 0.95 \\
+29 & \texttt{Xenopus\_12TM\_FAM174A\_TM} & $2 / 463$ & 0.76 & 0.76 & 0.68 (0.68) & 3.76 & 0.95 \\
+30 & \texttt{TMEM168\_2x\_FAM174A\_TM\_2x} & $4 / 1486$ & 0.57 & 0.59 & A--B 0.52; A--C 0.62 & 3.81 / 5.71 & 0.92 / 0.81 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption*{\textbf{Supplementary Table S2.} Divergent metazoan ortholog 3D cleft and C-clasp geometry ($\sim 650$\,Myr; AFDB structures; zero intramolecular disulfides in all 8 species).}
+{\scriptsize
+\begin{tabular}{@{}llllllll@{}}
+\toprule
+\textbf{Clade} & \textbf{Species (Accession)} & \textbf{423 / 505 / 545--547} & \textbf{539} & \textbf{423--505} & \textbf{546--505} & \textbf{539--688} & \textbf{Disulfides} \\
+\midrule
+Mammalia & \spname{Homo sapiens} (\texttt{Q9H0V1}) & \texttt{C / H / D-S-E} & \texttt{R539} & 4.77\,{\AA} & 10.06\,{\AA} & 2.67\,{\AA} & None \\
+Sauropsida & \spname{Sula dactylatra} (\texttt{A0A850ZXR4}) & \texttt{C / H / D-C-E} & \texttt{R540} & 5.61\,{\AA} & 10.21\,{\AA} & 2.72\,{\AA} & None \\
+Amphibia & \spname{Microcaecilia unicolor} (\texttt{A0A6P7ZBE2}) & \texttt{C / H / D-C-E} & \texttt{R540} & 7.63\,{\AA} & 10.71\,{\AA} & 2.71\,{\AA} & None \\
+Chondrichthyes & \spname{Callorhinchus milii} (\texttt{A0A4W3HWM3}) & \texttt{C / H / D-C-E} & \texttt{R542} & 4.96\,{\AA} & 9.67\,{\AA} & 2.76\,{\AA} & None \\
+Actinopterygii & \spname{Xiphophorus maculatus} (\texttt{M4A3Q2}) & \texttt{S / H / D-T-E} & \texttt{R538} & 4.75\,{\AA} & 9.82\,{\AA} & 2.71\,{\AA} & None \\
+Echinodermata & \spname{Patiria miniata} (\texttt{A0A913ZS78}) & \texttt{C / H / D-T-N} & \texttt{R540} & 4.75\,{\AA} & 10.24\,{\AA} & 2.81\,{\AA} & None \\
+Protostomia & \spname{Patella caerulea} (\texttt{A0AAN8PBE0}) & \texttt{L / E / D-T-P} & \texttt{R540} & 7.75\,{\AA} & 7.10\,{\AA} & 2.75\,{\AA} & None \\
+Cnidaria & \spname{Stylophora pistillata} (\texttt{A0A2B4RFR8}) & \texttt{Y / H / D-T-A} & \texttt{R523} & 5.58\,{\AA} & 10.36\,{\AA} & 2.80\,{\AA} & None \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\end{document}

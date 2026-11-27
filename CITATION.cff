@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this preprint, verified datasets, figure scripts, or analysis pipeline, please cite this work."
+type: dataset
+title: "Structure-Guided De-Orphaning Reveals Human TMEM168 as a 12-TM Cytosolic Clan CD Pseudoprotease Assembling with FAM174A and Disrupted at Its C-Terminal Clasp in Brugada Syndrome"
+authors:
+  - family-names: Koppikar
+    given-names: Pratik
+    affiliation: "University of Cambridge"
+    email: "psk34@cam.ac.uk"
+    orcid: "https://orcid.org/0000-0001-5089-5584"
+date-released: "2026-11-27"
+version: "1.0.0"
+repository-code: "https://github.com/koppikarp/tmem168-clancd-pseudoprotease"
+license: "MIT"
+keywords:
+  - TMEM168
+  - Clan CD
+  - pseudoprotease
+  - FAM174A
+  - Brugada syndrome
+  - membrane topology
+  - AlphaFold 3
+  - Foldseek
+  - CRYAB
+  - Nav1.5
+  - gnomAD
+  - ClinVar

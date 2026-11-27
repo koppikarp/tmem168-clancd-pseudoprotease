@@ -1,0 +1,93 @@
+{
+  "cnidaria": {
+    "accession": "A0A2B4RFR8",
+    "organism": "Stylophora pistillata",
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Cnidaria",
+      "Anthozoa",
+      "Hexacorallia",
+      "Scleractinia"
+    ],
+    "pdb": "/Users/pratik/Development/Sequencing/human_mechanism_hunt/data/tmem168_deepdive/ortholog_afdb/cnidaria_A0A2B4RFR8.pdb"
+  },
+  "invertebrate_deut": {
+    "accession": "A0A913ZS78",
+    "organism": "Patiria miniata",
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Echinodermata",
+      "Eleutherozoa",
+      "Asterozoa",
+      "Asteroidea"
+    ],
+    "pdb": "/Users/pratik/Development/Sequencing/human_mechanism_hunt/data/tmem168_deepdive/ortholog_afdb/invertebrate_deut_A0A913ZS78.pdb"
+  },
+  "protostome": {
+    "accession": "A0AAN8PBE0",
+    "organism": "Patella caerulea",
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Spiralia",
+      "Lophotrochozoa",
+      "Mollusca",
+      "Gastropoda"
+    ],
+    "pdb": "/Users/pratik/Development/Sequencing/human_mechanism_hunt/data/tmem168_deepdive/ortholog_afdb/protostome_A0AAN8PBE0.pdb"
+  },
+  "teleost": {
+    "accession": "M4A3Q2",
+    "organism": "Xiphophorus maculatus",
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Chordata",
+      "Craniata",
+      "Vertebrata",
+      "Euteleostomi"
+    ],
+    "pdb": "/Users/pratik/Development/Sequencing/human_mechanism_hunt/data/tmem168_deepdive/ortholog_afdb/teleost_M4A3Q2.pdb"
+  },
+  "shark": {
+    "accession": "A0A4W3HWM3",
+    "organism": "Callorhinchus milii",
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Chordata",
+      "Craniata",
+      "Vertebrata",
+      "Chondrichthyes"
+    ],
+    "pdb": "/Users/pratik/Development/Sequencing/human_mechanism_hunt/data/tmem168_deepdive/ortholog_afdb/shark_A0A4W3HWM3.pdb"
+  },
+  "bird": {
+    "accession": "A0A850ZXR4",
+    "organism": "Sula dactylatra",
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Chordata",
+      "Craniata",
+      "Vertebrata",
+      "Euteleostomi"
+    ],
+    "pdb": "/Users/pratik/Development/Sequencing/human_mechanism_hunt/data/tmem168_deepdive/ortholog_afdb/bird_A0A850ZXR4.pdb"
+  },
+  "amphibian": {
+    "accession": "A0A6P7ZBE2",
+    "organism": "Microcaecilia unicolor",
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Chordata",
+      "Craniata",
+      "Vertebrata",
+      "Euteleostomi"
+    ],
+    "pdb": "/Users/pratik/Development/Sequencing/human_mechanism_hunt/data/tmem168_deepdive/ortholog_afdb/amphibian_A0A6P7ZBE2.pdb"
+  }
+}

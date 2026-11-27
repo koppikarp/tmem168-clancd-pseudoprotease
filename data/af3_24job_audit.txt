@@ -1,0 +1,147 @@
+===================================================================================================================
+PART 1: MASTER ALPHAFOLD 3 CONFIDENCE TABLE (ALL 24 JOBS, 5 MODELS EACH)
+===================================================================================================================
+Job                                    | nCh | Rank0 | pTM0  | ipTM0 | ipTM_max | ipTM_avg | minPAE_AB | Clash | Disord
+-------------------------------------------------------------------------------------------------------------------
+01_tmem168_homodimer                   |   2 | 0.580 | 0.620 | 0.540 |    0.540 |    0.524 |     3.24A |   0.0 |  0.050
+02_tmem168_fam174a_mature              |   2 | 0.590 | 0.640 | 0.440 |    0.440 |    0.436 |     6.84A |   0.0 |  0.220
+03_tmem168_fam174b_mature              |   2 | 0.370 | 0.700 | 0.170 |    0.170 |    0.144 |    19.51A |   0.0 |  0.190
+04_tmem168_pigp                        |   2 | 0.320 | 0.590 | 0.150 |    0.150 |    0.132 |    22.66A |   0.0 |  0.160
+05_tmem168_neto2_mature                |   2 | 0.340 | 0.530 | 0.170 |    0.170 |    0.168 |    21.04A |   0.0 |  0.200
+06_tmem168_ttmp                        |   2 | 0.270 | 0.570 | 0.130 |    0.130 |    0.124 |    24.13A |   0.0 |  0.120
+07_tmem168_sars2_orf7a_mature          |   2 | 0.410 | 0.670 | 0.280 |    0.280 |    0.236 |    14.84A |   0.0 |  0.090
+08_tmem168_atp2b2                      |   2 | 0.410 | 0.550 | 0.300 |    0.310 |    0.296 |    14.92A |   0.0 |  0.120
+09_tmem168_scn5a_full                  |   2 | 0.400 | 0.570 | 0.230 |    0.230 |    0.230 |    23.83A |   0.0 |  0.200
+10_tmem168_wt_cryab                    |   2 | 0.310 | 0.600 | 0.180 |    0.180 |    0.166 |    20.69A |   0.0 |  0.100
+11_tmem168_r539q_cryab                 |   2 | 0.310 | 0.570 | 0.160 |    0.170 |    0.160 |    22.43A |   0.0 |  0.130
+12_tmem168_spp1_osteopontin_mature     |   2 | 0.400 | 0.600 | 0.140 |    0.140 |    0.128 |    21.21A |   0.0 |  0.330
+13_tmem168_wt_monomer_af3              |   1 | 0.790 | 0.770 |   -   |     -    |     -    |     -     |   0.0 |  0.040
+14_tmem168_r539q_monomer               |   1 | 0.790 | 0.770 |   -   |     -    |     -    |     -     |   0.0 |  0.040
+15_tmem168_g504r_monomer               |   1 | 0.800 | 0.780 |   -   |     -    |     -    |     -     |   0.0 |  0.040
+16_tmem168_h505n_monomer               |   1 | 0.790 | 0.770 |   -   |     -    |     -    |     -     |   0.0 |  0.040
+17_tmem168_e393k_monomer               |   1 | 0.790 | 0.770 |   -   |     -    |     -    |     -     |   0.0 |  0.040
+18_tmem168_dcclasp_1_679               |   1 | 0.860 | 0.840 |   -   |     -    |     -    |     -     |   0.0 |  0.050
+19_tmem168_fam174c_mature              |   2 | 0.370 | 0.680 | 0.200 |    0.200 |    0.146 |    17.02A |   0.0 |  0.150
+20_tmem168_r539q_fam174a_mature        |   2 | 0.580 | 0.630 | 0.430 |    0.430 |    0.426 |     7.09A |   0.0 |  0.220
+21_tmem168_trim67                      |   2 | 0.320 | 0.440 | 0.190 |    0.190 |    0.162 |    17.76A |   0.0 |  0.170
+22_tmem168_nedd4l                      |   2 | 0.340 | 0.420 | 0.190 |    0.190 |    0.186 |    17.57A |   0.0 |  0.190
+23_tmem168_crkl                        |   2 | 0.300 | 0.550 | 0.180 |    0.180 |    0.160 |    19.60A |   0.0 |  0.100
+24_tmem168_pigt_mature                 |   2 | 0.260 | 0.450 | 0.180 |    0.180 |    0.148 |    22.12A |   0.0 |  0.060
+
+===================================================================================================================
+PART 2: COMPLEX INTERFACE AUDIT (CONTACTS, INTERFACE PAE, CONSERVATION & 5-MODEL CONVERGENCE)
+===================================================================================================================
+
+[01_tmem168_homodimer] ipTM0=0.540 (max=0.540, all=[0.54, 0.53, 0.53, 0.51, 0.51]) | minPAE_AB=3.24A
+   Heavy contacts(<=4.5A)= 60 (27 A res x 27 B res) | iPAE_mean= 6.92A iPAE_min= 3.30A | pLDDT_iA=76.3 pLDDT_iB=76.2 | 5-model Jaccard=0.93
+   TMEM168 regions={'12-TM': 5, 'ClanCD': 22} | iface_650Myr_cons=0.713 | key_site_hits=[464, 466, 468, 469, 470]
+   Tightest contacts: A:466(ASP)--B:468(SER)=2.36A, A:468(SER)--B:466(ASP)=2.37A, A:465(CYS)--B:469(THR)=2.40A, A:469(THR)--B:465(CYS)=2.44A, A:467(TYR)--B:467(TYR)=2.50A, A:333(HIS)--B:434(PRO)=2.76A, A:470(SER)--B:480(LYS)=2.82A, A:480(LYS)--B:470(SER)=2.86A, A:434(PRO)--B:333(HIS)=2.88A, A:333(HIS)--B:432(LEU)=2.90A, A:452(GLN)--B:441(ASN)=2.90A, A:441(ASN)--B:452(GLN)=2.92A
+   Partner B contacting span: 328-480 (n=27)
+
+[02_tmem168_fam174a_mature] ipTM0=0.440 (max=0.440, all=[0.44, 0.44, 0.43, 0.44, 0.43]) | minPAE_AB=6.84A
+   Heavy contacts(<=4.5A)= 34 (19 A res x 16 B res) | iPAE_mean= 9.28A iPAE_min= 7.55A | pLDDT_iA=78.8 pLDDT_iB=74.5 | 5-model Jaccard=0.84
+   TMEM168 regions={'12-TM': 19} | iface_650Myr_cons=0.637 | key_site_hits=[]
+   Tightest contacts: A:93(SER)--B:110(PHE)=3.18A, A:98(TRP)--B:103(SER)=3.22A, A:87(MET)--B:114(THR)=3.30A, A:101(PHE)--B:99(LEU)=3.33A, A:170(THR)--B:95(ALA)=3.34A, A:171(THR)--B:91(MET)=3.43A, A:167(ILE)--B:95(ALA)=3.45A, A:97(LEU)--B:103(SER)=3.51A, A:67(ILE)--B:96(LEU)=3.58A, A:172(MET)--B:91(MET)=3.60A, A:171(THR)--B:95(ALA)=3.62A, A:98(TRP)--B:99(LEU)=3.62A
+   Partner B contacting span: 84-114 (n=16)
+
+[20_tmem168_r539q_fam174a_mature] ipTM0=0.430 (max=0.430, all=[0.43, 0.43, 0.43, 0.42, 0.42]) | minPAE_AB=7.09A
+   Heavy contacts(<=4.5A)= 33 (18 A res x 15 B res) | iPAE_mean= 9.67A iPAE_min= 7.90A | pLDDT_iA=78.0 pLDDT_iB=73.5 | 5-model Jaccard=0.81
+   TMEM168 regions={'12-TM': 18} | iface_650Myr_cons=0.636 | key_site_hits=[]
+   Tightest contacts: A:93(SER)--B:110(PHE)=3.18A, A:98(TRP)--B:103(SER)=3.24A, A:170(THR)--B:95(ALA)=3.33A, A:101(PHE)--B:99(LEU)=3.34A, A:87(MET)--B:114(THR)=3.35A, A:171(THR)--B:91(MET)=3.36A, A:167(ILE)--B:95(ALA)=3.46A, A:97(LEU)--B:103(SER)=3.50A, A:67(ILE)--B:96(LEU)=3.57A, A:172(MET)--B:91(MET)=3.58A, A:171(THR)--B:95(ALA)=3.60A, A:89(ALA)--B:110(PHE)=3.60A
+   Partner B contacting span: 84-114 (n=15)
+
+[08_tmem168_atp2b2] ipTM0=0.300 (max=0.310, all=[0.3, 0.31, 0.29, 0.29, 0.29]) | minPAE_AB=14.92A
+   Heavy contacts(<=4.5A)= 55 (33 A res x 32 B res) | iPAE_mean=21.86A iPAE_min=16.50A | pLDDT_iA=72.7 pLDDT_iB=58.7 | 5-model Jaccard=0.37
+   TMEM168 regions={'12-TM': 28, 'ClanCD': 2, 'Anchor': 3} | iface_650Myr_cons=0.681 | key_site_hits=[]
+
+[07_tmem168_sars2_orf7a_mature] ipTM0=0.280 (max=0.280, all=[0.28, 0.27, 0.21, 0.21, 0.21]) | minPAE_AB=14.84A
+   Heavy contacts(<=4.5A)= 49 (28 A res x 24 B res) | iPAE_mean=21.31A iPAE_min=17.25A | pLDDT_iA=77.7 pLDDT_iB=58.6 | 5-model Jaccard=0.44
+   TMEM168 regions={'12-TM': 14, 'ClanCD': 14} | iface_650Myr_cons=0.621 | key_site_hits=[464, 466, 469]
+
+[09_tmem168_scn5a_full] ipTM0=0.230 (max=0.230, all=[0.23, 0.23, 0.23, 0.23, 0.23]) | minPAE_AB=23.83A
+   Heavy contacts(<=4.5A)= 21 (17 A res x 13 B res) | iPAE_mean=26.99A iPAE_min=25.35A | pLDDT_iA=72.8 pLDDT_iB=52.5 | 5-model Jaccard=0.17
+   TMEM168 regions={'12-TM': 13, 'Anchor': 4} | iface_650Myr_cons=0.584 | key_site_hits=[]
+
+[19_tmem168_fam174c_mature] ipTM0=0.200 (max=0.200, all=[0.2, 0.19, 0.12, 0.11, 0.11]) | minPAE_AB=17.02A
+   Heavy contacts(<=4.5A)= 29 (16 A res x 15 B res) | iPAE_mean=21.20A iPAE_min=19.90A | pLDDT_iA=78.3 pLDDT_iB=60.7 | 5-model Jaccard=0.09
+   TMEM168 regions={'12-TM': 16} | iface_650Myr_cons=0.551 | key_site_hits=[]
+
+[22_tmem168_nedd4l] ipTM0=0.190 (max=0.190, all=[0.19, 0.19, 0.19, 0.18, 0.18]) | minPAE_AB=17.57A
+   Heavy contacts(<=4.5A)= 94 (48 A res x 45 B res) | iPAE_mean=25.17A iPAE_min=19.65A | pLDDT_iA=70.3 pLDDT_iB=70.5 | 5-model Jaccard=0.35
+   TMEM168 regions={'12-TM': 5, 'GateLoop': 6, 'ClanCD': 37} | iface_650Myr_cons=0.717 | key_site_hits=[418, 419, 421, 423, 427, 429, 466, 468, 469, 470, 505, 578]
+
+[21_tmem168_trim67] ipTM0=0.190 (max=0.190, all=[0.19, 0.16, 0.16, 0.15, 0.15]) | minPAE_AB=17.76A
+   Heavy contacts(<=4.5A)= 21 (11 A res x 11 B res) | iPAE_mean=24.32A iPAE_min=21.15A | pLDDT_iA=71.9 pLDDT_iB=57.5 | 5-model Jaccard=0.15
+   TMEM168 regions={'ClanCD': 11} | iface_650Myr_cons=0.787 | key_site_hits=[466, 468, 470, 576, 578]
+
+[23_tmem168_crkl] ipTM0=0.180 (max=0.180, all=[0.18, 0.17, 0.16, 0.16, 0.13]) | minPAE_AB=19.60A
+   Heavy contacts(<=4.5A)= 40 (24 A res x 23 B res) | iPAE_mean=23.53A iPAE_min=20.75A | pLDDT_iA=77.3 pLDDT_iB=71.6 | 5-model Jaccard=0.31
+   TMEM168 regions={'12-TM': 8, 'ClanCD': 16} | iface_650Myr_cons=0.685 | key_site_hits=[464, 466]
+
+[10_tmem168_wt_cryab] ipTM0=0.180 (max=0.180, all=[0.18, 0.18, 0.16, 0.16, 0.15]) | minPAE_AB=20.69A
+   Heavy contacts(<=4.5A)= 70 (43 A res x 33 B res) | iPAE_mean=26.29A iPAE_min=21.45A | pLDDT_iA=72.4 pLDDT_iB=32.9 | 5-model Jaccard=0.20
+   TMEM168 regions={'12-TM': 32, 'ClanCD': 5, 'Anchor': 1, 'C-clasp': 5} | iface_650Myr_cons=0.634 | key_site_hits=[683, 684, 685, 686, 687]
+
+[24_tmem168_pigt_mature] ipTM0=0.180 (max=0.180, all=[0.18, 0.14, 0.14, 0.14, 0.14]) | minPAE_AB=22.12A
+   Heavy contacts(<=4.5A)= 30 (19 A res x 19 B res) | iPAE_mean=26.03A iPAE_min=23.90A | pLDDT_iA=65.6 pLDDT_iB=68.1 | 5-model Jaccard=0.00
+   TMEM168 regions={'N-tail': 5, '12-TM': 14} | iface_650Myr_cons=0.715 | key_site_hits=[]
+
+[03_tmem168_fam174b_mature] ipTM0=0.170 (max=0.170, all=[0.17, 0.15, 0.14, 0.13, 0.13]) | minPAE_AB=19.51A
+   Heavy contacts(<=4.5A)= 24 (16 A res x 11 B res) | iPAE_mean=22.67A iPAE_min=21.70A | pLDDT_iA=84.4 pLDDT_iB=57.1 | 5-model Jaccard=0.00
+   TMEM168 regions={'12-TM': 16} | iface_650Myr_cons=0.600 | key_site_hits=[]
+
+[05_tmem168_neto2_mature] ipTM0=0.170 (max=0.170, all=[0.17, 0.17, 0.16, 0.17, 0.17]) | minPAE_AB=21.04A
+   Heavy contacts(<=4.5A)= 64 (43 A res x 36 B res) | iPAE_mean=25.60A iPAE_min=22.05A | pLDDT_iA=74.7 pLDDT_iB=59.0 | 5-model Jaccard=0.35
+   TMEM168 regions={'12-TM': 7, 'GateLoop': 1, 'ClanCD': 28, 'Anchor': 5, 'C-clasp': 2} | iface_650Myr_cons=0.665 | key_site_hits=[421, 464, 466, 470, 681, 691]
+
+[11_tmem168_r539q_cryab] ipTM0=0.160 (max=0.170, all=[0.16, 0.17, 0.17, 0.15, 0.15]) | minPAE_AB=22.43A
+   Heavy contacts(<=4.5A)= 15 (12 A res x 10 B res) | iPAE_mean=26.34A iPAE_min=25.50A | pLDDT_iA=69.5 pLDDT_iB=35.0 | 5-model Jaccard=0.18
+   TMEM168 regions={'12-TM': 12} | iface_650Myr_cons=0.593 | key_site_hits=[]
+
+[04_tmem168_pigp] ipTM0=0.150 (max=0.150, all=[0.15, 0.15, 0.14, 0.11, 0.11]) | minPAE_AB=22.66A
+   Heavy contacts(<=4.5A)=  8 (5 A res x 4 B res) | iPAE_mean=24.41A iPAE_min=23.80A | pLDDT_iA=65.4 pLDDT_iB=56.8 | 5-model Jaccard=0.23
+   TMEM168 regions={'Anchor': 1, 'C-clasp': 4} | iface_650Myr_cons=0.737 | key_site_hits=[681, 683, 684, 685]
+
+[12_tmem168_spp1_osteopontin_mature] ipTM0=0.140 (max=0.140, all=[0.14, 0.13, 0.14, 0.12, 0.11]) | minPAE_AB=21.21A
+   Heavy contacts(<=4.5A)= 21 (14 A res x 7 B res) | iPAE_mean=23.38A iPAE_min=22.15A | pLDDT_iA=82.0 pLDDT_iB=27.3 | 5-model Jaccard=0.09
+   TMEM168 regions={'12-TM': 4, 'ClanCD': 2, 'Anchor': 1, 'C-clasp': 7} | iface_650Myr_cons=0.791 | key_site_hits=[683, 685, 686, 687, 688, 689, 690]
+
+[06_tmem168_ttmp] ipTM0=0.130 (max=0.130, all=[0.13, 0.12, 0.13, 0.12, 0.12]) | minPAE_AB=24.13A
+   Heavy contacts(<=4.5A)=  9 (6 A res x 7 B res) | iPAE_mean=27.77A iPAE_min=26.10A | pLDDT_iA=72.0 pLDDT_iB=50.7 | 5-model Jaccard=0.02
+   TMEM168 regions={'12-TM': 6} | iface_650Myr_cons=0.540 | key_site_hits=[]
+
+===================================================================================================================
+PART 3: MATCHED AF3 MONOMER MUTANT AUDIT (AVERAGED ACROSS ALL 5 DIFFUSION MODELS)
+===================================================================================================================
+
+[13_tmem168_wt_monomer_af3] pTM=0.770 (m0=0.770)
+   pLDDT (5-mod avg): Full=84.31 | 12-TM=87.77 | Gate=66.52 | ClanCD=86.42 | Anchor=63.56 | C-clasp=79.69
+   PAE (5-mod avg):   Core<->C-clasp= 4.01A | Core<->GateLoop=10.48A
+   Key 3D distances:  539-688=2.71A | 539-497=4.72A | 539-690=7.00A | 545-589=4.49A | 423-505=5.42A | 393-309=2.69A | 393-367=3.10A
+
+[14_tmem168_r539q_monomer] pTM=0.766 (m0=0.770)
+   pLDDT (5-mod avg): Full=84.11 | 12-TM=87.78 | Gate=66.47 | ClanCD=86.14 | Anchor=62.28 | C-clasp=79.13
+   PAE (5-mod avg):   Core<->C-clasp= 4.21A | Core<->GateLoop=10.46A
+   Key 3D distances:  539-688=3.69A | 539-497=2.70A | 539-690=5.52A | 545-589=4.50A | 423-505=5.45A | 393-309=2.74A | 393-367=3.04A
+
+[15_tmem168_g504r_monomer] pTM=0.772 (m0=0.780)
+   pLDDT (5-mod avg): Full=84.23 | 12-TM=87.99 | Gate=65.27 | ClanCD=85.82 | Anchor=63.89 | C-clasp=79.99
+   PAE (5-mod avg):   Core<->C-clasp= 4.17A | Core<->GateLoop=10.48A
+   Key 3D distances:  539-688=2.69A | 539-497=4.71A | 539-690=6.97A | 545-589=4.48A | 423-505=5.55A | 393-309=2.83A | 393-367=2.99A
+
+[16_tmem168_h505n_monomer] pTM=0.770 (m0=0.770)
+   pLDDT (5-mod avg): Full=84.34 | 12-TM=87.86 | Gate=66.74 | ClanCD=86.47 | Anchor=63.38 | C-clasp=79.67
+   PAE (5-mod avg):   Core<->C-clasp= 4.00A | Core<->GateLoop=10.41A
+   Key 3D distances:  539-688=2.69A | 539-497=4.72A | 539-690=7.01A | 545-589=4.50A | 423-505=6.57A | 393-309=2.70A | 393-367=3.08A
+
+[17_tmem168_e393k_monomer] pTM=0.770 (m0=0.770)
+   pLDDT (5-mod avg): Full=84.17 | 12-TM=87.51 | Gate=66.81 | ClanCD=86.46 | Anchor=63.50 | C-clasp=79.81
+   PAE (5-mod avg):   Core<->C-clasp= 4.04A | Core<->GateLoop=10.43A
+   Key 3D distances:  539-688=2.70A | 539-497=4.71A | 539-690=6.99A | 545-589=4.49A | 423-505=5.38A | 393-309=3.60A | 393-367=3.24A
+
+[18_tmem168_dcclasp_1_679] pTM=0.838 (m0=0.840)
+   pLDDT (5-mod avg): Full=85.36 | 12-TM=89.00 | Gate=66.62 | ClanCD=87.46 | Anchor=62.12 | C-clasp=  nan
+   PAE (5-mod avg):   Core<->C-clasp=  nanA | Core<->GateLoop=10.70A
+   Key 3D distances:  539-497=4.79A | 545-589=4.46A | 423-505=5.58A | 393-309=2.93A | 393-367=2.97A
+
+Saved JSON audit to /Users/pratik/Development/Sequencing/human_mechanism_hunt/results/tmem168_deepdive/af3_24job_audit.json
