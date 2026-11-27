@@ -1,0 +1,415 @@
+{
+  "esmfold": {
+    "clancd_clasp_418_697": {
+      "n_res": 280,
+      "mean_plddt": 69.82,
+      "rmsd_vs_af2_430_635": 5.23,
+      "rmsd_vs_af2_core17": 0.28,
+      "rmsd_vs_af2_cd_plus_clasp": 7.88,
+      "rmsd_vs_4AWB_crystal_core17": 0.69,
+      "esm_R539_T497_OG1": 4.76,
+      "esm_R539_T688_O": 8.72,
+      "esm_clasp_plddt": 35.6,
+      "esm_cd_plddt": 76.2
+    },
+    "tm12_1_400": {
+      "n_res": 400,
+      "mean_plddt": 51.53,
+      "rmsd_vs_af2_12tm": 9.89,
+      "esm_tm4_plddt": 60.6,
+      "esm_tm5_plddt": 54.3,
+      "esm_E393_H309": 2.63,
+      "esm_E393_T367": 14.6
+    }
+  },
+  "gtex": {
+    "n_tissues": 54,
+    "tmem168_heart_lv": 4.64229,
+    "tmem168_heart_aa": 6.33542,
+    "correlations": {
+      "FAM174A": {
+        "pearson_log2tpm": 0.363,
+        "spearman": 0.249,
+        "heart_lv_tpm": 12.73,
+        "heart_aa_tpm": 15.82
+      },
+      "FAM174B": {
+        "pearson_log2tpm": 0.301,
+        "spearman": 0.296,
+        "heart_lv_tpm": 3.09,
+        "heart_aa_tpm": 2.82
+      },
+      "SCN5A": {
+        "pearson_log2tpm": 0.132,
+        "spearman": 0.379,
+        "heart_lv_tpm": 35.11,
+        "heart_aa_tpm": 36.13
+      },
+      "CRYAB": {
+        "pearson_log2tpm": 0.094,
+        "spearman": -0.059,
+        "heart_lv_tpm": 1863.28,
+        "heart_aa_tpm": 1591.06
+      },
+      "NEDD4L": {
+        "pearson_log2tpm": -0.209,
+        "spearman": -0.264,
+        "heart_lv_tpm": 4.13,
+        "heart_aa_tpm": 5.94
+      },
+      "ATP2B2": {
+        "pearson_log2tpm": -0.599,
+        "spearman": -0.33,
+        "heart_lv_tpm": 0.04,
+        "heart_aa_tpm": 0.09
+      },
+      "NETO2": {
+        "pearson_log2tpm": -0.275,
+        "spearman": -0.182,
+        "heart_lv_tpm": 0.45,
+        "heart_aa_tpm": 0.32
+      },
+      "SPP1": {
+        "pearson_log2tpm": -0.376,
+        "spearman": -0.441,
+        "heart_lv_tpm": 2.88,
+        "heart_aa_tpm": 13.67
+      }
+    }
+  },
+  "opentargets": {
+    "TMEM168": [
+      {
+        "disease": "crush injury",
+        "score": 0.244,
+        "datatypes": {
+          "genetic_association": 0.401
+        }
+      },
+      {
+        "disease": "alcohol drinking",
+        "score": 0.167,
+        "datatypes": {
+          "genetic_association": 0.274
+        }
+      },
+      {
+        "disease": "stroke disorder",
+        "score": 0.167,
+        "datatypes": {
+          "genetic_association": 0.274
+        }
+      },
+      {
+        "disease": "premature menopause",
+        "score": 0.156,
+        "datatypes": {
+          "genetic_association": 0.256
+        }
+      },
+      {
+        "disease": "glomerulonephritis",
+        "score": 0.107,
+        "datatypes": {
+          "genetic_association": 0.176
+        }
+      },
+      {
+        "disease": "glioblastoma",
+        "score": 0.075,
+        "datatypes": {
+          "literature": 0.615
+        }
+      },
+      {
+        "disease": "transient ischemic attack",
+        "score": 0.064,
+        "datatypes": {
+          "genetic_association": 0.106
+        }
+      },
+      {
+        "disease": "Pain",
+        "score": 0.037,
+        "datatypes": {
+          "genetic_association": 0.061
+        }
+      },
+      {
+        "disease": "anxiety",
+        "score": 0.034,
+        "datatypes": {
+          "literature": 0.279
+        }
+      },
+      {
+        "disease": "chronic kidney disease",
+        "score": 0.011,
+        "datatypes": {
+          "rna_expression": 0.087
+        }
+      }
+    ],
+    "FAM174A": [
+      {
+        "disease": "Abdominal pain",
+        "score": 0.175,
+        "datatypes": {
+          "genetic_association": 0.288
+        }
+      },
+      {
+        "disease": "neuroendocrine neoplasm",
+        "score": 0.139,
+        "datatypes": {
+          "genetic_association": 0.228
+        }
+      },
+      {
+        "disease": "diabetes mellitus",
+        "score": 0.135,
+        "datatypes": {
+          "genetic_association": 0.222
+        }
+      },
+      {
+        "disease": "disorder of ear",
+        "score": 0.072,
+        "datatypes": {
+          "genetic_association": 0.119
+        }
+      },
+      {
+        "disease": "exocrine pancreatic carcinoma",
+        "score": 0.057,
+        "datatypes": {
+          "genetic_association": 0.095
+        }
+      },
+      {
+        "disease": "liver disorder",
+        "score": 0.053,
+        "datatypes": {
+          "genetic_association": 0.088
+        }
+      },
+      {
+        "disease": "Hodgkins lymphoma",
+        "score": 0.051,
+        "datatypes": {
+          "genetic_association": 0.083
+        }
+      },
+      {
+        "disease": "aortic aneurysm",
+        "score": 0.05,
+        "datatypes": {
+          "genetic_association": 0.083
+        }
+      },
+      {
+        "disease": "spondylolisthesis",
+        "score": 0.049,
+        "datatypes": {
+          "genetic_association": 0.08
+        }
+      },
+      {
+        "disease": "type 2 diabetes mellitus",
+        "score": 0.042,
+        "datatypes": {
+          "genetic_association": 0.068
+        }
+      }
+    ]
+  },
+  "vep": [
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Trp680Cys",
+      "coord": "7:112767251:C/A",
+      "am_score": 0.6237,
+      "am_class": "likely_pathogenic",
+      "cadd_phred": 25.4,
+      "revel": 0.695,
+      "sift_score": 0.02,
+      "polyphen_score": 0.952
+    },
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Gly659Ser",
+      "coord": "7:112767316:C/T",
+      "am_score": 0.0879,
+      "am_class": "likely_benign",
+      "cadd_phred": 21.1,
+      "revel": 0.097,
+      "sift_score": 0.35,
+      "polyphen_score": 0.077
+    },
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Arg645His",
+      "coord": "7:112767357:C/T",
+      "am_score": 0.0778,
+      "am_class": "likely_benign",
+      "cadd_phred": 24.2,
+      "revel": 0.104,
+      "sift_score": 0.03,
+      "polyphen_score": 0
+    },
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Arg621Trp",
+      "coord": "7:112767430:G/A",
+      "am_score": 0.1328,
+      "am_class": "likely_benign",
+      "cadd_phred": 22.4,
+      "revel": 0.112,
+      "sift_score": 0.08,
+      "polyphen_score": 0.088
+    },
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Val615Glu",
+      "coord": "7:112767447:A/T",
+      "am_score": 0.2739,
+      "am_class": "likely_benign",
+      "cadd_phred": 19.72,
+      "revel": 0.205,
+      "sift_score": 0.03,
+      "polyphen_score": 0.031
+    },
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Asp587Glu",
+      "coord": "7:112767530:G/T",
+      "am_score": 0.4881,
+      "am_class": "ambiguous",
+      "cadd_phred": 21.1,
+      "revel": 0.088,
+      "sift_score": 0.06,
+      "polyphen_score": 0.871
+    },
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Pro582Leu",
+      "coord": "7:112767546:G/A",
+      "am_score": 0.0601,
+      "am_class": "likely_benign",
+      "cadd_phred": 22.4,
+      "revel": 0.043,
+      "sift_score": 0.32,
+      "polyphen_score": 0.96
+    },
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Ile577Thr",
+      "coord": "7:112767561:A/G",
+      "am_score": 0.0744,
+      "am_class": "likely_benign",
+      "cadd_phred": 18.55,
+      "revel": 0.055,
+      "sift_score": 0.77,
+      "polyphen_score": 0.003
+    },
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Thr550Ile",
+      "coord": "7:112767642:G/A",
+      "am_score": 0.0614,
+      "am_class": "likely_benign",
+      "cadd_phred": 13.44,
+      "revel": 0.138,
+      "sift_score": 0.21,
+      "polyphen_score": 0
+    },
+    {
+      "group": "BrS_pathogenic",
+      "variant": "p.Arg539Gln",
+      "coord": "7:112767675:C/T",
+      "am_score": 0.9355,
+      "am_class": "likely_pathogenic",
+      "cadd_phred": 29.6,
+      "revel": 0.66,
+      "sift_score": 0,
+      "polyphen_score": 0.773
+    },
+    {
+      "group": "gnomAD_benign_ClanCD",
+      "variant": "p.Thr497Met",
+      "coord": "7:112772837:G/A",
+      "am_score": 0.815,
+      "am_class": "likely_pathogenic",
+      "cadd_phred": 31,
+      "revel": 0.414,
+      "sift_score": 0,
+      "polyphen_score": 0.967
+    },
+    {
+      "group": "ClinVar_prioritized",
+      "variant": "p.His628Tyr",
+      "coord": "7:112767409:G/A",
+      "am_score": 0.3454,
+      "am_class": "ambiguous",
+      "cadd_phred": 25.2,
+      "revel": 0.464,
+      "sift_score": 0,
+      "polyphen_score": 0.617
+    },
+    {
+      "group": "ClinVar_prioritized",
+      "variant": "p.Gly504Arg",
+      "coord": "7:112772817:C/T",
+      "am_score": 0.9959,
+      "am_class": "likely_pathogenic",
+      "cadd_phred": 32,
+      "revel": 0.777,
+      "sift_score": 0.02,
+      "polyphen_score": 0.991
+    },
+    {
+      "group": "ClinVar_prioritized",
+      "variant": "p.Glu393Lys",
+      "coord": "7:112775270:C/T",
+      "am_score": 0.9601,
+      "am_class": "likely_pathogenic",
+      "cadd_phred": 26.2,
+      "revel": 0.68,
+      "sift_score": 0,
+      "polyphen_score": 0.807
+    },
+    {
+      "group": "ClinVar_prioritized",
+      "variant": "p.Asp576Val",
+      "coord": "7:112767564:T/A",
+      "am_score": 0.2811,
+      "am_class": "likely_benign",
+      "cadd_phred": 25.4,
+      "revel": 0.684,
+      "sift_score": 0.01,
+      "polyphen_score": 0.973
+    },
+    {
+      "group": "ClinVar_prioritized",
+      "variant": "p.Ser503Gly",
+      "coord": "7:112772820:T/C",
+      "am_score": 0.5558,
+      "am_class": "ambiguous",
+      "cadd_phred": 26,
+      "revel": 0.457,
+      "sift_score": 0,
+      "polyphen_score": 0.025
+    },
+    {
+      "group": "ClinVar_prioritized",
+      "variant": "p.His505Asn",
+      "coord": "7:112772814:G/T",
+      "am_score": 0.5622,
+      "am_class": "ambiguous",
+      "cadd_phred": 27.4,
+      "revel": 0.39,
+      "sift_score": 0.02,
+      "polyphen_score": 0.617
+    }
+  ]
+}

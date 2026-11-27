@@ -1,0 +1,156 @@
+{
+  "trend_tests": {
+    "mis_syn_Z": -2.497,
+    "mis_syn_P": 0.01251600153711096,
+    "zero_mis_Z": 1.344,
+    "zero_mis_P": 0.17885410066867238,
+    "singleton_Z": -0.391,
+    "singleton_P": 0.6958774287506198,
+    "non_cg_mis_syn_Z": -2.625,
+    "non_cg_mis_syn_P": 0.008677206034652175
+  },
+  "mwu_inv_vs_low_ac": {
+    "Z": -1.013,
+    "P": 0.3109935343362228
+  },
+  "mwu_ge80_vs_low_ac": {
+    "Z": -2.013,
+    "P": 0.04416571120182983
+  },
+  "spatial_10A": [
+    {
+      "center": "Arg539-T497-T688 C-clasp junction",
+      "n_res": 41,
+      "n_mis": 47,
+      "n_syn": 24,
+      "ratio": 1.958,
+      "zero_mis_pct": 31.7,
+      "mean_log_ac": 0.501,
+      "p_perm_log_ac": 0.2453,
+      "p_fisher_ms": 0.1633
+    },
+    {
+      "center": "Pseudo-active pocket (H505/D545/E547)",
+      "n_res": 57,
+      "n_mis": 75,
+      "n_syn": 23,
+      "ratio": 3.261,
+      "zero_mis_pct": 24.6,
+      "mean_log_ac": 0.551,
+      "p_perm_log_ac": 0.4635,
+      "p_fisher_ms": 0.5509
+    },
+    {
+      "center": "Patch 1 homodimer zipper",
+      "n_res": 34,
+      "n_mis": 36,
+      "n_syn": 21,
+      "ratio": 1.714,
+      "zero_mis_pct": 32.4,
+      "mean_log_ac": 0.524,
+      "p_perm_log_ac": 0.3708,
+      "p_fisher_ms": 0.0882
+    },
+    {
+      "center": "FAM174A TM3/TM5 cradle",
+      "n_res": 49,
+      "n_mis": 50,
+      "n_syn": 20,
+      "ratio": 2.5,
+      "zero_mis_pct": 34.7,
+      "mean_log_ac": 0.414,
+      "p_perm_log_ac": 0.0267,
+      "p_fisher_ms": 0.6748
+    },
+    {
+      "center": "Intramembrane triad (H309/T367/E393)",
+      "n_res": 54,
+      "n_mis": 67,
+      "n_syn": 26,
+      "ratio": 2.577,
+      "zero_mis_pct": 33.3,
+      "mean_log_ac": 0.507,
+      "p_perm_log_ac": 0.2349,
+      "p_fisher_ms": 0.7131
+    }
+  ],
+  "benign_clancd_controls": [
+    {
+      "hgvsp": "p.Gly659Ser",
+      "pos": 659,
+      "ac": 2657,
+      "af": 0.001646,
+      "cons": 0.514
+    },
+    {
+      "hgvsp": "p.Pro582Leu",
+      "pos": 582,
+      "ac": 368,
+      "af": 0.000228,
+      "cons": 0.389
+    },
+    {
+      "hgvsp": "p.Thr550Ile",
+      "pos": 550,
+      "ac": 257,
+      "af": 0.000159,
+      "cons": 0.24
+    },
+    {
+      "hgvsp": "p.Ile577Thr",
+      "pos": 577,
+      "ac": 212,
+      "af": 0.000131,
+      "cons": 0.398
+    },
+    {
+      "hgvsp": "p.Val615Glu",
+      "pos": 615,
+      "ac": 171,
+      "af": 0.000106,
+      "cons": 0.51
+    },
+    {
+      "hgvsp": "p.Arg645His",
+      "pos": 645,
+      "ac": 132,
+      "af": 8.2e-05,
+      "cons": 0.742
+    },
+    {
+      "hgvsp": "p.Thr497Met",
+      "pos": 497,
+      "ac": 106,
+      "af": 6.6e-05,
+      "cons": 0.93
+    },
+    {
+      "hgvsp": "p.Asp587Glu",
+      "pos": 587,
+      "ac": 88,
+      "af": 5.5e-05,
+      "cons": 0.691
+    },
+    {
+      "hgvsp": "p.Trp680Cys",
+      "pos": 680,
+      "ac": 73,
+      "af": 4.5e-05,
+      "cons": 0.916
+    },
+    {
+      "hgvsp": "p.Arg621Trp",
+      "pos": 621,
+      "ac": 62,
+      "af": 3.8e-05,
+      "cons": 0.269
+    },
+    {
+      "hgvsp": "p.Gly609Glu",
+      "pos": 609,
+      "ac": 51,
+      "af": 3.2e-05,
+      "cons": 0.644
+    }
+  ]
+}

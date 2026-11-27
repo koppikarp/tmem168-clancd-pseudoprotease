@@ -1,0 +1,172 @@
+{
+  "clasp_ddg_panel": [
+    {
+      "variant": "WT",
+      "group": "WT",
+      "dg_clasp_kcal": -103.68,
+      "ddg_clasp_kcal": 0.0,
+      "bsa_A2": 844.1,
+      "d_539_T688_O": 2.83,
+      "d_539_497": 2.8
+    },
+    {
+      "variant": "p.Arg539Gln",
+      "group": "BrS_pathogenic",
+      "dg_clasp_kcal": -98.72,
+      "ddg_clasp_kcal": 4.96,
+      "bsa_A2": 822.4,
+      "d_539_T688_O": 4.36,
+      "d_539_497": 3.39
+    },
+    {
+      "variant": "p.Thr497Met",
+      "group": "gnomAD_AC106_beta3",
+      "dg_clasp_kcal": -105.58,
+      "ddg_clasp_kcal": -1.9,
+      "bsa_A2": 861.7,
+      "d_539_T688_O": 2.81,
+      "d_539_497": 3.22
+    },
+    {
+      "variant": "p.Gly504Arg",
+      "group": "ClinVar_VUS",
+      "dg_clasp_kcal": -104.04,
+      "ddg_clasp_kcal": -0.36,
+      "bsa_A2": 833.5,
+      "d_539_T688_O": 2.79,
+      "d_539_497": 2.78
+    },
+    {
+      "variant": "p.Ser503Gly",
+      "group": "ClinVar_VUS",
+      "dg_clasp_kcal": -103.05,
+      "ddg_clasp_kcal": 0.63,
+      "bsa_A2": 849.7,
+      "d_539_T688_O": 2.83,
+      "d_539_497": 2.81
+    },
+    {
+      "variant": "p.His505Asn",
+      "group": "ClinVar_VUS",
+      "dg_clasp_kcal": -102.5,
+      "ddg_clasp_kcal": 1.18,
+      "bsa_A2": 848.7,
+      "d_539_T688_O": 2.83,
+      "d_539_497": 2.8
+    },
+    {
+      "variant": "p.Asp576Val",
+      "group": "ClinVar_VUS",
+      "dg_clasp_kcal": -102.75,
+      "ddg_clasp_kcal": 0.93,
+      "bsa_A2": 842.4,
+      "d_539_T688_O": 2.79,
+      "d_539_497": 2.83
+    },
+    {
+      "variant": "p.His628Tyr",
+      "group": "ClinVar_VUS",
+      "dg_clasp_kcal": -103.55,
+      "ddg_clasp_kcal": 0.13,
+      "bsa_A2": 837.1,
+      "d_539_T688_O": 2.82,
+      "d_539_497": 2.78
+    },
+    {
+      "variant": "p.Pro582Leu",
+      "group": "gnomAD_benign_AC368",
+      "dg_clasp_kcal": -102.87,
+      "ddg_clasp_kcal": 0.81,
+      "bsa_A2": 858.4,
+      "d_539_T688_O": 2.81,
+      "d_539_497": 2.8
+    },
+    {
+      "variant": "p.Thr550Ile",
+      "group": "gnomAD_benign_AC257",
+      "dg_clasp_kcal": -103.46,
+      "ddg_clasp_kcal": 0.22,
+      "bsa_A2": 843.0,
+      "d_539_T688_O": 2.84,
+      "d_539_497": 2.78
+    },
+    {
+      "variant": "p.Ile577Thr",
+      "group": "gnomAD_benign_AC212",
+      "dg_clasp_kcal": -103.44,
+      "ddg_clasp_kcal": 0.24,
+      "bsa_A2": 839.1,
+      "d_539_T688_O": 2.84,
+      "d_539_497": 2.81
+    },
+    {
+      "variant": "p.Val615Glu",
+      "group": "gnomAD_benign_AC171",
+      "dg_clasp_kcal": -102.47,
+      "ddg_clasp_kcal": 1.21,
+      "bsa_A2": 845.6,
+      "d_539_T688_O": 2.81,
+      "d_539_497": 2.81
+    },
+    {
+      "variant": "p.Trp680Cys",
+      "group": "gnomAD_AC73_clasp",
+      "dg_clasp_kcal": -103.17,
+      "ddg_clasp_kcal": 0.51,
+      "bsa_A2": 847.4,
+      "d_539_T688_O": 2.81,
+      "d_539_497": 2.8
+    }
+  ],
+  "interfaces": {
+    "patch1_homodimer_WT": {
+      "dg_bind_kcal": -81.84,
+      "dg_polar_vdw_kcal": -72.99,
+      "dg_np_kcal": -8.86,
+      "bsa_A2": 817.0,
+      "e_ab_kcal": -16796.22
+    },
+    "patch1_homodimer_D466A_S468A": {
+      "dg_bind_kcal": -66.67,
+      "dg_polar_vdw_kcal": -57.72,
+      "dg_np_kcal": -8.95,
+      "bsa_A2": 825.4,
+      "e_ab_kcal": -16530.87
+    },
+    "patch1_homodimer_Y467A": {
+      "dg_bind_kcal": -73.2,
+      "dg_polar_vdw_kcal": -64.42,
+      "dg_np_kcal": -8.78,
+      "bsa_A2": 810.3,
+      "e_ab_kcal": -16722.3
+    },
+    "human_FAM174A_WT": {
+      "dg_bind_kcal": -81.9,
+      "dg_polar_vdw_kcal": -72.79,
+      "dg_np_kcal": -9.1,
+      "bsa_A2": 839.6,
+      "e_ab_kcal": -14466.66
+    },
+    "human_FAM174A_W98A": {
+      "dg_bind_kcal": -79.49,
+      "dg_polar_vdw_kcal": -70.48,
+      "dg_np_kcal": -9.01,
+      "bsa_A2": 831.0,
+      "e_ab_kcal": -14533.98
+    },
+    "human_FAM174A_S132A": {
+      "dg_bind_kcal": -80.84,
+      "dg_polar_vdw_kcal": -71.49,
+      "dg_np_kcal": -9.35,
+      "bsa_A2": 862.3,
+      "e_ab_kcal": -14444.32
+    },
+    "xenopus_FAM174A_WT": {
+      "dg_bind_kcal": -80.73,
+      "dg_polar_vdw_kcal": -72.03,
+      "dg_np_kcal": -8.7,
+      "bsa_A2": 802.6,
+      "e_ab_kcal": -13518.46
+    }
+  }
+}
