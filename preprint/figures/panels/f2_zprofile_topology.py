@@ -13,8 +13,8 @@ def draw(fig):
 
     # Lipid bilayer band (-12 to +12 A)
     ax.axhspan(-12, 12, color=PAL["mem"], zorder=0)
-    ax.axhline(12, color=PAL["muted"], lw=0.55, ls="--", zorder=1)
-    ax.axhline(-12, color=PAL["muted"], lw=0.55, ls="--", zorder=1)
+    ax.axhline(12, color=PAL["rule"], lw=0.55, ls="--", zorder=1)
+    ax.axhline(-12, color=PAL["rule"], lw=0.55, ls="--", zorder=1)
     ax.axhline(0, color=PAL["grid"], lw=0.5, ls=":", zorder=1)
 
     # Highlight the two missed TM helices (TM4: 118-141, TM5: 153-172) and misassigned anchor (646-666)
@@ -38,7 +38,7 @@ def draw(fig):
 
     # Compartment labels on right
     ax.text(704, 38, "Cytosol /\nnucleoplasm", fontsize=5.4, color=PAL["ink"], va="center", ha="left")
-    ax.text(704, 0, "Lipid\nbilayer", fontsize=5.2, color=PAL["muted"], va="center", ha="left")
+    ax.text(704, 0, "Lipid\nbilayer", fontsize=5.2, color=PAL["ink"], va="center", ha="left")
     ax.text(704, -20, "ER / Golgi\nlumen", fontsize=5.4, color=PAL["ink"], va="center", ha="left")
 
     # Minimal clean domain callouts
@@ -56,7 +56,7 @@ def draw(fig):
 
     # Mark key sites
     ax.scatter([111], [zs[110]], s=18, color=PAL["ctrl"], marker="x", zorder=6)
-    ax.text(111, -27.5, "N111", ha="center", va="top", fontsize=5.0, color=PAL["muted"])
+    ax.text(111, -27.5, "N111", ha="center", va="top", fontsize=5.0, color=PAL["ink"])
     ax.scatter([539], [zs[538]], s=18, color=PAL["brugada"], zorder=6)
     ax.text(539, 25, "R539", ha="center", va="top", fontsize=5.1, color=PAL["brugada"], fontweight="bold")
     ax.scatter([393], [zs[392]], s=18, color=PAL["triad"], zorder=6)

@@ -53,7 +53,7 @@ def draw(fig):
         if 464 <= r <= 470:
             return PAL["patch1"]
         if (497 <= r <= 505) or (539 <= r <= 547):
-            return "#186C7E"
+            return PAL["clancd_dk"]
         if 681 <= r <= 695:
             return PAL["brugada"]
         if 418 <= r <= 429:
@@ -64,9 +64,9 @@ def draw(fig):
     # Soft ghost PIGK reference cartoon behind
     p_rs = [r for r in range(60, 290) if r in pigk]
     prims.extend(build_cartoon_primitives(
-        pigk, p_rs, proj_p, lambda r: "#DFD4DC",
+        pigk, p_rs, proj_p, lambda r: "#EFE2EB",
         helix_w=0.95, strand_w=0.88, loop_w=0.30,
-        alpha=0.45, outline="#9B8A96", outline_lw=0.28, subdiv=3, fog=0.40, style="ribbon"
+        alpha=0.50, outline="#A87A98", outline_lw=0.28, subdiv=3, fog=0.40, style="ribbon"
     ))
     # TMEM168 Clan CD (418-635) + C-clasp (681-695)
     prims.extend(build_cartoon_primitives(
@@ -86,7 +86,7 @@ def draw(fig):
     marks = [
         (proj_t(tmem[505]["ca"]), PAL["clancd"], "H505 / PIGK H164", (-6.8, 1.5), "right"),
         (proj_t(tmem[547]["ca"]), PAL["triad"], "E547 / PIGK C206\n(0.49 Å)", (6.8, 5.2), "left"),
-        (proj_t(tmem[545]["ca"]), "#186C7E", "D545", (6.8, -1.8), "left"),
+        (proj_t(tmem[545]["ca"]), PAL["clancd_dk"], "D545", (6.8, -1.8), "left"),
         (proj_t(tmem[539]["ca"]), PAL["brugada"], "R539 + C-clasp", (-5.8, -4.5), "right"),
         (proj_t(tmem[466]["ca"]), PAL["patch1"], "Patch 1\n(464–470)", (-7.0, -1.2), "right"),
         (proj_t(tmem[423]["ca"]), PAL["ctrl"], "420–428 loop", (6.5, 1.8), "left"),
@@ -99,12 +99,12 @@ def draw(fig):
             fontweight="bold" if ("547" in txt or "539" in txt) else "normal",
             ha=ha, va="center",
             bbox=dict(fc="white", ec="none", pad=0.45, alpha=0.86),
-            arrowprops=dict(arrowstyle="-", lw=0.55, color=PAL["muted"], shrinkA=1, shrinkB=3),
+            arrowprops=dict(arrowstyle="-", lw=0.55, color=PAL["rule"], shrinkA=1, shrinkB=3),
             zorder=11,
         )
 
     ax.plot([], [], color=PAL["clancd"], lw=2.8, label="TMEM168 (430–635)")
-    ax.plot([], [], color="#CBBAC6", lw=2.4, label="Human PIGK")
+    ax.plot([], [], color="#C78FB0", lw=2.4, label="Human PIGK")
     ax.plot([], [], color=PAL["brugada"], lw=2.8, label="C-clasp (681–695)")
     ax.legend(loc="upper left", frameon=False, fontsize=5.1, handlelength=1.1, borderpad=0.1, labelspacing=0.22)
     ax.text(0.98, 0.03, "β3–β4 RMSD = 0.61 Å", transform=ax.transAxes, ha="right", va="bottom",

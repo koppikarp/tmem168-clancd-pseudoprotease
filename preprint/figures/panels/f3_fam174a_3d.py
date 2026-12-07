@@ -42,30 +42,30 @@ def draw(fig):
 
     # Subtle bilayer band
     ax.axhspan(-12, 12, color=PAL["mem"], alpha=0.65, zorder=0)
-    ax.axhline(12, color=PAL["muted"], lw=0.5, ls=":", zorder=1)
-    ax.axhline(-12, color=PAL["muted"], lw=0.5, ls=":", zorder=1)
+    ax.axhline(12, color=PAL["rule"], lw=0.5, ls=":", zorder=1)
+    ax.axhline(-12, color=PAL["rule"], lw=0.5, ls=":", zorder=1)
 
     prims = []
     # Background 12-TM helices as pale outlined cylinders (keeps the cradle crystal-clear!)
     for s, e in [(36, 56), (118, 141), (173, 192), (199, 219), (223, 243), (265, 285), (293, 313), (352, 372), (380, 400)]:
         prims.extend(build_cartoon_primitives(
-            ch_h["A"], list(range(s, e + 1)), proj_h, lambda r: "#D6E0EC",
-            helix_w=1.25, loop_w=0.40, alpha=0.58, outline="#9BAAC0", outline_lw=0.32,
+            ch_h["A"], list(range(s, e + 1)), proj_h, lambda r: "#DCE7F0",
+            helix_w=1.25, loop_w=0.40, alpha=0.58, outline="#8CA4B8", outline_lw=0.32,
             fog=0.35, style="cylinder"
         ))
 
     # Foreground contacting TM2 (61-83), TM3 (86-109), and newly resolved TM5 (153-175) as crisp ribbons
-    for s, e, col in [(61, 83, "#7B9AC2"), (86, 109, PAL["tm12"]), (153, 175, "#2C5282")]:
+    for s, e, col in [(61, 83, "#66AAD1"), (86, 109, PAL["tm12"]), (153, 175, PAL["clancd_dk"])]:
         prims.extend(build_cartoon_primitives(
             ch_h["A"], list(range(s, e + 1)), proj_h, lambda r, c=col: c,
             helix_w=1.22, loop_w=0.45, alpha=0.96, outline="#1C1C1C", outline_lw=0.48,
             subdiv=4, fog=0.22, style="ribbon"
         ))
 
-    # Xenopus FAM174A TM ghost (ochre) + Human FAM174A TM (sage green)
+    # Xenopus FAM174A TM ghost (orange) + Human FAM174A TM (bluish green)
     prims.extend(build_cartoon_primitives(
         ch_x["B"], list(range(5, 42)), proj_x, lambda r: PAL["patch1"],
-        helix_w=1.02, loop_w=0.40, alpha=0.68, outline="#7A581B", outline_lw=0.35,
+        helix_w=1.02, loop_w=0.40, alpha=0.68, outline="#8A5E00", outline_lw=0.35,
         subdiv=4, fog=0.15, style="ribbon"
     ))
     prims.extend(build_cartoon_primitives(
@@ -94,10 +94,10 @@ def draw(fig):
                     fontsize=5.1, fontweight="bold" if "W98" in lbl else "normal",
                     color=PAL["ink"], ha=ha, va="center",
                     bbox=dict(fc="white", ec="none", pad=0.4, alpha=0.88),
-                    arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["muted"], shrinkB=2), zorder=11)
+                    arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["rule"], shrinkB=2), zorder=11)
 
-    ax.text(26.2, 14.8, "Cytosol (C-tail +)", fontsize=5.0, color=PAL["muted"], ha="right")
-    ax.text(26.2, -15.2, "Lumen (N-tail)", fontsize=5.0, color=PAL["muted"], ha="right")
+    ax.text(26.2, 14.8, "Cytosol (C-tail +)", fontsize=5.0, color=PAL["ink"], ha="right")
+    ax.text(26.2, -15.2, "Lumen (N-tail)", fontsize=5.0, color=PAL["ink"], ha="right")
 
     ax.plot([], [], color=PAL["fam174a"], lw=2.8, label="Human FAM174A")
     ax.plot([], [], color=PAL["patch1"], lw=2.2, label="Xenopus FAM174A")

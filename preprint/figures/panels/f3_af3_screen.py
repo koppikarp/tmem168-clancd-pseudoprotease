@@ -18,7 +18,7 @@ def draw(fig):
 
     y = np.arange(len(rows))[::-1]
     rng = np.random.default_rng(19)
-    ax.axvline(0.50, ls=":", lw=0.75, color=PAL["muted"], zorder=0)
+    ax.axvline(0.50, ls=":", lw=0.75, color=PAL["rule"], zorder=0)
 
     for yi, r in zip(y, rows):
         vals = np.array(r["iptm"])
@@ -31,7 +31,7 @@ def draw(fig):
         hi = r["cat"] in ("fam174a", "patch1", "ko")
         ax.text(max(mean, vals.max()) + 0.02, yi, txt, va="center", ha="left",
                 fontsize=5.0, fontweight="bold" if hi else "normal",
-                color=PAL["brugada"] if r["cat"] == "ko" else (PAL["ink"] if hi else PAL["muted"]))
+                color=PAL["brugada"] if r["cat"] == "ko" else PAL["ink"])
 
     ax.set_yticks(y)
     ax.set_yticklabels([r["name"] for r in rows], fontsize=5.3)

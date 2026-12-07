@@ -34,8 +34,7 @@ def draw(fig):
         "E393 (TM12 triad)",
     ]
 
-    cmap_teal = LinearSegmentedColormap.from_list("teal", ["#F5F7F9", "#A8D5DF", "#22859A"])
-    cmap_cys = LinearSegmentedColormap.from_list("cys", ["#F6DFD9", "#C85A3F"])
+    cmap_blue = LinearSegmentedColormap.from_list("blue", ["#F5F7F9", "#9AC8E3", "#0072B2"])
 
     nrows, ncols = len(mat_rows), len(clades)
     for i, row in enumerate(mat_rows):
@@ -46,11 +45,11 @@ def draw(fig):
             top = cell["top"]
             if mode == "NO_CYS":
                 # Highlight 0% Cys across all 732 full-length metazoans!
-                bg = "#F6DFD9" if frac == 0 else PAL["brugada"]
+                bg = PAL["brugada_lt"] if frac == 0 else PAL["brugada"]
                 txt = f"0% C ({top})"
                 tcol = PAL["brugada"]
             else:
-                bg = cmap_teal(frac)
+                bg = cmap_blue(frac)
                 pct = int(round(100 * frac))
                 if mode == "CST":
                     txt = f"{pct}% ({top})"

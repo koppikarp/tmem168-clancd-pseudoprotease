@@ -45,7 +45,7 @@ def draw(fig):
         ax.annotate(txt, xy=(x0, cons), xytext=(x0 + dx, cons + dy),
                     fontsize=5.0, fontweight="bold" if col == PAL["brugada"] else "normal",
                     color=col, ha=ha, va="center",
-                    arrowprops=dict(arrowstyle="-", lw=0.45, color=PAL["muted"], shrinkB=2), zorder=10)
+                    arrowprops=dict(arrowstyle="-", lw=0.45, color=PAL["rule"], shrinkB=2), zorder=10)
 
     # Minimal legend
     ax.scatter([], [], s=14, color=PAL["tm12"], label="12-TM")

@@ -1,0 +1,8 @@
+MM/GBSA C-clasp binding free energy (50-250 ns equilibrated window, 500 frames)
+&general
+  startframe=1001, endframe=5000, interval=8,
+  verbose=2, keep_files=0,
+/
+&gb
+  igb=8, saltcon=0.150,
+/

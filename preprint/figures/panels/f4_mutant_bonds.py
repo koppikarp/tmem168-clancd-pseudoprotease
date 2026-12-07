@@ -35,9 +35,9 @@ def draw(fig):
     ax1.text(0, rq_ddg + 0.22, f"+{rq_ddg:.2f}", ha="center", va="bottom",
              fontsize=5.3, fontweight="bold", color=PAL["brugada"])
     ax1.text(1, max(ben_ddgs) + 0.25, f"+{np.mean(ben_ddgs):.2f}", ha="center", va="bottom",
-             fontsize=5.1, color=PAL["muted"])
+             fontsize=5.1, color=PAL["ink"])
     ax1.text(2, tm_ddg - 0.25, f"{tm_ddg:.2f}", ha="center", va="top",
-             fontsize=5.1, color=PAL["tm12"])
+             fontsize=5.1, color=PAL["ink"])
 
     ax1.set_xticks(x1)
     ax1.set_xticklabels(["R539Q\n(BrS)", "Benign\n(n=5)", "T497M\n(β3)"], fontsize=5.3)
@@ -58,8 +58,8 @@ def draw(fig):
         ("p.Thr497Met", "T497M\n(β3)", PAL["tm12"]),
         ("p.Arg539Gln", "R539Q\n(BrS)", PAL["brugada"]),
     ]
-    ax2.axhline(3.5, color=PAL["muted"], lw=0.7, ls="--", zorder=1)
-    ax2.text(3.92, 3.57, "3.5 Å", fontsize=5.0, color=PAL["muted"], ha="right", va="bottom")
+    ax2.axhline(3.5, color=PAL["rule"], lw=0.7, ls="--", zorder=1)
+    ax2.text(3.92, 3.57, "3.5 Å", fontsize=5.0, color=PAL["ink"], ha="right", va="bottom")
 
     for i, (key, lbl, col) in enumerate(order):
         arr = np.array(by_var[key], dtype=float)
@@ -84,4 +84,4 @@ def draw(fig):
     ax2.tick_params(axis="y", labelsize=5.3)
     ax2.set_title("Explicit-solvent MD (310 K, 3 reps)", fontsize=5.9, fontweight="bold", pad=4)
     ax2.text(0.03, 0.96, "H-bond occupancy", transform=ax2.transAxes,
-             ha="left", va="top", fontsize=5.0, color=PAL["muted"])
+             ha="left", va="top", fontsize=5.0, color=PAL["ink"])

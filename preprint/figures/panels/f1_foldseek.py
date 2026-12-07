@@ -18,12 +18,12 @@ def draw(fig):
     ]
 
     y = np.arange(len(hits))[::-1]
-    ax.axvline(0.50, ls=":", lw=0.7, color=PAL["muted"], zorder=0)
+    ax.axvline(0.50, ls=":", lw=0.7, color=PAL["rule"], zorder=0)
 
     for yi, (lbl, prob, ev, col) in zip(y, hits):
         ax.barh(yi, prob, height=0.62, color=col, alpha=0.88, zorder=2)
         ax.text(prob + 0.025, yi, f"{prob:.3f} (E={ev})", va="center", ha="left",
-                fontsize=5.4, color=PAL["ink"] if prob >= 0.5 else PAL["muted"],
+                fontsize=5.4, color=PAL["ink"],
                 fontweight="bold" if prob >= 0.98 else "normal")
 
     ax.set_yticks(y)

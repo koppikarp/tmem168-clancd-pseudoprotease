@@ -1,0 +1,7 @@
+Minimization stage 1: restrained protein backbone (5000 steps)
+&cntrl
+  imin=1, maxcyc=5000, ncyc=2500,
+  ntb=1, cut=10.0,
+  ntr=1, restraint_wt=5.0, restraintmask=':1-239@CA,C,N,O',
+  ntpr=500, ntxo=2
+/

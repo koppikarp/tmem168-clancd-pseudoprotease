@@ -38,13 +38,13 @@ def draw(fig):
 
     # Subtle lipid bilayer band
     ax1.axhspan(-13, 13, color=PAL["mem"], zorder=0)
-    ax1.axhline(13, color=PAL["muted"], lw=0.5, ls="--", zorder=1)
-    ax1.axhline(-13, color=PAL["muted"], lw=0.5, ls="--", zorder=1)
+    ax1.axhline(13, color=PAL["rule"], lw=0.5, ls="--", zorder=1)
+    ax1.axhline(-13, color=PAL["rule"], lw=0.5, ls="--", zorder=1)
 
     prims = []
     prims.extend(build_cartoon_primitives(
         cA, list(range(30, 412)), proj, lambda r: PAL["tm12"],
-        helix_w=1.65, loop_w=0.55, alpha=0.90, outline="#243854", outline_lw=0.35,
+        helix_w=1.65, loop_w=0.55, alpha=0.90, outline="#1C1C1C", outline_lw=0.35,
         subdiv=2, fog=0.30, style="cylinder"
     ))
     def cd_col(r):
@@ -58,7 +58,7 @@ def draw(fig):
     ))
     prims.extend(build_cartoon_primitives(
         cA, list(range(642, 675)), proj, lambda r: PAL["patch1"],
-        helix_w=1.35, loop_w=0.55, alpha=0.92, outline="#5A3F12", outline_lw=0.35,
+        helix_w=1.35, loop_w=0.55, alpha=0.92, outline="#1C1C1C", outline_lw=0.35,
         subdiv=2, fog=0.20, style="ribbon"
     ))
     prims.extend(build_cartoon_primitives(
@@ -68,7 +68,7 @@ def draw(fig):
     ))
     prims.extend(build_cartoon_primitives(
         cC, list(range(6, 42)), proj, lambda r: PAL["fam174a"],
-        helix_w=1.95, loop_w=0.70, alpha=0.98, outline="#143326", outline_lw=0.48,
+        helix_w=1.95, loop_w=0.70, alpha=0.98, outline="#1C1C1C", outline_lw=0.48,
         subdiv=3, fog=0.10, style="cylinder"
     ))
     render_cartoon(ax1, prims)
@@ -98,7 +98,7 @@ def draw(fig):
                  bbox=dict(fc="white", ec="none", pad=0.4, alpha=0.88),
                  arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["fam174a"]), zorder=11)
     ax1.text(56, 17, "Cytosol", fontsize=5.0, color=PAL["ink"], ha="right", fontweight="bold")
-    ax1.text(56, -18, "Lumen", fontsize=5.0, color=PAL["muted"], ha="right")
+    ax1.text(56, -18, "Lumen", fontsize=5.0, color=PAL["ink"], ha="right")
     ax1.text(28, -32, "12-TM (732/732 N_in–C_in)", fontsize=5.0, color=PAL["tm12"], ha="center", fontweight="bold",
              bbox=dict(fc="white", ec="none", pad=0.4, alpha=0.88))
 
@@ -126,11 +126,11 @@ def draw(fig):
     proj2 = lambda pt: (pt - o2) @ b2.T
 
     p2 = []
-    for cid, tcol, ccol in [("A", PAL["tm12"], PAL["clancd"]), ("B", "#6D8FBC", "#4AA3B5")]:
+    for cid, tcol, ccol in [("A", PAL["tm12"], PAL["clancd"]), ("B", "#5B9EC9", "#2E89BD")]:
         cd_d = ch[cid]
         p2.extend(build_cartoon_primitives(
             cd_d, list(range(30, 412)), proj2, lambda r, tc=tcol: tc,
-            helix_w=1.85, loop_w=0.60, alpha=0.88, outline="#243854", outline_lw=0.30,
+            helix_w=1.85, loop_w=0.60, alpha=0.88, outline="#1C1C1C", outline_lw=0.30,
             subdiv=2, fog=0.28, style="cylinder"
         ))
         p2.extend(build_cartoon_primitives(
@@ -141,7 +141,7 @@ def draw(fig):
     for fc in ("C", "D"):
         p2.extend(build_cartoon_primitives(
             ch[fc], list(range(6, 42)), proj2, lambda r: PAL["fam174a"],
-            helix_w=2.30, loop_w=0.80, alpha=0.99, outline="#143326", outline_lw=0.45,
+            helix_w=2.30, loop_w=0.80, alpha=0.99, outline="#1C1C1C", outline_lw=0.45,
             subdiv=2, fog=0.08, style="cylinder"
         ))
     render_cartoon(ax2, p2)
@@ -171,9 +171,9 @@ def draw(fig):
 
     # Three crisp white bordered nodes connected vertically (zero gray boxes!)
     nodes = [
-        (0.84, "Brugada p.Arg539Gln (100% conserved)", "Severs cytosolic R539–T688 C-clasp\n(2.68 → 3.69 Å across 5/5 AF3 models)", PAL["brugada"]),
+        (0.84, "Brugada p.Arg539Gln (100% conserved)", "Severs cytosolic R539–T688 C-clasp\n" + r"(2.68 $\rightarrow$ 3.69 Å across 5/5 AF3 models)", PAL["brugada"]),
         (0.49, "Cytosolic Clan CD destabilization", "Direct compartment match with\ncytosolic αB-crystallin (CRYAB)", PAL["clancd"]),
-        (0.15, "Nav1.5 (SCN5A) loss of surface expression", "CRYAB sequestration → Nedd4-2\nubiquitination (PMID: 34086898)", PAL["ink"]),
+        (0.15, "Nav1.5 (SCN5A) loss of surface expression", r"CRYAB sequestration $\rightarrow$ Nedd4-2" + "\nubiquitination (PMID: 34086898)", PAL["ink"]),
     ]
     for yc, head, sub, ec in nodes:
         ax3.add_patch(FancyBboxPatch((0.04, yc - 0.12), 0.92, 0.24,

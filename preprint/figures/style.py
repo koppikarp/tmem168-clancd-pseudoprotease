@@ -1,7 +1,7 @@
-"""Shared Nature journal styling and matte semantic palette for TMEM168 preprint figures.
+"""Shared Nature journal styling and Okabe-Ito + Deep Red palette for TMEM168 figures.
 
-Pure white backgrounds, crisp black typography (Arial), zero gray callout boxes,
-and restrained color encoding used exclusively for data semantics.
+Pure white backgrounds, crisp black typography (Helvetica + Menlo + Computer Modern math),
+zero gray text, and Okabe-Ito base colors with Deep Red (#A50F15) primary accent.
 Compatible with Fignimble CLI.
 """
 from pathlib import Path
@@ -15,30 +15,33 @@ RES_DIR = DATA_DIR
 DARK_DIR = DATA_DIR / "structures"
 FIG_DATA = DATA_DIR
 
+# Okabe-Ito base palette + Deep Red (#A50F15) primary accent
 PAL = {
-    "tm12": "#4A6FA5",         # Matte slate blue: 12-TM bundle (1-415)
-    "tm12_lt": "#DCE6F2",
-    "clancd": "#22859A",       # Matte petrol teal: Cytosolic Clan CD pseudoprotease & C-clasp
-    "clancd_lt": "#D7EFF4",
-    "fam174a": "#4E8A6E",      # Matte sage green: FAM174A TM subunit
-    "fam174a_lt": "#D9ECE3",
-    "brugada": "#C85A3F",      # Matte terracotta: Brugada R539 linchpin & prioritized VUSs
-    "brugada_lt": "#F6DFD9",
-    "patch1": "#C9933B",       # Matte ochre: Patch 1 C2 homodimer interface (G464-S470 + K480)
-    "patch1_lt": "#F7EBD5",
-    "triad": "#8E4B78",        # Matte dusty plum: Intramembrane polar triad & reference Clan CD folds
-    "triad_lt": "#EFE2EB",
-    "ctrl": "#7E848C",         # Matte warm gray: Controls, paralogs, low-conservation baseline
-    "ctrl_lt": "#EAECEF",
-    "mem": "#F3F4F6",          # Ultra-subtle bilayer band
-    "ink": "#111111",          # Primary black ink
-    "muted": "#5C6168",        # Secondary gray text
-    "grid": "#E5E7EB",         # Subtle axis hairline grid
+    "clancd": "#0072B2",       # Okabe-Ito Blue: Cytosolic Clan CD pseudoprotease
+    "clancd_dk": "#004C78",    # Dark Blue accent
+    "clancd_lt": "#EDF5FA",    # Light Blue tint
+    "tm12": "#338EC1",         # Okabe-Ito Blue-derived mid-tone: 12-TM bundle (1-415)
+    "tm12_lt": "#E6F1F8",      # Light Blue tint
+    "fam174a": "#009E73",      # Okabe-Ito Bluish Green: FAM174A TM subunit
+    "fam174a_lt": "#E7F6F2",   # Light Bluish Green tint
+    "brugada": "#A50F15",      # Deep Red primary accent: Brugada R539 linchpin, C-clasp & prioritized VUSs
+    "brugada_lt": "#F8ECEC",   # Light Deep Red tint
+    "patch1": "#E69F00",       # Okabe-Ito Orange: Patch 1 C2 homodimer, re-entrant anchor, Xenopus
+    "patch1_lt": "#FDF6E8",    # Light Orange tint
+    "triad": "#CC79A7",        # Okabe-Ito Reddish Purple: Intramembrane triad, Raptor & Thr497Met
+    "triad_lt": "#FBF5F8",     # Light Reddish Purple tint
+    "ctrl": "#AEB8C0",         # Neutral gray (non-text structural elements / background controls ONLY)
+    "ctrl_lt": "#EDF0F3",      # Subtle neutral tint
+    "mem": "#F2F4F6",          # Subtle lipid bilayer band
+    "ink": "#000000",          # Pure black ink for all text and borders
+    "muted": "#000000",        # Failsafe: never emit gray text
+    "rule": "#AEB8C0",         # Structural dashed/dotted reference lines and leader hairlines
+    "grid": "#D6DDE3",         # Subtle axis gridline
 }
 
 STYLE = Style.journal(
     "nature",
-    font="Arial",
+    font="Helvetica",
     size=7.0,
     linewidth=0.65,
     labels=Labels.journal("nature"),
@@ -53,9 +56,17 @@ STYLE = Style.journal(
     ],
     despine=True,
     rc={
-        "mathtext.fontset": "custom",
-        "mathtext.rm": "Arial",
-        "mathtext.it": "Arial:italic",
-        "mathtext.bf": "Arial:bold",
+        "font.family": "sans-serif",
+        "font.sans-serif": ["Helvetica", "Helvetica Neue", "Arial"],
+        "font.monospace": ["Menlo", "DejaVu Sans Mono"],
+        "mathtext.fontset": "cm",
+        "text.hinting": "none",
+        "pdf.fonttype": 42,
+        "ps.fonttype": 42,
+        "text.color": "#000000",
+        "axes.labelcolor": "#000000",
+        "xtick.color": "#000000",
+        "ytick.color": "#000000",
+        "axes.edgecolor": "#000000",
     },
 )

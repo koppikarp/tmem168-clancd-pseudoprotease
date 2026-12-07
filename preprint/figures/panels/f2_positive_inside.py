@@ -16,7 +16,7 @@ def draw(fig):
     ]
 
     rng = np.random.default_rng(7)
-    ax.axhline(0, color=PAL["muted"], lw=0.65, ls="--", zorder=0)
+    ax.axhline(0, color=PAL["rule"], lw=0.65, ls="--", zorder=0)
 
     xs = np.arange(len(groups))
     for i, (lbl, vals, col) in enumerate(groups):
@@ -28,7 +28,7 @@ def draw(fig):
         ax.plot([i, i], [q25, q75], color=PAL["ink"], lw=2.2, alpha=0.6, zorder=4)
         mean_v = vals.mean()
         ax.text(i, vals.max() + 1.3, f"{mean_v:+.1f}", ha="center", va="bottom",
-                fontsize=5.6, fontweight="bold", color=col)
+                fontsize=5.6, fontweight="bold", color=PAL["ink"])
 
     ax.text(0.5, 0.96, "732 / 732 species (100%): +Z > −Z", transform=ax.transAxes,
             ha="center", va="top", fontsize=5.5, fontweight="bold", color=PAL["ink"])

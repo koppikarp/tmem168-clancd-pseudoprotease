@@ -35,12 +35,12 @@ def draw(fig):
 
     prims = []
     # Use clean cylinders for the 12-TM bundles + Richardson ribbons for Clan CD, Patch 1, C-clasp & FAM174A!
-    for chain_id, tm_col, cd_col in [("A", PAL["tm12"], PAL["clancd"]), ("B", "#6D8FBC", "#4AA3B5")]:
+    for chain_id, tm_col, cd_col in [("A", PAL["tm12"], PAL["clancd"]), ("B", "#5B9EC9", "#2E89BD")]:
         c = ch[chain_id]
         prims.extend(build_cartoon_primitives(
             c, list(range(30, 412)), proj, lambda r, tc=tm_col: tc,
             helix_w=1.85, strand_w=1.3, loop_w=0.60,
-            alpha=0.90, outline="#243854", outline_lw=0.35, subdiv=2, fog=0.30, style="cylinder"
+            alpha=0.90, outline="#1C1C1C", outline_lw=0.35, subdiv=2, fog=0.30, style="cylinder"
         ))
         def cd_color(r, cc=cd_col):
             if 463 <= r <= 471:
@@ -75,7 +75,7 @@ def draw(fig):
     p_rB = proj(ch["B"][539]["ca"])
 
     draw_outlined_atom(ax, p_zip, 2.3, PAL["patch1"], zord=10.0)
-    ax.annotate("Patch 1 C2 zipper\nD466–S468 / Y467–Y467\n(minPAE 3.8 Å; KO → 28.7 Å)",
+    ax.annotate("Patch 1 C2 zipper\nD466–S468 / Y467–Y467\n" + r"(minPAE 3.8 Å; KO $\rightarrow$ 28.7 Å)",
                 xy=(p_zip[0], p_zip[1]), xytext=(p_zip[0], p_zip[1] + 25),
                 ha="center", va="bottom", fontsize=5.0, fontweight="bold", color=PAL["ink"],
                 arrowprops=dict(arrowstyle="-", lw=0.6, color=PAL["patch1"], shrinkB=3), zorder=11)
@@ -89,16 +89,18 @@ def draw(fig):
 
     draw_outlined_atom(ax, p_rA, 1.8, PAL["brugada"], zord=10.0)
     draw_outlined_atom(ax, p_rB, 1.8, PAL["brugada"], zord=10.0)
-    ax.text(p_rA[0] - 5, p_rA[1] + 11, "R539", fontsize=5.0, color=PAL["brugada"], fontweight="bold", ha="right")
-    ax.text(p_rB[0] + 5, p_rB[1] + 11, "R539", fontsize=5.0, color=PAL["brugada"], fontweight="bold", ha="left")
+    ax.text(p_rA[0] - 5, p_rA[1] + 12, "R539", fontsize=5.0, color=PAL["brugada"], fontweight="bold", ha="right",
+            bbox=dict(fc="white", ec="none", pad=0.3, alpha=0.85), zorder=11)
+    ax.text(p_rB[0] + 5, p_rB[1] + 14, "R539", fontsize=5.0, color=PAL["brugada"], fontweight="bold", ha="left",
+            bbox=dict(fc="white", ec="none", pad=0.3, alpha=0.85), zorder=11)
 
     pA_tm = proj(cA)
     pB_tm = proj(cB)
     y_bar = -38
     ax.annotate("", xy=(pB_tm[0], y_bar), xytext=(pA_tm[0], y_bar),
-                arrowprops=dict(arrowstyle="<->", lw=0.7, color=PAL["muted"]))
+                arrowprops=dict(arrowstyle="<->", lw=0.7, color=PAL["rule"]))
     ax.text(0.5 * (pA_tm[0] + pB_tm[0]), y_bar - 3.5, "TM midplane span ≈ 12.8 nm",
-            ha="center", va="top", fontsize=5.0, color=PAL["muted"])
+            ha="center", va="top", fontsize=5.0, color=PAL["ink"])
 
     ax.set_aspect("equal")
     ax.set_xlim(-92, 92)

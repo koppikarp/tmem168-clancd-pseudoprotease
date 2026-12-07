@@ -5,8 +5,8 @@ from style import PAL
 
 def _draw_bilayer(ax, y0, h, x0=0.04, x1=0.96):
     ax.add_patch(Rectangle((x0, y0), x1 - x0, h, facecolor=PAL["mem"], edgecolor="none", zorder=0))
-    ax.plot([x0, x1], [y0, y0], color=PAL["muted"], lw=0.6, ls="--", zorder=1)
-    ax.plot([x0, x1], [y0 + h, y0 + h], color=PAL["muted"], lw=0.6, ls="--", zorder=1)
+    ax.plot([x0, x1], [y0, y0], color=PAL["rule"], lw=0.6, ls="--", zorder=1)
+    ax.plot([x0, x1], [y0 + h, y0 + h], color=PAL["rule"], lw=0.6, ls="--", zorder=1)
 
 
 def draw(fig):
@@ -16,9 +16,9 @@ def draw(fig):
     y_top = 0.63
     h_mem = 0.16
     _draw_bilayer(ax, y_top, h_mem)
-    ax.text(0.04, 0.93, "UniProt (11-TM, ECO:0000255)", fontsize=5.6, fontweight="bold", color=PAL["muted"], ha="left")
-    ax.text(0.37, y_top + h_mem + 0.035, "Lumen (predicted)", fontsize=5.1, color=PAL["muted"], ha="center")
-    ax.text(0.95, y_top - 0.068, "Cytosol (predicted)", fontsize=5.1, color=PAL["muted"], ha="right")
+    ax.text(0.04, 0.93, "UniProt (11-TM, ECO:0000255)", fontsize=5.6, fontweight="bold", color=PAL["ink"], ha="left")
+    ax.text(0.37, y_top + h_mem + 0.035, "Lumen (predicted)", fontsize=5.1, color=PAL["ink"], ha="center")
+    ax.text(0.95, y_top - 0.068, "Cytosol (predicted)", fontsize=5.1, color=PAL["ink"], ha="right")
 
     xs_old = [0.08, 0.132, 0.184, 0.325, 0.377, 0.429, 0.481, 0.533, 0.585, 0.637]
     for x in xs_old:
@@ -26,24 +26,24 @@ def draw(fig):
                                     boxstyle="round,pad=0.004,rounding_size=0.009",
                                     facecolor=PAL["ctrl_lt"], edgecolor=PAL["ctrl"], lw=0.7, zorder=3))
     ax.plot([0.215, 0.325], [y_top - 0.028, y_top - 0.028], color=PAL["ctrl"], lw=0.8, ls=":")
-    ax.text(0.270, y_top - 0.070, "62-aa loop", fontsize=5.0, color=PAL["muted"], ha="center")
+    ax.text(0.270, y_top - 0.070, "62-aa loop", fontsize=5.0, color=PAL["ink"], ha="center")
     # Unannotated block + erroneous TM11
     ax.add_patch(FancyBboxPatch((0.685, y_top + h_mem + 0.025), 0.135, 0.088,
                                 boxstyle="round,pad=0.006,rounding_size=0.018",
-                                facecolor="white", edgecolor=PAL["ctrl"], lw=0.7, ls="--", zorder=3))
-    ax.text(0.752, y_top + h_mem + 0.069, "unannot.", fontsize=5.0, color=PAL["muted"], ha="center", va="center")
+                                facecolor="white", edgecolor=PAL["ink"], lw=0.7, ls="--", zorder=3))
+    ax.text(0.752, y_top + h_mem + 0.069, "unannot.", fontsize=5.0, color=PAL["ink"], ha="center", va="center")
     ax.add_patch(FancyBboxPatch((0.845, y_top - 0.012), 0.032, h_mem + 0.024,
                                 boxstyle="round,pad=0.004,rounding_size=0.009",
                                 facecolor=PAL["patch1_lt"], edgecolor=PAL["patch1"], lw=0.8, ls="--", zorder=3))
-    ax.text(0.861, y_top + h_mem * 0.5, "11", fontsize=5.0, color=PAL["patch1"], ha="center", va="center", fontweight="bold")
-    ax.text(0.905, y_top - 0.015, "C", fontsize=5.3, color=PAL["muted"], fontweight="bold")
+    ax.text(0.861, y_top + h_mem * 0.5, "11", fontsize=5.0, color=PAL["ink"], ha="center", va="center", fontweight="bold")
+    ax.text(0.905, y_top - 0.015, "C", fontsize=5.3, color=PAL["ink"], fontweight="bold")
 
     # BOTTOM ROW: Revised 12-TM N_in-C_in architecture
     y_bot = 0.15
     _draw_bilayer(ax, y_bot, h_mem)
     ax.text(0.04, 0.48, "Revised 12-TM (N_in–C_in)", fontsize=5.6, fontweight="bold", color=PAL["ink"], ha="left")
     ax.text(0.38, y_bot + h_mem + 0.045, "Cytosol / nucleoplasm", fontsize=5.1, color=PAL["ink"], ha="center", fontweight="bold")
-    ax.text(0.95, y_bot - 0.075, "ER / Golgi lumen", fontsize=5.1, color=PAL["muted"], ha="right")
+    ax.text(0.95, y_bot - 0.075, "ER / Golgi lumen", fontsize=5.1, color=PAL["ink"], ha="right")
 
     xs_new = [0.08, 0.128, 0.176, 0.224, 0.272, 0.320, 0.368, 0.416, 0.464, 0.512, 0.560, 0.608]
     for idx, x in enumerate(xs_new, 1):
@@ -85,7 +85,7 @@ def draw(fig):
     ax.text(0.911, y_bot + h_mem + 0.006, "+7", fontsize=5.0, color=PAL["patch1"], ha="center", va="center", fontweight="bold")
     ax.annotate("", xy=(0.855, y_bot + h_mem + 0.095), xytext=(0.911, y_bot + h_mem + 0.042),
                 arrowprops=dict(arrowstyle="->", lw=1.1, color=PAL["brugada"], connectionstyle="arc3,rad=0.25"))
-    ax.text(0.918, y_bot + h_mem + 0.125, "C-clasp\n→ R539", fontsize=5.0, color=PAL["brugada"], ha="center", fontweight="bold")
+    ax.text(0.918, y_bot + h_mem + 0.125, "C-clasp\n" + r"$\rightarrow$ R539", fontsize=5.0, color=PAL["brugada"], ha="center", fontweight="bold")
 
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)

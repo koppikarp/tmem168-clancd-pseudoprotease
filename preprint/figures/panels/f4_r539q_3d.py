@@ -43,7 +43,7 @@ def draw(fig):
         ss_override=["E"] * 11, fog=0.22, style="ribbon"
     ))
     prims.extend(build_cartoon_primitives(
-        wt, list(range(537, 547)), proj, lambda r: "#186C7E",
+        wt, list(range(537, 547)), proj, lambda r: PAL["clancd_dk"],
         strand_w=0.88, loop_w=0.40, alpha=0.92, outline="#1C1C1C", outline_lw=0.50,
         ss_override=["E"] * 10, fog=0.16, style="ribbon"
     ))
@@ -62,7 +62,7 @@ def draw(fig):
                 draw_outlined_stick(ax, proj(c1), proj(c2), col, lw=lw, zord=zord)
 
     # WT Arg539, Thr497, Thr688 sticks + R539Q Gln539 overlay
-    draw_sidechain(wt, 539, [("CA","CB"),("CB","CG"),("CG","CD"),("CD","NE"),("NE","CZ"),("CZ","NH1"),("CZ","NH2")], "#2C8AA0", lw=2.2, zord=8.2)
+    draw_sidechain(wt, 539, [("CA","CB"),("CB","CG"),("CG","CD"),("CD","NE"),("NE","CZ"),("CZ","NH1"),("CZ","NH2")], PAL["clancd"], lw=2.2, zord=8.2)
     draw_sidechain(wt, 497, [("CA","CB"),("CB","OG1")], PAL["clancd"], lw=1.9, zord=8.0)
     draw_sidechain(wt, 688, [("CA","C"),("C","O")], PAL["brugada"], lw=1.9, zord=8.0)
     draw_sidechain(rq, 539, [("CA","CB"),("CB","CG"),("CG","CD"),("CD","OE1"),("CD","NE2")], PAL["patch1"], lw=1.8, transform=xf, zord=8.6)
@@ -78,29 +78,29 @@ def draw(fig):
     ax.plot([nh2_wt[0], o_688[0]], [nh2_wt[1], o_688[1]], color=PAL["ink"], lw=1.1, ls="--", zorder=9.2)
     ax.plot([ne2_rq[0], o_688[0]], [ne2_rq[1], o_688[1]], color=PAL["brugada"], lw=1.15, ls=":", zorder=9.2)
 
-    for pt, col in [(ne_wt, "#186C7E"), (nh2_wt, "#186C7E"), (og1_497, PAL["clancd"]), (o_688, PAL["brugada"]), (ne2_rq, PAL["patch1"])]:
+    for pt, col in [(ne_wt, PAL["clancd_dk"]), (nh2_wt, PAL["clancd_dk"]), (og1_497, PAL["clancd"]), (o_688, PAL["brugada"]), (ne2_rq, PAL["patch1"])]:
         draw_outlined_atom(ax, pt, 0.45, col, zord=10.0)
 
     ax.annotate("T497 (β3)\n2.79 Å", xy=(og1_497[0], og1_497[1]), xytext=(og1_497[0] - 4.4, og1_497[1] + 2.4),
                 fontsize=5.1, ha="right", va="center", color=PAL["clancd"], fontweight="bold",
                 bbox=dict(fc="white", ec="none", pad=0.35, alpha=0.88),
-                arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["muted"]), zorder=11)
+                arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["rule"]), zorder=11)
     ax.annotate("T688.O (C-clasp)\nWT: 2.68 Å", xy=(o_688[0], o_688[1]), xytext=(o_688[0] + 2.2, o_688[1] + 3.0),
                 fontsize=5.1, ha="left", va="center", color=PAL["brugada"], fontweight="bold",
                 bbox=dict(fc="white", ec="none", pad=0.35, alpha=0.88),
-                arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["muted"]), zorder=11)
+                arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["rule"]), zorder=11)
     ax.annotate("Q539 (BrS)\n3.69 Å (severed)", xy=(ne2_rq[0], ne2_rq[1]), xytext=(ne2_rq[0] + 4.8, ne2_rq[1] - 4.8),
-                fontsize=5.1, ha="left", va="center", color=PAL["patch1"], fontweight="bold",
+                fontsize=5.1, ha="left", va="center", color=PAL["ink"], fontweight="bold",
                 bbox=dict(fc="white", ec="none", pad=0.45, alpha=0.90),
-                arrowprops=dict(arrowstyle="-", lw=0.55, color=PAL["patch1"]), zorder=11)
+                arrowprops=dict(arrowstyle="-", lw=0.65, color=PAL["patch1"]), zorder=11)
     p_ca539 = proj(wt[539]["ca"])
     ax.annotate("R539 (β4, 100%)", xy=(p_ca539[0], p_ca539[1]), xytext=(p_ca539[0] - 4.0, p_ca539[1] + 3.6),
-                fontsize=5.1, ha="right", va="center", color="#186C7E", fontweight="bold",
+                fontsize=5.1, ha="right", va="center", color=PAL["clancd_dk"], fontweight="bold",
                 bbox=dict(fc="white", ec="none", pad=0.35, alpha=0.88),
-                arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["muted"]), zorder=11)
+                arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["rule"]), zorder=11)
 
     ax.text(0.97, 0.94, "Clan CD β3–β4–C-clasp inset", transform=ax.transAxes,
-            ha="right", va="top", fontsize=5.0, color=PAL["muted"])
+            ha="right", va="top", fontsize=5.0, color=PAL["ink"])
 
     ax.set_aspect("equal")
     ax.set_xlim(-13.2, 16.0)
