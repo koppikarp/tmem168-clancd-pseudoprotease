@@ -46,21 +46,35 @@ cp "${INP_DIR}/00_min.in" "${INP_DIR}/00b_min_unrest.in" "${INP_DIR}/01_heat.in"
 # Stage 0a: Restrained minimization (CPU double precision avoids SPFP clash overflow)
 pmemd -O -i 00_min.in -o min1.out -p solv.prmtop -c solv.inpcrd -r min1.rst7 -ref solv.inpcrd
 
-# Stage 0b: Unrestrained side-chain/solvent relaxation (CA 420 & 678 tethers only)
-pmemd -O -i 00b_min_unrest.in -o min2.out -p solv.prmtop -c min1.rst7 -r min2.rst7 -ref solv.inpcrd
+# Stage 0b: Unrestrained side-chain/solvent relaxation
+pmemd -O -i 00b_min_unrest.in -o min2.out -p solv.prmtop -c min1.rst7 -r min2.rst7
 
 # Stage 1: Heating (200 ps NVT, 0 K -> 310 K)
-pmemd.cuda -O -i 01_heat.in -o heat.out -p solv.prmtop -c min2.rst7 -r heat.rst7 -x heat.nc -ref solv.inpcrd
+pmemd.cuda -O -i 01_heat.in -o heat.out -p solv.prmtop -c min2.rst7 -r heat.rst7 -x heat.nc -ref min2.rst7
 
 # Stage 2a: Density equilibration (500 ps NPT, 310 K, 1 bar)
-pmemd.cuda -O -i 02a_equil_density.in -o equil_dens.out -p solv.prmtop -c heat.rst7 -r equil_dens.rst7 -x equil_dens.nc -ref solv.inpcrd
+pmemd.cuda -O -i 02a_equil_density.in -o equil_dens.out -p solv.prmtop -c heat.rst7 -r equil_dens.rst7 -x equil_dens.nc -ref heat.rst7
 
-# Stage 2b: Production-restraint equilibration (2.0 ns NPT, 310 K, 1 bar)
-pmemd.cuda -O -i 02_equil.in -o equil.out -p solv.prmtop -c equil_dens.rst7 -r equil.rst7 -x equil.nc -ref solv.inpcrd
+# Stage 2b: Unrestrained equilibration (2.0 ns NPT, 310 K, 1 bar)
+pmemd.cuda -O -i 02_equil.in -o equil.out -p solv.prmtop -c equil_dens.rst7 -r equil.rst7 -x equil.nc
 
-# Stage 3: Production (250 ns NPT, 310 K, 1 bar -> 5000 frames @ 50 ps/frame)
-pmemd.cuda -O -i 03_prod.in -o prod.out -p solv.prmtop -c equil.rst7 -r prod.rst7 -x prod.nc -ref solv.inpcrd
+# Post-equilibration sanity check (imaged against min2.rst7)
+cpptraj -p solv.prmtop <<'EOF' > equil_sanity.log
+trajin equil.rst7
+reference min2.rst7
+autoimage
+rms core :1-219@CA,C,N reference out equil_sanity_core.dat
+rms clasp :220-239@CA,C,N reference nofit out equil_sanity_clasp.dat
+distance d539_688 :120@CA :230@CA out equil_sanity_d539_688.dat
+run
+quit
+EOF
+echo "=== Post-equilibration sanity check (${VAR} rep${REP}) ==="
+cat equil_sanity_core.dat equil_sanity_clasp.dat equil_sanity_d539_688.dat
+
+# Stage 3: Unrestrained production (250 ns NPT, 310 K, 1 bar -> 5000 frames @ 50 ps/frame)
+pmemd.cuda -O -i 03_prod.in -o prod.out -p solv.prmtop -c equil.rst7 -r prod.rst7 -x prod.nc
 
 # Copy production trajectory, checkpoints, and logs back to /data
-cp min1.out min2.out heat.out equil_dens.out equil.out prod.out prod.rst7 prod.nc "$OUT_DIR/"
+cp min1.out min2.out heat.out equil_dens.out equil.out equil_sanity.log prod.out prod.rst7 prod.nc "$OUT_DIR/"
 echo "=== Completed ${VAR} rep${REP} -> ${OUT_DIR} ==="

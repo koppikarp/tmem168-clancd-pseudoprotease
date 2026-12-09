@@ -12,3 +12,5 @@ __pycache__/
 .fignimble/
 /tmp/
 preprint/figures/rendered/*.png
+*.tar
+*.tar.gz

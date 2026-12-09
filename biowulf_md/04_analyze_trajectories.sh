@@ -122,6 +122,7 @@ python3 "${BASE_DIR}/aggregate_amber_results.py" --root "${BASE_DIR}"
 # Package compact results (no multi-GB .nc trajectories) to return for manuscript update
 tar -czf "${BASE_DIR}/tmem168_biowulf_md_results.tar.gz" \
   --exclude="*.nc" --exclude="*.rst7" --exclude="_MMPBSA_*" \
+  --exclude="reference.frc" --exclude="hbond_clasp_series.dat" \
   -C "${BASE_DIR}" results/
 
 echo "=== Analysis complete ==="

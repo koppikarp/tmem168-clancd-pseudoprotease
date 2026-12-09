@@ -1,7 +1,7 @@
-Minimization stage 2: relax side chains and solvent (membrane-interface CA tethers only)
+Minimization stage 2: unrestrained relaxation of side chains and solvent
 &cntrl
   imin=1, maxcyc=2500, ncyc=1000,
   ntb=1, cut=10.0,
-  ntr=1, restraint_wt=1.0, restraintmask=':1,220@CA',
+  ntr=0,
   ntpr=500, ntxo=2
 /
