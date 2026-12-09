@@ -32,8 +32,13 @@ INP_DIR="${BASE_DIR}/inputs"
 OUT_DIR="${BASE_DIR}/runs/${VAR}/rep${REP}"
 mkdir -p "$OUT_DIR"
 
-WORK_DIR="/lscratch/${SLURM_JOB_ID}"
-mkdir -p "$WORK_DIR"
+if [[ -n "${SLURM_JOB_ID:-}" && -d "/lscratch/${SLURM_JOB_ID}" && -w "/lscratch/${SLURM_JOB_ID}" ]]; then
+  WORK_DIR="/lscratch/${SLURM_JOB_ID}"
+else
+  echo "WARNING: /lscratch/${SLURM_JOB_ID:-unset} unavailable on $(hostname); falling back to ${OUT_DIR}/work"
+  WORK_DIR="${OUT_DIR}/work"
+  mkdir -p "$WORK_DIR"
+fi
 cd "$WORK_DIR"
 
 echo "=== Task ${SLURM_ARRAY_TASK_ID}: ${VAR} rep${REP} on $(hostname) (GPU=${CUDA_VISIBLE_DEVICES}) ==="
@@ -77,4 +82,8 @@ pmemd.cuda -O -i 03_prod.in -o prod.out -p solv.prmtop -c equil.rst7 -r prod.rst
 
 # Copy production trajectory, checkpoints, and logs back to /data
 cp min1.out min2.out heat.out equil_dens.out equil.out equil_sanity.log prod.out prod.rst7 prod.nc "$OUT_DIR/"
+if [[ "$WORK_DIR" == "${OUT_DIR}/work" ]]; then
+  cd "$OUT_DIR"
+  rm -rf "${OUT_DIR}/work"
+fi
 echo "=== Completed ${VAR} rep${REP} -> ${OUT_DIR} ==="
