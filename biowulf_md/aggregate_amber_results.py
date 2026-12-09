@@ -127,7 +127,14 @@ def analyze_replicate(ana_dir: Path, var: str, rep: int):
     rmsd_clasp = read_col2(ana_dir / "rmsd_clasp.dat")
     clasp_eq = rmsd_clasp[eq_idx:] if len(rmsd_clasp) > eq_idx else rmsd_clasp
 
-    sasa_res = parse_pocket_sasa(ana_dir / "sasa_per_res.dat", eq_start_idx=eq_idx)
+    pocket_sasa_file = ana_dir / "sasa_pocket.dat"
+    if pocket_sasa_file.exists():
+        sasa_vals = read_col2(pocket_sasa_file)
+        sasa_eq = sasa_vals[eq_idx:] if len(sasa_vals) > eq_idx else sasa_vals
+        sasa_m, sasa_s = mean_sd(sasa_eq)
+        sasa_res = (round(sasa_m, 2), round(sasa_s, 2))
+    else:
+        sasa_res = parse_pocket_sasa(ana_dir / "sasa_per_res.dat", eq_start_idx=eq_idx)
     dg_mean, dg_sd = parse_mmpbsa(
         ana_dir / "mmpbsa_FINAL_RESULTS.dat",
         ana_dir / "mmpbsa_per_frame.csv",

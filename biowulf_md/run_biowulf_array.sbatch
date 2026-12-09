@@ -43,11 +43,11 @@ cp "${SYS_DIR}/solv.prmtop" "${SYS_DIR}/solv.inpcrd" .
 cp "${INP_DIR}/00_min.in" "${INP_DIR}/00b_min_unrest.in" "${INP_DIR}/01_heat.in" \
    "${INP_DIR}/02a_equil_density.in" "${INP_DIR}/02_equil.in" "${INP_DIR}/03_prod.in" .
 
-# Stage 0a: Restrained minimization
-pmemd.cuda -O -i 00_min.in -o min1.out -p solv.prmtop -c solv.inpcrd -r min1.rst7 -ref solv.inpcrd
+# Stage 0a: Restrained minimization (CPU double precision avoids SPFP clash overflow)
+pmemd -O -i 00_min.in -o min1.out -p solv.prmtop -c solv.inpcrd -r min1.rst7 -ref solv.inpcrd
 
 # Stage 0b: Unrestrained side-chain/solvent relaxation (CA 420 & 678 tethers only)
-pmemd.cuda -O -i 00b_min_unrest.in -o min2.out -p solv.prmtop -c min1.rst7 -r min2.rst7 -ref solv.inpcrd
+pmemd -O -i 00b_min_unrest.in -o min2.out -p solv.prmtop -c min1.rst7 -r min2.rst7 -ref solv.inpcrd
 
 # Stage 1: Heating (200 ps NVT, 0 K -> 310 K)
 pmemd.cuda -O -i 01_heat.in -o heat.out -p solv.prmtop -c min2.rst7 -r heat.rst7 -x heat.nc -ref solv.inpcrd

@@ -7,7 +7,7 @@ module load amber/26 2>/dev/null || module load amber
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$BASE_DIR"
 
-NCPU="${SLURM_CPUS_PER_TASK:-16}"
+NCPU="${SLURM_NTASKS:-16}"
 
 for VAR in WT R539Q P582L T497M; do
   SYS_DIR="${BASE_DIR}/systems/${VAR}"
@@ -78,8 +78,9 @@ EOF
 
     cat >> "$CPPTRAJ_IN" <<EOF
 
-# 4. Full-complex LCPO SASA + per-residue SASA (for exact Arg539-beta3-C-clasp pocket)
-surf sasa_all :1-239 out ${ANA_DIR}/sasa_total.dat resout ${ANA_DIR}/sasa_per_res.dat
+# 4. Full-complex and Arg539-beta3-C-clasp pocket LCPO SASA (neighbor list over full complex)
+surf sasa_all :1-239 out ${ANA_DIR}/sasa_total.dat
+surf sasa_pocket :76-80,114,118-122,143-146,203,206,228-236 out ${ANA_DIR}/sasa_pocket.dat
 
 # 5. Inter-chain H-bonds between Clan CD (:1-219) and C-clasp (:220-239)
 hbond hb_clasp :1-239 dist 3.5 angle 135 nointramol avgout ${ANA_DIR}/hbond_clasp_avg.dat series uuseries ${ANA_DIR}/hbond_clasp_series.dat

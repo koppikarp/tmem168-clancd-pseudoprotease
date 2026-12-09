@@ -1,7 +1,8 @@
 #!/bin/bash
 #SBATCH --job-name=tmem168_ana
 #SBATCH --partition=norm
-#SBATCH --cpus-per-task=16
+#SBATCH --ntasks=16
+#SBATCH --ntasks-per-core=1
 #SBATCH --mem=32g
 #SBATCH --time=06:00:00
 #SBATCH --output=logs/ana_%j.out
