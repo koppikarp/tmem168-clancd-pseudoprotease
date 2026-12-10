@@ -1,7 +1,7 @@
 \documentclass[10pt,letterpaper]{article}
 
 % ============================================================================
-% Supplementary Information — Unified Helvetica + Menlo Typography
+% Supplementary Information: Unified Helvetica + Menlo Typography
 % ============================================================================
 \usepackage[letterpaper,left=0.65in,right=0.65in,top=0.72in,bottom=0.72in,headheight=19pt]{geometry}
 \usepackage{fontspec}
@@ -152,8 +152,8 @@ Repository, Biowulf MD scripts, and raw datasets: \url{https://github.com/koppik
 \toprule
 \textbf{\gene{TMEM168} Model} & \textbf{Reference Structure} & \textbf{17-res RMSD ({\AA})} & \textbf{H505 ({\AA})} & \textbf{D545 ({\AA})} & \textbf{S546 ({\AA})} & \textbf{E547 $\rightarrow$ Cat.\ Cys ({\AA})} \\
 \midrule
-ESMFold (418--697, zero MSA) & Legumain \texttt{4AWB\_A} (crystal) & 0.75 & 1.62 & 0.79 & 0.65 & 0.94 \\
-ESMFold (418--697, zero MSA) & Human \gene{PIGK} (\texttt{Q92643}) & 0.68 & 1.72 & 0.61 & 0.45 & 0.40 \\
+ESMFold (418--697, zero MSA) & Legumain \texttt{4AWB\_A} (crystal) & 0.75 & 1.62 & 0.79 & 0.76 & 0.94 \\
+ESMFold (418--697, zero MSA) & Human \gene{PIGK} (\texttt{Q92643}) & 0.60 & 1.52 & 0.38 & 0.50 & 0.40 \\
 AF2-DB WT (\texttt{Q9H0V1}) & Human \gene{PIGK} (\texttt{Q92643}) & 0.61 & 1.64 & 0.52 & 0.50 & 0.49 \\
 AF3 WT (model 0) & Human \gene{PIGK} (\texttt{Q92643}) & 0.67 & 1.71 & 0.62 & 0.46 & 0.41 \\
 AF2-DB WT (\texttt{Q9H0V1}) & Legumain \texttt{4AWB\_A} (crystal) & 0.83 & 1.98 & 0.98 & 0.86 & 1.09 \\
@@ -348,6 +348,10 @@ Among all 88 distinct missense variants extracted from 123 ClinVar records for \
 
 \vspace{4pt}
 \noindent\textbf{5. Convergence, flanking H-bonds, and per-residue RMSF in the 3.0\,$\mu$s Biowulf MD ensemble.}
-Mean core C$\alpha$ RMSD and \texttt{539--Thr688.O} distances agreed closely between the 50--150\,ns and 150--250\,ns halves across all 12 trajectories (e.g., WT rep1--3 \texttt{539--Thr688.O}: $3.35/2.97/2.95$\,{\AA} vs.\ $3.30/3.02/2.86$\,{\AA}; \texttt{p.Arg539Gln} rep1--3: $4.77/3.86/5.17$\,{\AA} vs.\ $4.33/3.75/5.58$\,{\AA}). Across all variants, constitutive distal C-clasp contacts remained 82--99\% occupied across residues 683--697 (\texttt{Gln567--Val695}, \texttt{Tyr616--Pro683}, \texttt{Ala614--Ser697}, \texttt{Asn596--Lys693}, and \texttt{Trp605--Ser697}), keeping the 20-residue C-clasp tethered on the 250\,ns timescale and leaving ensemble 20-residue MM/GBSA indistinguishable from WT ($-88.2 \pm 13.5$ vs.\ $-85.9 \pm 7.5$\,kcal/mol), aided in \texttt{p.Arg539Gln} rep1 by a compensatory \texttt{Tyr625.OH--Thr688.O} contact (20.8\% strict occupancy) and tighter van der Waals packing ($-129.32$\,kcal/mol). Top mean C$\alpha$ RMSF increases in \texttt{p.Arg539Gln} over WT occurred across loops 573--576 ($+0.90$ to $+1.60$\,{\AA}), 625--627 ($+0.97$ to $+1.23$\,{\AA}), and residue 601 ($+1.04$\,{\AA}). Under strict geometric H-bond criteria ($\le 3.5$\,{\AA}, $\ge 135^\circ$) in \texttt{CPPTRAJ}, summed \texttt{539--Thr688.O} donor occupancies were 54.8--105.4\% in WT, 74.3--100.8\% in \texttt{p.Pro582Leu}, 41.7--65.8\% in \texttt{p.Thr497Met}, and 10.5--53.6\% in \texttt{p.Arg539Gln}.
+Mean core C$\alpha$ RMSD and \texttt{539--Thr688.O} distances agreed closely between the 50--150\,ns and 150--250\,ns halves across all 12 trajectories (e.g., WT rep1--3 \texttt{539--Thr688.O}: $3.35/2.97/2.95$\,{\AA} vs.\ $3.30/3.02/2.86$\,{\AA}; \texttt{p.Arg539Gln} rep1--3: $4.77/3.86/5.17$\,{\AA} vs.\ $4.33/3.75/5.58$\,{\AA}). Across all variants, constitutive distal C-clasp contacts remained 82--99\% occupied across residues 683--697 (\texttt{Gln567--Val695}, \texttt{Tyr616--Pro683}, \texttt{Ala614--Ser697}, \texttt{Asn596--Lys693}, and \texttt{Trp605--Ser697}), keeping the 20-residue C-clasp tethered on the 250\,ns timescale and leaving ensemble 20-residue MM/GBSA indistinguishable from WT ($-88.2 \pm 13.5$ vs.\ $-85.9 \pm 7.5$\,kcal/mol), aided in \texttt{p.Arg539Gln} rep1 by a compensatory \texttt{Tyr625.OH--Thr688.O} contact (20.8\% strict occupancy) and tighter van der Waals packing ($-129.32$\,kcal/mol). Top mean C$\alpha$ RMSF increases in \texttt{p.Arg539Gln} over WT occurred across loops 573--576 ($+0.90$ to $+1.60$\,{\AA}), 625--627 ($+0.97$ to $+1.23$\,{\AA}), and residue 601 ($+1.04$\,{\AA}). Under strict geometric H-bond criteria ($\le 3.5$\,{\AA}, $\ge 135^\circ$) in \texttt{CPPTRAJ}, summed \texttt{539--Thr688.O} donor occupancies were 54.8--105.4\% in WT, 74.3--100.8\% in \texttt{p.Pro582Leu}, 41.7--65.8\% in \texttt{p.Thr497Met}, and 10.5--53.6\% in \texttt{p.Arg539Gln}. Across pooled 50--250\,ns frames, \texttt{539--Thr688.O} exceeded $3.5$\,{\AA} in $8,603/12,000$ frames (71.7\%) for \texttt{p.Arg539Gln}, compared with $1,520/12,000$ (12.7\%) in WT and $985/12,000$ (8.2\%) in \texttt{p.Pro582Leu}.
+
+\vspace{4pt}
+\noindent\textbf{6. Reference accessions, software parameters, and construct boundaries.}
+Human \gene{TMEM168} maps to UniProt \texttt{Q9H0V1} and Ensembl \texttt{ENSG00000146802} (GRCh38), and \spname{Xenopus tropicalis} \gene{TMEM168} and \gene{FAM174A} correspond to \texttt{F7CUB1} and \texttt{A0JPB5}. Trimmed human \gene{TMEM168} (residues 1--415) was paired with \gene{FAM174A} (113--158) in Job 28, and trimmed \spname{Xenopus} \gene{TMEM168} (1--417) was paired with \gene{FAM174A} (70--115) in Job 29. Sequence alignment used MAFFT v7 (\texttt{-{}-retree 2}) across regions 36--400 and 430--694; interactome curation queried EBI IntAct (\texttt{PSICQUIC MITAB}) and PubMed ($n = 6$ articles); AlphaFold 3 jobs set \texttt{useStructureTemplate = true}; GTEx v8 co-expression used median TPM across 54 tissues on $\log_2(1 + \text{TPM})$. Implicit-solvent OpenMM 8.6.1 calculations used \texttt{amber14-all.xml} prepared via PDBFixer 1.12 at pH 7.4 on chain A (420--638) plus chain B (678--697). Explicit-solvent Biowulf AMBER 26 trajectories used truncated-octahedron \texttt{TIP3P} boxes ($12.0$\,{\AA} buffer, $\sim 54,000$ atoms) with \texttt{igb=8} MM/GBSA evaluated over 500 evenly spaced snapshots across the 4,000 equilibrated frames (50--250\,ns) per replicate.
 
 \end{document}
