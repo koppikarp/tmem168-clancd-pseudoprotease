@@ -14,3 +14,6 @@ __pycache__/
 preprint/figures/rendered/*.png
 *.tar
 *.tar.gz
+twitter/
+preprint/figures/make_twitter_gif.py
+preprint/figures/make_twitter_figures.py
