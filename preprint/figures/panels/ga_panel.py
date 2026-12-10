@@ -171,8 +171,8 @@ def draw(fig):
 
     # Three crisp white bordered nodes connected vertically (zero gray boxes!)
     nodes = [
-        (0.84, "Brugada p.Arg539Gln (100% conserved)", "Severs cytosolic R539–T688 C-clasp\n" + r"(2.68 $\rightarrow$ 3.69 Å across 5/5 AF3 models)", PAL["brugada"]),
-        (0.49, "Cytosolic Clan CD destabilization", "Direct compartment match with\ncytosolic αB-crystallin (CRYAB)", PAL["clancd"]),
+        (0.84, "Brugada p.Arg539Gln (100% conserved)", "Severs cytosolic R539–T688 C-clasp\n" + r"(3.0 $\mu$s MD: 87% $\rightarrow$ 28% H-bond)", PAL["brugada"]),
+        (0.49, "Cytosolic Clan CD destabilization", "Core drift (+1.07 Å) in cytosol;\nmatches cytosolic CRYAB compartment", PAL["clancd"]),
         (0.15, "Nav1.5 (SCN5A) loss of surface expression", r"CRYAB sequestration $\rightarrow$ Nedd4-2" + "\nubiquitination (PMID: 34086898)", PAL["ink"]),
     ]
     for yc, head, sub, ec in nodes:

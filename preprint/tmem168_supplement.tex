@@ -260,25 +260,25 @@ Patch 1 \texttt{Y467A} & Interface mutant & $-73.20$ & $+8.64$ & 810.3 & --- & -
 \end{tabular}}
 
 \vspace{8pt}
-\noindent{\textbf{Table S5b.} Complete per-replicate summary of the 12 explicit-solvent NPT MD trajectories (\texttt{TIP3P-FB}, 150\,mM NaCl, 310\,K, 1\,bar; 40\,ps equilibration + 200\,ps production = 40 frames per replicate). Replicate-level one-sided Mann--Whitney comparing \texttt{p.Arg539Gln} ($n=3$) against WT + \texttt{p.Pro582Leu} ($n=6$) gives $P = 0.0119$; pooled frame-level Mann--Whitney gives $P = 2.0 \times 10^{-21}$ vs.\ WT, $2.8 \times 10^{-21}$ vs.\ \texttt{p.Pro582Leu}, and $1.7 \times 10^{-10}$ vs.\ \texttt{p.Thr497Met} (broken-frame Fisher $P = 1.9 \times 10^{-17}$).\par}
+\noindent{\textbf{Table S5b.} Complete per-replicate summary of the 12 unrestrained AMBER 26 explicit-solvent NPT MD trajectories (\texttt{ff14SB} + \texttt{TIP3P}, 150\,mM NaCl, 310\,K, 1\,bar; 250\,ns production = 5,000 frames per replicate; converged 50--250\,ns window = 4,000 frames per replicate for structural metrics and 500 frames per replicate for \texttt{igb=8} MM/GBSA). Atom counts: WT $54,071$; \texttt{p.Pro582Leu} $54,160$; \texttt{p.Thr497Met} $54,092$; \texttt{p.Arg539Gln} $53,964$. Replicate-level two-sided Welch $t$-tests comparing \texttt{p.Arg539Gln} ($n=3$) against WT ($n=3$) give $P = 0.020$ for \texttt{539--T688} H-bond occupancy and $P = 0.0048$ for core C$\alpha$ RMSD; exact two-sided Mann--Whitney comparing \texttt{p.Arg539Gln} ($n=3$) against WT + \texttt{p.Pro582Leu} ($n=6$) gives $P = 0.024$ for both metrics (vs.\ all 9 other runs: $P = 0.0091$).\par}
 \vspace{4pt}
-{\scriptsize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.12}
-\begin{tabular}{@{}lrrrrrrrr@{}}
+{\scriptsize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
 \toprule
-\textbf{Variant} & \textbf{Seed} & \textbf{Atoms} & \textbf{539--T688 ({\AA})} & \textbf{H-bond 688 (\%)} & \textbf{H-bond 497 (\%)} & \textbf{Clasp RMSD ({\AA})} & \textbf{Pocket SASA ({\AA}$^2$)} & \textbf{MM/GBSA (kcal/mol)} \\
+\textbf{Variant} & \textbf{Rep} & \textbf{539--T688 ({\AA})} & \textbf{HB 688 (\%)} & \textbf{HB 497 (\%)} & \textbf{Core RMSD ({\AA})} & \textbf{Clasp RMSD ({\AA})} & \textbf{Pocket SASA ({\AA}$^2$)} & \textbf{MM/GBSA (kcal/mol)} \\
 \midrule
-WT & 101 & 38,249 & $2.84 \pm 0.12$ & 100.0 & 100.0 & 0.88 & 323.9 & $-96.61 \pm 6.39$ \\
-WT & 202 & 37,532 & $2.83 \pm 0.10$ & 100.0 & 100.0 & 1.05 & 372.2 & $-93.66 \pm 5.95$ \\
-WT & 303 & 37,745 & $2.94 \pm 0.22$ & 100.0 & 100.0 & 0.89 & 335.7 & $-90.30 \pm 3.48$ \\
-\texttt{p.Pro582Leu} & 101 & 37,885 & $2.92 \pm 0.18$ & 100.0 & 100.0 & 1.04 & 266.3 & $-91.07 \pm 5.78$ \\
-\texttt{p.Pro582Leu} & 202 & 37,756 & $2.85 \pm 0.12$ & 100.0 & 100.0 & 0.88 & 319.3 & $-93.36 \pm 4.60$ \\
-\texttt{p.Pro582Leu} & 303 & 37,474 & $2.85 \pm 0.16$ & 100.0 & 100.0 & 0.93 & 333.0 & $-92.22 \pm 3.61$ \\
-\texttt{p.Thr497Met} & 101 & 37,679 & $2.90 \pm 0.18$ & 97.5 & 7.5 & 0.86 & 347.2 & $-92.22 \pm 4.23$ \\
-\texttt{p.Thr497Met} & 202 & 37,236 & $3.51 \pm 0.58$ & 47.5 & 12.5 & 0.98 & 301.4 & $-85.95 \pm 3.79$ \\
-\texttt{p.Thr497Met} & 303 & 37,913 & $2.88 \pm 0.15$ & 100.0 & 57.5 & 0.81 & 355.0 & $-90.07 \pm 3.65$ \\
-\texttt{p.Arg539Gln} & 101 & 37,374 & $4.70 \pm 0.96$ & 20.0 & 55.0 & 1.01 & 347.0 & $-88.30 \pm 3.94$ \\
-\texttt{p.Arg539Gln} & 202 & 37,451 & $3.64 \pm 0.89$ & 60.0 & 100.0 & 0.95 & 279.0 & $-94.02 \pm 3.98$ \\
-\texttt{p.Arg539Gln} & 303 & 37,526 & $2.97 \pm 0.14$ & 100.0 & 100.0 & 1.09 & 307.9 & $-93.31 \pm 4.60$ \\
+WT & 1 & $3.33 \pm 0.66$ & 71.3 & 85.5 & 2.49 & 1.59 & 579.0 & $-83.11 \pm 7.15$ \\
+WT & 2 & $3.00 \pm 0.65$ & 93.9 & 98.0 & 2.16 & 1.12 & 591.6 & $-80.20 \pm 7.17$ \\
+WT & 3 & $2.90 \pm 0.29$ & 96.8 & 98.0 & 2.35 & 1.14 & 599.0 & $-94.45 \pm 10.20$ \\
+\texttt{p.Pro582Leu} & 1 & $2.97 \pm 0.47$ & 93.2 & 97.1 & 1.87 & 1.00 & 588.7 & $-84.79 \pm 8.44$ \\
+\texttt{p.Pro582Leu} & 2 & $3.02 \pm 0.49$ & 90.6 & 98.2 & 2.42 & 1.13 & 668.4 & $-80.39 \pm 8.52$ \\
+\texttt{p.Pro582Leu} & 3 & $3.04 \pm 0.65$ & 91.6 & 94.4 & 2.68 & 1.09 & 562.7 & $-83.03 \pm 6.52$ \\
+\texttt{p.Thr497Met} & 1 & $3.17 \pm 0.50$ & 78.8 & 1.4 & 2.45 & 1.04 & 582.0 & $-87.64 \pm 9.55$ \\
+\texttt{p.Thr497Met} & 2 & $3.20 \pm 0.62$ & 78.8 & 2.0 & 2.44 & 1.05 & 559.6 & $-82.86 \pm 7.95$ \\
+\texttt{p.Thr497Met} & 3 & $3.47 \pm 0.71$ & 62.5 & 1.7 & 2.44 & 1.18 & 523.1 & $-85.37 \pm 8.66$ \\
+\texttt{p.Arg539Gln} & 1 & $4.55 \pm 1.23$ & 26.2 & 66.3 & 3.68 & 1.30 & 659.8 & $-103.82 \pm 9.89$ \\
+\texttt{p.Arg539Gln} & 2 & $3.80 \pm 0.90$ & 50.3 & 93.7 & 3.31 & 1.33 & 581.7 & $-79.81 \pm 7.49$ \\
+\texttt{p.Arg539Gln} & 3 & $5.38 \pm 1.28$ & 8.4 & 66.8 & 3.23 & 1.59 & 695.5 & $-80.97 \pm 7.57$ \\
 \bottomrule
 \end{tabular}}
 
@@ -345,5 +345,9 @@ Superposing trimmed human (Job 28) and \spname{Xenopus tropicalis} (Job 29) \gen
 
 \noindent\textbf{4. ClinVar prioritization metadata.}
 Among all 88 distinct missense variants extracted from 123 ClinVar records for \gene{TMEM168}, \texttt{p.Gly504Arg} (\texttt{CV:4332501}) was co-submitted in ClinVar batch \texttt{SCV006682959--962} alongside familial Brugada \texttt{p.Arg539Gln} (\texttt{CV:4332499}). All six prioritized VUSs (\texttt{p.Gly504Arg}, \texttt{p.Glu393Lys}, \texttt{p.Ser503Gly}, \texttt{p.Asp576Val}, \texttt{p.His628Tyr}, and \texttt{p.His505Asn}) have $\text{AC} = 0$ in gnomAD v4 and unspecified clinical traits in ClinVar.
+
+\vspace{4pt}
+\noindent\textbf{5. Convergence, flanking H-bonds, and per-residue RMSF in the 3.0\,$\mu$s Biowulf MD ensemble.}
+Mean core C$\alpha$ RMSD and \texttt{539--Thr688.O} distances agreed closely between the 50--150\,ns and 150--250\,ns halves across all 12 trajectories (e.g., WT rep1--3 \texttt{539--Thr688.O}: $3.35/2.97/2.95$\,{\AA} vs.\ $3.30/3.02/2.86$\,{\AA}; \texttt{p.Arg539Gln} rep1--3: $4.77/3.86/5.17$\,{\AA} vs.\ $4.33/3.75/5.58$\,{\AA}). Across all variants, constitutive distal C-clasp contacts remained 82--99\% occupied across residues 683--697 (\texttt{Gln567--Val695}, \texttt{Tyr616--Pro683}, \texttt{Ala614--Ser697}, \texttt{Asn596--Lys693}, and \texttt{Trp605--Ser697}), keeping the 20-residue C-clasp tethered on the 250\,ns timescale and leaving ensemble 20-residue MM/GBSA indistinguishable from WT ($-88.2 \pm 13.5$ vs.\ $-85.9 \pm 7.5$\,kcal/mol), aided in \texttt{p.Arg539Gln} rep1 by a compensatory \texttt{Tyr625.OH--Thr688.O} contact (20.8\% strict occupancy) and tighter van der Waals packing ($-129.32$\,kcal/mol). Top mean C$\alpha$ RMSF increases in \texttt{p.Arg539Gln} over WT occurred across loops 573--576 ($+0.90$ to $+1.60$\,{\AA}), 625--627 ($+0.97$ to $+1.23$\,{\AA}), and residue 601 ($+1.04$\,{\AA}). Under strict geometric H-bond criteria ($\le 3.5$\,{\AA}, $\ge 135^\circ$) in \texttt{CPPTRAJ}, summed \texttt{539--Thr688.O} donor occupancies were 54.8--105.4\% in WT, 74.3--100.8\% in \texttt{p.Pro582Leu}, 41.7--65.8\% in \texttt{p.Thr497Met}, and 10.5--53.6\% in \texttt{p.Arg539Gln}.
 
 \end{document}
