@@ -79,5 +79,5 @@ def draw(fig):
     ax.tick_params(length=0)
     for sp in ax.spines.values():
         sp.set_visible(False)
-    ax.set_title("Residue conservation across 732 full-length metazoan TMEM168 orthologs (~650 Myr)",
+    ax.set_title("Conservation across 8 major clades (n = 719 of 732 orthologs; ~650 Myr)",
                  fontsize=6.5, fontweight="bold", pad=22)

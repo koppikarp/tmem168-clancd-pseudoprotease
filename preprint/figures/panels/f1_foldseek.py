@@ -31,4 +31,4 @@ def draw(fig):
     ax.set_xlim(0, 1.44)
     ax.set_xticks([0.0, 0.25, 0.5, 0.75, 1.0])
     ax.set_xlabel("Foldseek structural match probability", fontsize=6.2)
-    ax.set_title("Foldseek 3D homology (10–19% seq. id.)", fontsize=6.6, fontweight="bold", pad=4)
+    ax.set_title("Foldseek 3D homology (10.3–17.3% seq. id.)", fontsize=6.6, fontweight="bold", pad=4)

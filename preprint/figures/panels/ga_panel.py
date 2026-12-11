@@ -85,7 +85,7 @@ def draw(fig):
                  xytext=(-44, 58), ha="left", va="center", fontsize=5.0, fontweight="bold", color=PAL["clancd"],
                  bbox=dict(fc="white", ec="none", pad=0.4, alpha=0.88),
                  arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["clancd"]), zorder=11)
-    ax1.annotate("Patch 1\n(464–470)", xy=(p_p1[0], p_p1[1]), xytext=(34, 62),
+    ax1.annotate("Patch 1\n(464–471)", xy=(p_p1[0], p_p1[1]), xytext=(34, 62),
                  ha="left", va="center", fontsize=5.0, fontweight="bold", color=PAL["patch1"],
                  bbox=dict(fc="white", ec="none", pad=0.4, alpha=0.88),
                  arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["patch1"]), zorder=11)
@@ -152,7 +152,7 @@ def draw(fig):
                  xy=(pz[0], pz[1]), xytext=(0, 42), ha="center", va="bottom",
                  fontsize=5.0, fontweight="bold", color=PAL["ink"],
                  arrowprops=dict(arrowstyle="-", lw=0.55, color=PAL["patch1"]), zorder=11)
-    ax2.text(0, -39, "350-Myr FAM174A interface (RMSD 0.39 Å, ipTM 0.68)\n2:2 span ≈ 12.8 nm",
+    ax2.text(0, -39, "350-Myr FAM174A (RMSD 0.39 Å; ipTM 0.62 hum / 0.68 frog)\n2:2 TM midplane span ≈ 12.8 nm",
              ha="center", va="top", fontsize=5.0, color=PAL["fam174a"], fontweight="bold")
 
     ax2.set_aspect("equal")

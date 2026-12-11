@@ -50,7 +50,7 @@ def draw(fig):
     proj_p = lambda pt: (pt - origin) @ basis.T
 
     def tmem_col(r):
-        if 464 <= r <= 470:
+        if 464 <= r <= 471:
             return PAL["patch1"]
         if (497 <= r <= 505) or (539 <= r <= 547):
             return PAL["clancd_dk"]
@@ -88,7 +88,7 @@ def draw(fig):
         (proj_t(tmem[547]["ca"]), PAL["triad"], "E547 / PIGK C206\n(0.49 Å)", (6.8, 5.2), "left"),
         (proj_t(tmem[545]["ca"]), PAL["clancd_dk"], "D545", (6.8, -1.8), "left"),
         (proj_t(tmem[539]["ca"]), PAL["brugada"], "R539 + C-clasp", (-5.8, -4.5), "right"),
-        (proj_t(tmem[466]["ca"]), PAL["patch1"], "Patch 1\n(464–470)", (-7.0, -1.2), "right"),
+        (proj_t(tmem[466]["ca"]), PAL["patch1"], "Patch 1\n(464–471)", (-7.0, -1.2), "right"),
         (proj_t(tmem[423]["ca"]), PAL["ctrl"], "420–428 loop", (6.5, 1.8), "left"),
     ]
     for pt, col, txt, (dx, dy), ha in marks:
@@ -103,7 +103,7 @@ def draw(fig):
             zorder=11,
         )
 
-    ax.plot([], [], color=PAL["clancd"], lw=2.8, label="TMEM168 (430–635)")
+    ax.plot([], [], color=PAL["clancd"], lw=2.8, label="TMEM168 (418–635)")
     ax.plot([], [], color="#C78FB0", lw=2.4, label="Human PIGK")
     ax.plot([], [], color=PAL["brugada"], lw=2.8, label="C-clasp (681–695)")
     ax.legend(loc="upper left", frameon=False, fontsize=5.1, handlelength=1.1, borderpad=0.1, labelspacing=0.22)
