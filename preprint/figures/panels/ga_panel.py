@@ -148,7 +148,7 @@ def draw(fig):
 
     pz = proj2(mid_z)
     draw_outlined_atom(ax2, pz, 2.6, PAL["patch1"], zord=10.0)
-    ax2.annotate("Patch 1 C2 homodimer\nminPAE 3.2–3.8 Å | D466A/S468A KO",
+    ax2.annotate("Patch 1 C2 homodimer (hypothesis)\nminPAE 3.2–3.8 Å",
                  xy=(pz[0], pz[1]), xytext=(0, 42), ha="center", va="bottom",
                  fontsize=5.0, fontweight="bold", color=PAL["ink"],
                  arrowprops=dict(arrowstyle="-", lw=0.55, color=PAL["patch1"]), zorder=11)
@@ -171,8 +171,8 @@ def draw(fig):
 
     # Three crisp white bordered nodes connected vertically (zero gray boxes!)
     nodes = [
-        (0.84, "Brugada p.Arg539Gln (100% conserved)", "Severs cytosolic R539–T688 C-clasp\n" + r"(3.0 $\mu$s MD: 87% $\rightarrow$ 28% H-bond)", PAL["brugada"]),
-        (0.49, "Cytosolic Clan CD destabilization", "Core drift (+1.07 Å) in cytosol;\nmatches cytosolic CRYAB compartment", PAL["clancd"]),
+        (0.84, "Brugada-assoc. p.Arg539Gln (100%)", "Severs cytosolic R539–T688 C-clasp\n" + r"(3.0 $\mu$s MD: 87% $\rightarrow$ 28% H-bond)", PAL["brugada"]),
+        (0.49, "Cytosolic Clan CD destabilization", "Core drift (+1.07 Å) in cytosol;\ncytosolic destabilization hypothesis", PAL["clancd"]),
         (0.15, "Nav1.5 (SCN5A) loss of surface expression", r"CRYAB sequestration $\rightarrow$ Nedd4-2" + "\nubiquitination (PMID: 34086898)", PAL["ink"]),
     ]
     for yc, head, sub, ec in nodes:

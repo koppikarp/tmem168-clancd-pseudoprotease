@@ -75,7 +75,7 @@ def draw(fig):
     p_rB = proj(ch["B"][539]["ca"])
 
     draw_outlined_atom(ax, p_zip, 2.3, PAL["patch1"], zord=10.0)
-    ax.annotate("Patch 1 C2 zipper\nD466–S468 / Y467–Y467\n" + r"(minPAE 3.8 Å; KO $\rightarrow$ 28.7 Å)",
+    ax.annotate("Patch 1 C2 zipper\nD466–S468 / Y467–Y467\n(minPAE 3.8 Å)",
                 xy=(p_zip[0], p_zip[1]), xytext=(p_zip[0], p_zip[1] + 25),
                 ha="center", va="bottom", fontsize=5.0, fontweight="bold", color=PAL["ink"],
                 arrowprops=dict(arrowstyle="-", lw=0.6, color=PAL["patch1"], shrinkB=3), zorder=11)

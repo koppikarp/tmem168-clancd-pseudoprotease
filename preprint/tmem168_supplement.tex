@@ -73,7 +73,7 @@ Repository, Biowulf MD scripts, and raw datasets: \url{https://github.com/koppik
 \end{itemize}
 
 \section*{Supplementary Table S1: Complete 30-Job AlphaFold 3 Benchmark}
-\noindent{\footnotesize Five diffusion models were evaluated per job (150 models total; zero steric clashes $< 2.2$\,{\AA} across all 150 models).\par}
+\noindent{\footnotesize Five diffusion models were evaluated per job (150 models total; zero steric clashes $< 2.2$\,{\AA} across all 150 models). Note that \texttt{pTM$_0$} reports the global complex pTM (for isolated dimer Jobs 25 and 27, individual chain monomer pTMs are $0.52$ and $0.65$).\par}
 \vspace{4pt}
 {\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
 \begin{longtable}{@{}rlrrrrrr@{}}
@@ -229,7 +229,7 @@ Clan CD core (control) & 430--635 & $+4.79$ & $+5.56$ & 0.47 & 0.24 & 0.480 & 0.
 
 \newpage
 \section*{Supplementary Table S5: AMBER \texttt{ff14SB} Thermodynamics and Explicit-Solvent MD}
-\noindent{\textbf{Table S5a.} Single-trajectory MM/GBSA (\texttt{ff14SB} + \texttt{GBn2}) interface energetics (all $\Delta G_{\text{bind}}$ and $\Delta\Delta G$ values in kcal/mol) initialized from wild-type structures mutated in silico. The four strictly Clan CD gnomAD controls (\texttt{AC} = 171--368) average $\Delta\Delta G = +0.62 \pm 0.48$\,kcal/mol, and adding \texttt{p.Trp680Cys} gives $+0.60 \pm 0.42$\,kcal/mol.\par}
+\noindent{\textbf{Table S5a.} Single-trajectory static MM/GBSA (\texttt{ff14SB} + \texttt{GBn2}) values and Shrake--Rupley buried surface areas (BSA, {\AA}$^2$) initialized from wild-type structures. Because static L-BFGS minimizations lack conformational sampling and entropy, C-clasp $\Delta G/\Delta\Delta G$ values (kcal/mol) are superseded by the 3.0\,$\mu$s explicit-solvent MD ensemble in Table~S5b. For the transmembrane \gene{TMEM168}--\gene{FAM174A} complex, only geometric BSA is reported because aqueous \texttt{GBn2} is inappropriate for lipid-embedded helices.\par}
 \vspace{4pt}
 {\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
 \begin{tabular}{@{}llrrrrr@{}}
@@ -237,7 +237,7 @@ Clan CD core (control) & 430--635 & $+4.79$ & $+5.56$ & 0.47 & 0.24 & 0.480 & 0.
 \textbf{System / Variant} & \textbf{Category} & \textbf{$\Delta G_{\text{bind}}$} & \textbf{$\Delta\Delta G$} & \textbf{BSA ({\AA}$^2$)} & \textbf{539--T688 ({\AA})} & \textbf{539--497 ({\AA})} \\
 \midrule
 C-clasp WT & Wild-type & $-103.68$ & $+0.00$ & 844.1 & 2.83 & 2.80 \\
-C-clasp \texttt{p.Arg539Gln} & Familial BrS & $-98.72$ & $+4.96$ & 822.4 & 4.36 & 3.39 \\
+C-clasp \texttt{p.Arg539Gln} & BrS-associated & $-98.72$ & $+4.96$ & 822.4 & 4.36 & 3.39 \\
 C-clasp \texttt{p.Thr497Met} & gnomAD $\beta3$ ($\text{AC}=106$) & $-105.58$ & $-1.90$ & 861.7 & 2.81 & 3.22 \\
 C-clasp \texttt{p.Pro582Leu} & gnomAD Clan CD ($\text{AC}=368$) & $-102.87$ & $+0.81$ & 858.4 & 2.81 & 2.80 \\
 C-clasp \texttt{p.Thr550Ile} & gnomAD Clan CD ($\text{AC}=257$) & $-103.46$ & $+0.22$ & 843.0 & 2.84 & 2.78 \\
@@ -250,12 +250,11 @@ C-clasp \texttt{p.His505Asn} & ClinVar VUS & $-102.50$ & $+1.18$ & 848.7 & 2.83 
 C-clasp \texttt{p.Asp576Val} & ClinVar VUS & $-102.75$ & $+0.93$ & 842.4 & 2.79 & 2.83 \\
 C-clasp \texttt{p.His628Tyr} & ClinVar VUS & $-103.55$ & $+0.13$ & 837.1 & 2.82 & 2.78 \\
 \midrule
-Human \gene{TMEM168}--\gene{FAM174A} & Transmembrane complex & $-81.90$ & $+0.00$ & 839.6 & --- & --- \\
-Human \texttt{W98A} / \texttt{S132A} & Interface mutants & $-79.49$ / $-80.84$ & $+2.41$ / $+1.06$ & 831.0 / 862.3 & --- & --- \\
-\spname{Xenopus} \gene{TMEM168}--\gene{FAM174A} & 350-Myr ortholog & $-80.73$ & --- & 802.6 & --- & --- \\
-Patch 1 Homodimer WT & Predicted $C_2$ dimer & $-81.84$ & $+0.00$ & 817.0 & --- & --- \\
-Patch 1 \texttt{D466A/S468A} & Interface KO mutant & $-66.67$ & $+15.17$ & 825.4 & --- & --- \\
-Patch 1 \texttt{Y467A} & Interface mutant & $-73.20$ & $+8.64$ & 810.3 & --- & --- \\
+Human \gene{TMEM168}--\gene{FAM174A} & Transmembrane complex & --- & --- & 839.6 & --- & --- \\
+\spname{Xenopus} \gene{TMEM168}--\gene{FAM174A} & 350-Myr ortholog & --- & --- & 802.6 & --- & --- \\
+Patch 1 Homodimer WT & Soluble $C_2$ dimer hypothesis & $-81.84$ & $+0.00$ & 817.0 & --- & --- \\
+Patch 1 \texttt{D466A/S468A} & Soluble interface KO mutant & $-66.67$ & $+15.17$ & 825.4 & --- & --- \\
+Patch 1 \texttt{Y467A} & Soluble interface mutant & $-73.20$ & $+8.64$ & 810.3 & --- & --- \\
 \bottomrule
 \end{tabular}}
 
@@ -283,7 +282,7 @@ WT & 3 & $2.90 \pm 0.29$ & 96.8 & 98.0 & 2.35 & 1.14 & 599.0 & $-94.45 \pm 10.20
 \end{tabular}}
 
 \section*{Supplementary Table S6: Population Constraint and Variant Pathogenicity Scores}
-\noindent{\textbf{Table S6a.} Human gnomAD v4 \texttt{Mis/Syn} counts by 650-Myr conservation stratum (all variants: Cochran--Armitage $Z = -2.497$, $P = 0.0125$; CpG-free non-\texttt{C>T}/\texttt{G>A}: $Z = -2.625$, $P = 0.0087$) and 3D 10\,{\AA} spatial constraint across structural pockets (10,000 permutations).\par}
+\noindent{\textbf{Table S6a.} Human gnomAD v4 \texttt{Mis/Syn} counts by 650-Myr conservation stratum (all variants: Cochran--Armitage $Z = -2.497$, $P = 0.0125$; CpG-free non-\texttt{C>T}/\texttt{G>A}: $Z = -2.625$, $P = 0.0087$) and 3D 10\,{\AA} spatial constraint across 5 tested structural pockets (10,000 permutations; nominal \gene{FAM174A} cradle $P = 0.0267$, Bonferroni/BH corrected $P_{\text{adj}} = 0.134$).\par}
 \vspace{4pt}
 {\scriptsize\setlength{\tabcolsep}{4.2pt}\renewcommand{\arraystretch}{1.12}
 \begin{tabular}{@{}lrrrrrr@{}}
@@ -304,7 +303,7 @@ Pseudo-active pocket (\texttt{H505/D545/E547}) & 57 & 75 / 23 & 3.26 & --- & 24.
 \end{tabular}}
 
 \vspace{8pt}
-\noindent{\textbf{Table S6b.} Ensembl VEP non-AlphaFold pathogenicity scores (REVEL, CADD, SIFT, PolyPhen) alongside AlphaMissense across familial \texttt{p.Arg539Gln}, all 6 prioritized ClinVar VUSs, and 10 recurrent gnomAD cytosolic comparators (six in Clan CD, two in the re-entrant anchor, and two structural-junction variants at Trp680 and Thr497; $\text{AF} = 0.004\%$--$0.165\%$). Exact two-sided Mann--Whitney comparing \texttt{p.Arg539Gln} + 6 VUSs ($n=7$, median REVEL $0.660$) vs.\ the 8 low-REVEL gnomAD controls (median $0.101$) gives $P = 3.11 \times 10^{-4}$ (strictly 6 Clan CD controls, median $0.100$: $P = 1.17 \times 10^{-3}$).\par}
+\noindent{\textbf{Table S6b.} Descriptive Ensembl VEP pathogenicity scores (REVEL, CADD, SIFT, PolyPhen, AlphaMissense) across \texttt{p.Arg539Gln}, all 6 prioritized ClinVar VUSs, and all 10 recurrent gnomAD cytosolic comparators (six in Clan CD, two in the re-entrant anchor, and two structural-junction variants at Trp680 and Thr497; $\text{AF} = 0.004\%$--$0.165\%$). Exact two-sided Mann--Whitney comparing \texttt{p.Arg539Gln} + 6 VUSs ($n=7$, median REVEL $0.660$) against all 10 recurrent gnomAD comparators (median $0.108$) gives $U = 63/70$, $P = 0.0046$; because REVEL incorporates evolutionary conservation and the ClinVar candidates were pre-selected on conservation, scores are descriptive.\par}
 \vspace{4pt}
 {\scriptsize\setlength{\tabcolsep}{4.2pt}\renewcommand{\arraystretch}{1.12}
 \begin{tabular}{@{}llrrrrr@{}}
@@ -344,7 +343,7 @@ In AF2-DB wild-type \gene{TMEM168}, \texttt{Arg539.NE} contacts \texttt{Thr497.O
 Superposing trimmed human (Job 28) and \spname{Xenopus tropicalis} (Job 29) \gene{TMEM168}--\gene{FAM174A} complexes yields a 12-TM bundle C$\alpha$ RMSD of $1.26$\,{\AA}, a 27-residue \gene{FAM174A} ligand RMSD of $1.34$\,{\AA}, and a joint 93-residue interface RMSD of $0.39$\,{\AA}. Key heavy-atom distances (human vs.\ \spname{Xenopus}) are \texttt{Trp98--Ser132} ($3.19$ vs.\ $3.29$\,{\AA}), \texttt{Ser93--Phe139} ($3.16$ vs.\ $3.29$\,{\AA}), \texttt{Phe101--Leu128} ($3.28$ vs.\ $3.25$\,{\AA}), and \texttt{Thr170--Ala124} ($3.40$ vs.\ $3.27$\,{\AA}). In the AF3 Patch 1 homodimer (Job 01), 14 symmetric inter-chain hydrogen bonds ($2.36$--$3.09$\,{\AA}) link the Patch 1 antiparallel $\beta$-zipper (\texttt{G464--G471} and \texttt{K480}), led by \texttt{A:D466--B:S468} ($2.36$\,{\AA}), \texttt{A:Y467--B:Y467} ($2.50$\,{\AA}), and \texttt{A:S470--B:K480} ($2.82$\,{\AA}), flanked by contacts between Loop 10--11 (\texttt{His333}) and \texttt{Leu431--Pro434} ($2.76$--$2.88$\,{\AA}).
 
 \noindent\textbf{4. ClinVar prioritization metadata.}
-Among all 88 distinct missense variants extracted from 123 ClinVar records for \gene{TMEM168}, \texttt{p.Gly504Arg} (\texttt{CV:4332501}) was co-submitted in ClinVar batch \texttt{SCV006682959--962} alongside familial Brugada \texttt{p.Arg539Gln} (\texttt{CV:4332499}). All six prioritized VUSs (\texttt{p.Gly504Arg}, \texttt{p.Glu393Lys}, \texttt{p.Ser503Gly}, \texttt{p.Asp576Val}, \texttt{p.His628Tyr}, and \texttt{p.His505Asn}) have $\text{AC} = 0$ in gnomAD v4 and unspecified clinical traits in ClinVar.
+All six prioritized VUSs (\texttt{p.Gly504Arg} [\texttt{CV:4332501}], \texttt{p.Glu393Lys} [\texttt{CV:3970221}], \texttt{p.Ser503Gly} [\texttt{CV:3457927}], \texttt{p.Asp576Val} [\texttt{CV:3807999}], \texttt{p.His628Tyr} [\texttt{CV:4596351}], and \texttt{p.His505Asn} [\texttt{CV:3178942}]) among the 88 distinct missense variants extracted from 123 ClinVar records have $\text{AC} = 0$ in gnomAD v4 and unspecified clinical traits in ClinVar.
 
 \vspace{4pt}
 \noindent\textbf{5. Convergence, flanking H-bonds, and per-residue RMSF in the 3.0\,$\mu$s Biowulf MD ensemble.}
@@ -352,6 +351,6 @@ Mean core C$\alpha$ RMSD and \texttt{539--Thr688.O} distances agreed closely bet
 
 \vspace{4pt}
 \noindent\textbf{6. Reference accessions, domain boundaries, and simulation parameters.}
-Human \gene{TMEM168} maps to UniProt \texttt{Q9H0V1} and Ensembl \texttt{ENSG00000146802} (GRCh38), and \spname{Xenopus tropicalis} \gene{TMEM168} and \gene{FAM174A} correspond to \texttt{F7CUB1} and \texttt{A0JPB5}. Domain and motif intervals across text and figures follow exact structural boundaries: 12-TM bundle (residues 36--400), inter-domain linker (420--428), Clan CD core (430--635; AFDB/ESMFold model crop 418--635), Patch 1 homodimer zipper (464--471 plus Lys480), polybasic re-entrant anchor (636--679; legacy TM11 646--666), and C-terminal clasp (overall segment 680--697; closing $\beta$-strand 682--694; 3D ribbon 681--695; MM/GBSA ligand chain 678--697). Trimmed human \gene{TMEM168} (residues 1--415) was paired with \gene{FAM174A} (113--158) in Job 28, and trimmed \spname{Xenopus} \gene{TMEM168} (1--417) was paired with \gene{FAM174A} (70--115) in Job 29. Sequence alignment used MAFFT v7 (\texttt{-{}-retree 2}) across regions 36--400 and 430--694; interactome curation queried EBI IntAct (\texttt{PSICQUIC MITAB}) and PubMed ($n = 6$ articles); AlphaFold 3 jobs set \texttt{useStructureTemplate = true}; GTEx v8 co-expression used median TPM across 54 tissues on $\log_2(1 + \text{TPM})$. Implicit-solvent OpenMM 8.6.1 calculations used \texttt{amber14-all.xml} prepared via PDBFixer 1.12 at pH 7.4 on chain A (420--638) plus chain B (678--697). Explicit-solvent Biowulf AMBER 26 trajectories used truncated-octahedron \texttt{TIP3P} boxes ($12.0$\,{\AA} buffer, $\sim 54,000$ atoms) with \texttt{igb=8} MM/GBSA evaluated over 500 evenly spaced snapshots across the 4,000 equilibrated frames (50--250\,ns) per replicate.
+Human \gene{TMEM168} maps to UniProt \texttt{Q9H0V1} and Ensembl \texttt{ENSG00000146802} (GRCh38), and \spname{Xenopus tropicalis} \gene{TMEM168} and \gene{FAM174A} correspond to \texttt{F7CUB1} and \texttt{A0JPB5}. Domain and motif intervals across text and figures follow exact structural boundaries: 12-TM bundle (residues 36--400), inter-domain linker (420--428), Clan CD core (430--635; AFDB/ESMFold model crop 418--635), Patch 1 homodimer zipper (464--471 plus Lys480), polybasic re-entrant anchor (636--679; legacy TM11 646--666), and C-terminal clasp (overall segment 680--697; closing $\beta$-strand 682--694; 3D ribbon 681--695; MM/GBSA ligand chain 678--697). Trimmed human \gene{TMEM168} (residues 1--415) was paired with \gene{FAM174A} (113--158) in Job 28, and trimmed \spname{Xenopus} \gene{TMEM168} (1--417) was paired with \gene{FAM174A} (70--115) in Job 29. Sequence alignment used MAFFT v7 (\texttt{-{}-retree 2}) across regions 36--400 and 430--694; interactome curation queried EBI IntAct (\texttt{PSICQUIC MITAB}) and PubMed ($n = 6$ articles); AlphaFold 3 jobs set \texttt{useStructureTemplate = true}; GTEx v8 co-expression used median TPM across 54 tissues on $\log_2(1 + \text{TPM})$. Implicit-solvent OpenMM 8.6.1 calculations used \texttt{amber14-all.xml} prepared via PDBFixer 1.12 at pH 7.4 on chain A (420--638) plus chain B (678--697). Explicit-solvent Biowulf AMBER 26 trajectories modeled the excised cytosolic domain (420--638) and returning C-clasp (678--697) as an uncapped two-chain construct with standard charged termini (omitting residues 1--419 and 639--677) in truncated-octahedron \texttt{TIP3P} boxes ($12.0$\,{\AA} buffer, $\sim 54,000$ atoms), with \texttt{igb=8} MM/GBSA evaluated over 500 evenly spaced snapshots across the 4,000 equilibrated frames (50--250\,ns) per replicate.
 
 \end{document}
