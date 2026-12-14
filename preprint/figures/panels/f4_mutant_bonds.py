@@ -22,7 +22,7 @@ def draw(fig):
 
     order = [
         ("WT", "WT", PAL["clancd"]),
-        ("P582L", "P582L\n(benign)", PAL["ctrl"]),
+        ("P582L", "P582L\n(gnomAD)", PAL["ctrl"]),
         ("T497M", "T497M\n(β3)", PAL["triad"]),
         ("R539Q", "R539Q\n(BrS)", PAL["brugada"]),
     ]
@@ -77,7 +77,7 @@ def draw(fig):
     ax1.set_ylabel("539–T688.O (Å, 50–250 ns)", fontsize=5.4)
     ax1.tick_params(axis="y", labelsize=5.1)
     ax1.set_title("C-clasp latch (3 × 250 ns MD)", fontsize=5.8, fontweight="bold", pad=4)
-    ax1.text(0.02, 0.97, "H-bond occ.", transform=ax1.transAxes,
+    ax1.text(0.02, 0.97, r"$\leq$3.5 Å occ.", transform=ax1.transAxes,
              ha="left", va="top", fontsize=5.0, color=PAL["ink"])
 
     # ---- Right: Clan CD core Ca RMSD across 50-250 ns (n = 3 replicates) ----

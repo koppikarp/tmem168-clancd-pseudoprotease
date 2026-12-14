@@ -159,7 +159,7 @@ def draw(fig):
     ax2.set_xlim(-92, 92)
     ax2.set_ylim(-56, 62)
     ax2.axis("off")
-    ax2.set_title(r"2. Conserved 2:2 TMEM168$_2$–FAM174A$_2$ complex", fontsize=6.4, fontweight="bold", pad=4)
+    ax2.set_title(r"2. Conserved FAM174A & 2:2 hypothesis", fontsize=6.4, fontweight="bold", pad=4)
 
     # =========================================================================
     # PANEL 3: Brugada p.Arg539Gln cytosolic clasp rupture -> CRYAB -> Nav1.5
@@ -171,7 +171,7 @@ def draw(fig):
 
     # Three crisp white bordered nodes connected vertically (zero gray boxes!)
     nodes = [
-        (0.84, "Brugada-assoc. p.Arg539Gln (100%)", "Severs cytosolic R539–T688 C-clasp\n" + r"(3.0 $\mu$s MD: 87% $\rightarrow$ 28% H-bond)", PAL["brugada"]),
+        (0.84, "Brugada-assoc. p.Arg539Gln (100%)", "Unlatches R539–T688 contact\n" + r"(3.0 $\mu$s MD: 87% $\rightarrow$ 28% $\leq$3.5 Å)", PAL["brugada"]),
         (0.49, "Cytosolic Clan CD destabilization", "Core drift (+1.07 Å) in cytosol;\ncytosolic destabilization hypothesis", PAL["clancd"]),
         (0.15, "Nav1.5 (SCN5A) loss of surface expression", r"CRYAB sequestration $\rightarrow$ Nedd4-2" + "\nubiquitination (PMID: 34086898)", PAL["ink"]),
     ]

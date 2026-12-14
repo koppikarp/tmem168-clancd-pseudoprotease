@@ -10,8 +10,8 @@ def draw(fig):
     cv = d["clinvar_mapped"]  # [pos, uid, mut, clnsig, rev, traits, gn_ac, cons, z]
 
     # Shade high-conservation zero/ultra-rare prioritization zone
-    ax.axhspan(0.84, 1.03, xmin=0.0, xmax=0.12, color=PAL["brugada_lt"], alpha=0.55, zorder=0)
-    ax.axhline(0.84, color=PAL["grid"], lw=0.6, ls=":", zorder=0)
+    ax.axhspan(0.80, 1.03, xmin=0.0, xmax=0.12, color=PAL["brugada_lt"], alpha=0.55, zorder=0)
+    ax.axhline(0.80, color=PAL["grid"], lw=0.6, ls=":", zorder=0)
 
     def dom_col(pos):
         if pos <= 415: return PAL["tm12"]
