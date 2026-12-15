@@ -89,7 +89,7 @@ def draw(fig):
                 fontsize=5.1, ha="left", va="center", color=PAL["brugada"], fontweight="bold",
                 bbox=dict(fc="white", ec="none", pad=0.35, alpha=0.88),
                 arrowprops=dict(arrowstyle="-", lw=0.5, color=PAL["rule"]), zorder=11)
-    ax.annotate("Q539 (BrS)\n3.69 Å (severed)", xy=(ne2_rq[0], ne2_rq[1]), xytext=(ne2_rq[0] + 4.8, ne2_rq[1] - 4.8),
+    ax.annotate("Q539 (BrS)\n3.69 Å (unlatched)", xy=(ne2_rq[0], ne2_rq[1]), xytext=(ne2_rq[0] + 4.8, ne2_rq[1] - 4.8),
                 fontsize=5.1, ha="left", va="center", color=PAL["ink"], fontweight="bold",
                 bbox=dict(fc="white", ec="none", pad=0.45, alpha=0.90),
                 arrowprops=dict(arrowstyle="-", lw=0.65, color=PAL["patch1"]), zorder=11)
